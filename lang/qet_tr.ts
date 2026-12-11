@@ -489,7 +489,7 @@
         <location filename="../sources/TerminalStrip/ui/addterminalstripitemdialog.cpp" line="128"/>
         <source>%1 (connector)</source>
         <extracomment>%1 is the label of a connector drawn as a device, such as &quot;-XP1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 (konnektör)</translation>
     </message>
 </context>
 <context>
@@ -1166,12 +1166,12 @@ Not: Bu durum &quot;Otomatik Numaralandırma&quot;&apos;ya engel koymaz veya izi
     <message>
         <location filename="../sources/ui/bomexportdialog.ui" line="62"/>
         <source>Adds the unit price and labour time of each part, their totals for the quantity used, and a last line with the totals for the project. Parts with no price or labour time count as nothing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her parçanın birim fiyatını ve işçilik süresini, kullanılan miktar için toplamlarını ve proje toplamlarını içeren bir son satırı ekler. Fiyatı veya işçilik süresi olmayan parçalar sıfır sayılır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.ui" line="65"/>
         <source>Add prices and labour time, with project totals</source>
-        <translation type="unfinished"></translation>
+        <translation>Fiyatları ve işçilik süresini proje toplamlarıyla birlikte ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.ui" line="75"/>
@@ -1236,7 +1236,7 @@ Not: Bu durum &quot;Otomatik Numaralandırma&quot;&apos;ya engel koymaz veya izi
         <location filename="../sources/ui/bomexportdialog.cpp" line="177"/>
         <source>Total</source>
         <comment>last line of the parts list with prices</comment>
-        <translation type="unfinished"></translation>
+        <translation>Toplam</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="187"/>
@@ -1276,22 +1276,22 @@ Not: Bu durum &quot;Otomatik Numaralandırma&quot;&apos;ya engel koymaz veya izi
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="194"/>
         <source>Unit price</source>
-        <translation type="unfinished"></translation>
+        <translation>Birim fiyat</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="195"/>
         <source>Total price</source>
-        <translation type="unfinished"></translation>
+        <translation>Toplam fiyat</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="196"/>
         <source>Labour time [h]</source>
-        <translation type="unfinished"></translation>
+        <translation>İşçilik süresi [sa]</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="197"/>
         <source>Total labour [h]</source>
-        <translation type="unfinished"></translation>
+        <translation>Toplam işçilik [sa]</translation>
     </message>
     <message>
         <location filename="../sources/ui/bomexportdialog.cpp" line="223"/>
@@ -1457,7 +1457,7 @@ Not: Bu durum &quot;Otomatik Numaralandırma&quot;&apos;ya engel koymaz veya izi
     <message>
         <location filename="../sources/ui/borderpropertieswidget.cpp" line="416"/>
         <source>, %1 mm in from each edge of the sheet</source>
-        <translation type="unfinished"></translation>
+        <translation>, sayfanın her kenarından %1 mm içeride</translation>
     </message>
     <message>
         <location filename="../sources/ui/borderpropertieswidget.cpp" line="439"/>
@@ -1696,7 +1696,7 @@ Not: Bu durum &quot;Otomatik Numaralandırma&quot;&apos;ya engel koymaz veya izi
     <message>
         <location filename="../sources/bridge/bridgemanager.cpp" line="227"/>
         <source>The line crosses terminals of different stages (%1). A bridge lies at one stage only: draw it along one stage.</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizgi farklı seviyelerdeki (%1) klemensleri kesiyor. Bir köprü yalnızca tek bir seviyede bulunur: köprüyü tek bir seviye boyunca çizin.</translation>
     </message>
 </context>
 <context>
@@ -2092,17 +2092,17 @@ Onaylarsanız diğer kablo bu damarları kaybedecek. Devam etmek istiyor musunuz
     <message>
         <location filename="../sources/cablelist/cablelistrows.cpp" line="195"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/cablelist/cablelistrows.cpp" line="196"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/cablelist/cablelistrows.cpp" line="197"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Yorum</translation>
     </message>
 </context>
 <context>
@@ -2428,22 +2428,22 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/cable/cablepropertieswidget.cpp" line="90"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/cable/cablepropertieswidget.cpp" line="91"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/cable/cablepropertieswidget.cpp" line="93"/>
         <source>The number this cable is ordered by. The parts list counts the cable under it, like the part number of an element.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu kablonun sipariş edildiği numara. Malzeme listesi, bir öğenin parça numarasında olduğu gibi kabloyu bu numara altında sayar.</translation>
     </message>
     <message>
         <location filename="../sources/cable/cablepropertieswidget.cpp" line="97"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Yorum</translation>
     </message>
     <message>
         <location filename="../sources/cable/cablepropertieswidget.cpp" line="102"/>
@@ -2818,77 +2818,77 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="52"/>
         <source>Check</source>
         <comment>dock title</comment>
-        <translation type="unfinished"></translation>
+        <translation>Denetim</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="60"/>
         <source>Run checks</source>
-        <translation type="unfinished"></translation>
+        <translation>Denetimleri çalıştır</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="62"/>
         <source>Run every check on the current project</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçerli projede tüm denetimleri çalıştır</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="67"/>
         <source>Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçenekler</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="70"/>
         <source>Symbols with no wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan semboller</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="86"/>
         <source>The options changed. Run the checks again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçenekler değişti. Denetimleri yeniden çalıştırın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="89"/>
         <source>Leave out folios with no wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan sayfaları hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="91"/>
         <source>Leave out strip terminals</source>
-        <translation type="unfinished"></translation>
+        <translation>Sıra klemensleri hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="93"/>
         <source>Leave out auxiliary contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Yardımcı kontakları hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="95"/>
         <source>Accepted findings</source>
-        <translation type="unfinished"></translation>
+        <translation>Kabul edilen bulgular</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="96"/>
         <source>Show accepted findings</source>
-        <translation type="unfinished"></translation>
+        <translation>Kabul edilen bulguları göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="113"/>
         <source>Finding</source>
-        <translation type="unfinished"></translation>
+        <translation>Bulgu</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="113"/>
         <source>Folio</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="113"/>
         <source>Cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Hücre</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="120"/>
         <source>Double-click a finding to show it on its folio. Right-click to accept it, or to switch its check off for this project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir bulguyu kendi sayfasında göstermek için çift tıklayın. Kabul etmek veya denetimini bu proje için kapatmak için sağ tıklayın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="131"/>
@@ -2897,126 +2897,126 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="192"/>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="209"/>
         <source>No project is open.</source>
-        <translation type="unfinished">Açık proje yok.</translation>
+        <translation>Açık proje yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="147"/>
         <source>Press Run checks to check the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projeyi denetlemek için Denetimleri çalıştır düğmesine basın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="168"/>
         <source>Reading the folios...</source>
-        <translation type="unfinished">Sayfalar okunuyor...</translation>
+        <translation>Sayfalar okunuyor...</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="181"/>
         <source>Reading folio %1 of %2...</source>
-        <translation type="unfinished">Sayfa okunuyor: %1 / %2...</translation>
+        <translation>Sayfa okunuyor: %1 / %2...</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="298"/>
         <source>%1: switched off for this project</source>
         <extracomment>%1 is the check</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: bu proje için kapatıldı</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="306"/>
         <source>%1: %2</source>
         <extracomment>%1 is the check, %2 why it found nothing to check</extracomment>
-        <translation type="unfinished">%1: %2</translation>
+        <translation>%1: %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="321"/>
         <source>%1 (accepted)</source>
         <extracomment>%1 is a finding the project accepted</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 (kabul edildi)</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="323"/>
         <source>%1 (accepted: %2)</source>
         <extracomment>%1 is a finding the project accepted, %2 the note given then</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 (kabul edildi: %2)</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="337"/>
         <source>%1: nothing found, %n accepted</source>
         <extracomment>%1 is the check; %n counts the findings the project accepted</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: hiçbir şey bulunamadı, %n kabul edildi</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="339"/>
         <source>%1: nothing found</source>
         <extracomment>%1 is the check</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: hiçbir şey bulunamadı</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="345"/>
         <source>%1 (%2, %n accepted)</source>
         <extracomment>%1 is the check, %2 how many findings it has; %n counts those accepted</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 (%2, %n kabul edildi)</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="347"/>
         <source>%1 (%2)</source>
         <extracomment>%1 is the check, %2 how many findings it has</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2)</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="361"/>
         <source>%n finding(s). Run the checks again after a change.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n bulgu. Bir değişiklikten sonra denetimleri yeniden çalıştırın.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="362"/>
         <source>Nothing found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir şey bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="477"/>
         <source>List this finding again</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu bulguyu yeniden listele</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="483"/>
         <source>Accept this finding...</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu bulguyu kabul et...</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="484"/>
         <source>The finding is not listed any more in this project, until Options &gt; Show accepted findings.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçenekler &gt; Kabul edilen bulguları göster seçilene kadar bulgu bu projede artık listelenmez.</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="490"/>
         <source>Accept this finding</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu bulguyu kabul et</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="491"/>
         <source>Why it is right as it is (kept in the project):</source>
-        <translation type="unfinished"></translation>
+        <translation>Olduğu haliyle neden doğru (projede saklanır):</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="499"/>
         <source>Switch this check off for this project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu denetimi bu proje için kapat</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="500"/>
         <source>Switch this check on for this project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu denetimi bu proje için aç</translation>
     </message>
     <message>
         <location filename="../sources/ui/checkpaneldockwidget.cpp" line="565"/>
         <source>This is no longer in the project. Run the checks again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu artık projede yok. Denetimleri yeniden çalıştırın.</translation>
     </message>
 </context>
 <context>
@@ -3114,7 +3114,7 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="47"/>
         <source>Green-yellow</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeşil-sarı</translation>
     </message>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="48"/>
@@ -3134,7 +3134,7 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="51"/>
         <source>Yellow</source>
-        <translation type="unfinished">Sarı</translation>
+        <translation>Sarı</translation>
     </message>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="52"/>
@@ -3149,22 +3149,22 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="54"/>
         <source>Pink</source>
-        <translation type="unfinished"></translation>
+        <translation>Pembe</translation>
     </message>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="55"/>
         <source>Turquoise</source>
-        <translation type="unfinished"></translation>
+        <translation>Turkuaz</translation>
     </message>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="56"/>
         <source>Gold</source>
-        <translation type="unfinished"></translation>
+        <translation>Altın</translation>
     </message>
     <message>
         <location filename="../sources/conductorcolorcodes.cpp" line="57"/>
         <source>Silver</source>
-        <translation type="unfinished"></translation>
+        <translation>Gümüş</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorcolortoolbutton.cpp" line="52"/>
@@ -3417,12 +3417,12 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="263"/>
         <source>Choose the shapes and texts drawn at the stroke. The drawing is saved with the project as soon as you accept its editor, even if this dialog is cancelled then.</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizgide çizilecek şekilleri ve metinleri seçin. Çizim, düzenleyicisini onayladığınız anda, sonrasında bu iletişim kutusu iptal edilse bile projeyle birlikte kaydedilir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="266"/>
         <source>Customize...</source>
-        <translation type="unfinished"></translation>
+        <translation>Özelleştir...</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="273"/>
@@ -3447,12 +3447,12 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="343"/>
         <source>IEC 60757 colour codes</source>
-        <translation type="unfinished"></translation>
+        <translation>IEC 60757 renk kodları</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="346"/>
         <source>…</source>
-        <translation type="unfinished">…</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="398"/>
@@ -3578,7 +3578,7 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="794"/>
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="410"/>
         <source>px</source>
-        <translation></translation>
+        <translation>px</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.ui" line="813"/>
@@ -3639,7 +3639,7 @@ Bunları da yeniden numaralandırmak istiyor musunuz?</numerusform>
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="402"/>
         <source> mm</source>
         <comment>suffix of a width in millimetres</comment>
-        <translation type="unfinished"> mm</translation>
+        <translation> mm</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="529"/>
@@ -3681,18 +3681,18 @@ Bu sayfanın Sayfa özelliklerindeki “Sayfa başına bir potansiyel metni gös
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="613"/>
         <source>Line widths of ISO 128-20</source>
         <comment>tooltip of the conductor width presets</comment>
-        <translation type="unfinished"></translation>
+        <translation>ISO 128-20 çizgi kalınlıkları</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="614"/>
         <source>Preset</source>
         <comment>conductor width presets, nothing chosen</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ön ayar</translation>
     </message>
     <message>
         <location filename="../sources/ui/conductorpropertieswidget.cpp" line="616"/>
         <source>%1 mm</source>
-        <translation type="unfinished">%1 mm</translation>
+        <translation>%1 mm</translation>
     </message>
 </context>
 <context>
@@ -3951,325 +3951,325 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="14"/>
         <source>Customize the stroke and its texts</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizgiyi ve metinlerini özelleştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="20"/>
         <source>The stroke as the conductors show it. Drag the shapes and texts to move them.</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenlerin gösterdiği haliyle çizgi. Şekilleri ve metinleri taşımak için sürükleyin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="30"/>
         <source>Draw the stroke with the shapes and texts below instead of the standard slanted stroke. The drawing is saved with the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizgiyi standart eğik çizgi yerine aşağıdaki şekil ve metinlerle çiz. Çizim projeyle birlikte kaydedilir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="33"/>
         <source>Use a customized drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>Özelleştirilmiş bir çizim kullan</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="42"/>
         <source>On a vertical conductor :</source>
-        <translation type="unfinished"></translation>
+        <translation>Dikey iletkende :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="49"/>
         <source>Where the conductor runs up and down, the drawing turns by this much: shapes, texts and their places turn with it.</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenin dikey uzandığı yerde çizim bu kadar döner: şekiller, metinler ve konumları da onunla birlikte döner.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="53"/>
         <source>As designed</source>
-        <translation type="unfinished"></translation>
+        <translation>Tasarlandığı gibi</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="58"/>
         <source>Turns 90°</source>
-        <translation type="unfinished"></translation>
+        <translation>90° döner</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="63"/>
         <source>Turns 180°</source>
-        <translation type="unfinished"></translation>
+        <translation>180° döner</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="68"/>
         <source>Turns 270°</source>
-        <translation type="unfinished"></translation>
+        <translation>270° döner</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="91"/>
         <source>Items</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğeler</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="102"/>
         <source>Add a text whose words come from a formula</source>
-        <translation type="unfinished"></translation>
+        <translation>İçeriği bir formülden gelen bir metin ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="105"/>
         <source>Add a text</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir metin ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="112"/>
         <source>Add a line, a circle or a rectangle to the stroke</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizgiye bir çizgi, daire veya dikdörtgen ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="115"/>
         <source>Add a shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir şekil ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="122"/>
         <source>Remove the selected item</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili öğeyi kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="125"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="145"/>
         <source>Shape :</source>
-        <translation type="unfinished"></translation>
+        <translation>Şekil :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="153"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="275"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="739"/>
         <source>Line</source>
-        <translation type="unfinished">Özellik</translation>
+        <translation>Çizgi</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="158"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="276"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="739"/>
         <source>Circle</source>
-        <translation type="unfinished">Daire</translation>
+        <translation>Daire</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="163"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="277"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="739"/>
         <source>Rectangle</source>
-        <translation type="unfinished">Dikdörtgen</translation>
+        <translation>Dikdörtgen</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="171"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="359"/>
         <source>Position X :</source>
-        <translation type="unfinished"></translation>
+        <translation>X pozisyonu :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="188"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="376"/>
         <source>Position Y :</source>
-        <translation type="unfinished"></translation>
+        <translation>Y pozisyonu :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="205"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="393"/>
         <source>Rotation :</source>
-        <translation type="unfinished"></translation>
+        <translation>Döndürme :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="222"/>
         <source>Length :</source>
-        <translation type="unfinished">Uzunluk :</translation>
+        <translation>Uzunluk :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="242"/>
         <source>Height :</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükseklik :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="262"/>
         <source>Pen width :</source>
-        <translation type="unfinished"></translation>
+        <translation>Kalem kalınlığı :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="269"/>
         <source>The width of the shape&apos;s own outline, whatever the conductor&apos;s width is.</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenin kalınlığı ne olursa olsun, şeklin kendi dış çizgisinin kalınlığı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="272"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="420"/>
         <source>Conductor&apos;s</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkeninki</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="288"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="487"/>
         <source>Colour :</source>
-        <translation type="unfinished"></translation>
+        <translation>Renk :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="298"/>
         <source>Draw the shape in the conductor&apos;s own colour.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şekli iletkenin kendi renginde çiz.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="301"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="500"/>
         <source>Conductor&apos;s own colour</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenin kendi rengi</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="308"/>
         <source>Filled</source>
-        <translation type="unfinished"></translation>
+        <translation>Dolu</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="319"/>
         <source>Text :</source>
-        <translation type="unfinished"></translation>
+        <translation>Metin :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="326"/>
         <source>The words of the text, with the variables of a conductor&apos;s formula: %wc is its colour, %ws its section and so on.</source>
-        <translation type="unfinished"></translation>
+        <translation>Metnin içeriği; iletken formülünün değişkenleriyle: %wc iletkenin rengi, %ws kesiti vb.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="339"/>
         <source>Insert a variable</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir değişken ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="410"/>
         <source>Size :</source>
-        <translation type="unfinished">Boyut :</translation>
+        <translation>Boyut :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="417"/>
         <source>The size of the text in points, whatever the conductor&apos;s own text size is.</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenin kendi metin boyutu ne olursa olsun, metnin punto cinsinden boyutu.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="436"/>
         <source>Alignment :</source>
-        <translation type="unfinished">Hizalama :</translation>
+        <translation>Hizalama :</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="443"/>
         <source>Where the text stands around its place: Left, so the text grows to the right from it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Metnin konumuna göre duruşu: Sol seçilirse metin bu noktadan sağa doğru uzar.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="447"/>
         <source>Left</source>
-        <translation type="unfinished">Sol</translation>
+        <translation>Sol</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="452"/>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Orta</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="457"/>
         <source>Right</source>
-        <translation type="unfinished">Sağ</translation>
+        <translation>Sağ</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="465"/>
         <source>Where the text stands around its place: Top, so the text grows downwards from it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Metnin konumuna göre duruşu: Üst seçilirse metin bu noktadan aşağı doğru uzar.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="469"/>
         <source>Top</source>
-        <translation type="unfinished">Üst</translation>
+        <translation>Üst</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="474"/>
         <source>Middle</source>
-        <translation type="unfinished"></translation>
+        <translation>Orta</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="479"/>
         <source>Bottom</source>
-        <translation type="unfinished">Alt</translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="497"/>
         <source>Write the text in the conductor&apos;s own text colour.</source>
-        <translation type="unfinished"></translation>
+        <translation>Metni iletkenin kendi metin renginde yaz.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="507"/>
         <source>Keep the text horizontal whatever the drawing does. When off, the text turns with it, for example on a conductor that runs up and down.</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizim nasıl dönerse dönsün metni yatay tut. Kapalıyken metin çizimle birlikte döner; örneğin dikey uzanan bir iletkende.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="510"/>
         <source>Text stays horizontal</source>
-        <translation type="unfinished"></translation>
+        <translation>Metin yatay kalır</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="523"/>
         <source>Go back to the standard slanted stroke, with the colour above and the section below.</source>
-        <translation type="unfinished"></translation>
+        <translation>Renk üstte ve kesit altta olacak şekilde standart eğik çizgiye geri dön.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="526"/>
         <source>Back to the standard drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>Standart çizime geri dön</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="533"/>
         <source>The projects you create from now on start with this drawing; the open one keeps its own.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bundan sonra oluşturacağınız projeler bu çizimle başlar; açık olan proje kendi çizimini korur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.ui" line="536"/>
         <source>Use for new projects</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni projeler için kullan</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="94"/>
         <source>Customize the stroke with colour and section</source>
-        <translation type="unfinished"></translation>
+        <translation>Renkli ve kesitli çizgiyi özelleştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="289"/>
         <source>Colour of the wire (%wc)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel rengi (%wc)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="290"/>
         <source>Section of the wire (%ws)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel kesiti (%ws)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="291"/>
         <source>Function (%wf)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonksiyon (%wf)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="292"/>
         <source>Voltage / protocol (%wv)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerilim / protokol (%wv)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="293"/>
         <source>Conductor type (%wt)</source>
-        <translation type="unfinished"></translation>
+        <translation>İletken türü (%wt)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="294"/>
         <source>Cable (%wb)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablo (%wb)</translation>
     </message>
     <message>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="631"/>
         <location filename="../sources/ui/definitionmarkstyleeditor.cpp" line="751"/>
         <source>Text: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Metin: %1</translation>
     </message>
 </context>
 <context>
@@ -4519,27 +4519,27 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicenavigatordockwidget.cpp" line="1491"/>
         <source>Place on the current folio</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçerli sayfaya yerleştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatordockwidget.cpp" line="1619"/>
         <source>free: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>boş: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatordockwidget.cpp" line="1635"/>
         <source>Place PLC points with the PLC Manager.</source>
-        <translation type="unfinished"></translation>
+        <translation>PLC noktalarını PLC Yöneticisi ile yerleştirin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatordockwidget.cpp" line="1636"/>
         <source>The project does not have a symbol for this part.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projede bu parça için bir sembol yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatordockwidget.cpp" line="1638"/>
         <source>Not drawn yet. Double-click to place it on the current folio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Henüz çizilmedi. Geçerli sayfaya yerleştirmek için çift tıklayın.</translation>
     </message>
 </context>
 <context>
@@ -4672,12 +4672,12 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicenavigatorfilterdialog.ui" line="234"/>
         <source>Only the devices with a part of their device type which is not drawn yet</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca cihaz tipinin henüz çizilmemiş bir parçası olan cihazlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatorfilterdialog.ui" line="237"/>
         <source>Only devices with free parts</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca boş parçası olan cihazlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicenavigatorfilterdialog.ui" line="258"/>
@@ -4761,33 +4761,33 @@ Devam edilsin mi?</translation>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="43"/>
         <source>Change the device type to %1</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipini %1 olarak değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="45"/>
         <source>Choose, for each symbol of the device, the part of the new device type it draws. It takes that part&apos;s terminals. A symbol left beyond the type stays as it is.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihazın her sembolü için, yeni cihaz tipinin hangi parçasını çizdiğini seçin. Sembol o parçanın klemenslerini alır. Tip dışında bırakılan bir sembol olduğu gibi kalır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="53"/>
         <source>Symbol</source>
-        <translation type="unfinished">Sembol</translation>
+        <translation>Sembol</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="53"/>
         <source>Part of the new type</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni tipin parçası</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="62"/>
         <source>Beyond the type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip dışı</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechangedialog.cpp" line="65"/>
         <source>%1: %2</source>
         <extracomment>%1 is a part&apos;s number in the type, %2 how it reads (&quot;contact NO 13 14&quot;)</extracomment>
-        <translation type="unfinished">%1: %2</translation>
+        <translation>%1: %2</translation>
     </message>
 </context>
 <context>
@@ -4795,206 +4795,206 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="52"/>
         <source>Check device types</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tiplerini denetle</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="59"/>
         <source>A device takes the device type named on its Parts tab. Click a device or a symbol to select and show it on its sheet. Double-click a part not drawn to place it on the current folio. Refresh after editing the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz, Parçalar sekmesinde adı verilen cihaz tipini alır. Bir cihazı veya sembolü seçmek ve sayfasında göstermek için tıklayın. Çizilmemiş bir parçayı geçerli sayfaya yerleştirmek için çift tıklayın. Projeyi düzenledikten sonra yenileyin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="66"/>
         <source>Also list the complete devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamamlanmış cihazları da listele</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="71"/>
         <source>Device / part</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz / parça</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="71"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="71"/>
         <source>Sheet</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="71"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozisyon</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="88"/>
         <source>Refresh</source>
-        <translation type="unfinished">Yenile</translation>
+        <translation>Yenile</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="90"/>
         <source>Place on the current folio</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçerli sayfaya yerleştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="92"/>
         <source>Place the selected part: the symbol follows the mouse until you click</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili parçayı yerleştir: sembol, siz tıklayana kadar fareyi izler</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="111"/>
         <source>Reading the folios...</source>
-        <translation type="unfinished">Sayfalar okunuyor...</translation>
+        <translation>Sayfalar okunuyor...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="125"/>
         <source>Reading folio %1 of %2...</source>
-        <translation type="unfinished">Sayfa okunuyor: %1 / %2...</translation>
+        <translation>Sayfa okunuyor: %1 / %2...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="147"/>
         <source>%1 — %2</source>
-        <translation type="unfinished">%1 — %2</translation>
+        <translation>%1 — %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="171"/>
         <source>%1: the project has no device type %2</source>
         <extracomment>%1 is the device, such as &quot;=P1+CP1-K12&quot;; %2 its device type</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: projede %2 cihaz tipi yok</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="181"/>
         <source>%1: %2 of %n pins drawn</source>
         <extracomment>%1 is the connector, such as &quot;=P1+CP1-X1&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: %n pinden %2 tanesi çizildi</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="186"/>
         <source>%1: %2 of %n parts drawn</source>
         <extracomment>%1 is the device, such as &quot;=P1+CP1-K12&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: %n parçadan %2 tanesi çizildi</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="196"/>
         <source>Free pin: %1</source>
         <extracomment>%1 is the name of a pin of a connector, such as &quot;C2&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Boş pin: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="202"/>
         <source>Not drawn: %1</source>
         <extracomment>%1 describes the part, such as &quot;simple NO 13 14&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Çizilmedi: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="207"/>
         <source>Place PLC points with the PLC Manager.</source>
-        <translation type="unfinished"></translation>
+        <translation>PLC noktalarını PLC Yöneticisi ile yerleştirin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="208"/>
         <source>The project does not have a symbol for this part.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projede bu parça için bir sembol yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="210"/>
         <source>Double-click to place it on the current folio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçerli sayfaya yerleştirmek için çift tıklayın.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="216"/>
         <source>%n contact(s) more than the device type has</source>
         <extracomment>%n counts the contacts linked to the device&apos;s master beyond the ones its type has</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Cihaz tipindekinden %n kontak fazla</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="225"/>
         <source>Pin %1 is drawn twice</source>
         <extracomment>%1 is the name of a pin of a connector, such as &quot;C1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 pini iki kez çizilmiş</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="228"/>
         <source>%1 has no pin %2</source>
         <extracomment>%1 is a connector, such as &quot;X1&quot;, %2 a pin name, such as &quot;7&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 üzerinde %2 pini yok</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="231"/>
         <source>%1: a terminal drawn without a pin name</source>
         <extracomment>%1 is a connector, such as &quot;X1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: pin adı olmadan çizilmiş bir klemens</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="234"/>
         <source>Beyond the type: %1</source>
         <extracomment>%1 is the symbol&apos;s name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tip dışı: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="244"/>
         <source>%n contact(s) linked to no master</source>
         <extracomment>%n counts the contacts linked to no master</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Hiçbir ana öğeye bağlı olmayan %n kontak</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="245"/>
         <source>A contact belongs to a device once it is linked to the device&apos;s master.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir kontak, cihazın ana öğesine bağlandığında o cihaza ait olur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="252"/>
         <source>%1 %2</source>
         <extracomment>%1 is the symbol&apos;s name, %2 its label</extracomment>
-        <translation type="unfinished">%1 %2</translation>
+        <translation>%1 %2</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="259"/>
         <source>%n device(s) with a device type: %1 complete, %2 incomplete, %3 of a type the project does not have.</source>
         <extracomment>%n counts the devices which have a device type</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Cihaz tipi olan %n cihaz: %1 tam, %2 eksik, %3 tanesi projede bulunmayan bir tipte.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="265"/>
         <source>%n with too many contacts.</source>
         <extracomment>%n counts the devices whose master has more contacts linked than their type has</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n tanesinde fazla kontak var.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="268"/>
         <source>%n contact(s) linked to no master.</source>
         <extracomment>%n counts the contacts linked to no master</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Hiçbir ana öğeye bağlı olmayan %n kontak.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="329"/>
         <source>Open a folio of this project to place the part.</source>
-        <translation type="unfinished"></translation>
+        <translation>Parçayı yerleştirmek için bu projenin bir sayfasını açın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="339"/>
         <source>This part cannot be placed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu parça yerleştirilemiyor.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypecheckdialog.cpp" line="359"/>
         <source>This symbol no longer exists. Refresh the results.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembol artık yok. Sonuçları yenileyin.</translation>
     </message>
 </context>
 <context>
@@ -5002,55 +5002,55 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="147"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="127"/>
         <source>Which device type is this device? Its parts are then checked against it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihaz hangi cihaz tipinde? Parçaları buna göre denetlenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="129"/>
         <source>Which device type is %1? Its parts are then checked against it.</source>
         <extracomment>%1 is the device&apos;s label, such as &quot;-K1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 hangi cihaz tipinde? Parçaları buna göre denetlenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="140"/>
         <source>Which device type is this connector? Its pins are then checked against it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu konnektör hangi cihaz tipinde? Pinleri buna göre denetlenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="142"/>
         <source>Which device type is %1? Its pins are then checked against it.</source>
         <extracomment>%1 is the connector&apos;s name, such as &quot;X1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 hangi cihaz tipinde? Pinleri buna göre denetlenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="154"/>
         <source>Filter, * for any characters</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzgeç; herhangi bir karakter dizisi için *</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="160"/>
         <source>Show every device type, not only those with pins</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca pinli olanları değil, tüm cihaz tiplerini göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="161"/>
         <source>Show every device type, not only those this symbol can draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca bu sembolün çizebildiklerini değil, tüm cihaz tiplerini göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="267"/>
         <source>%1 - %2</source>
         <extracomment>%1 is a device type&apos;s name, %2 its description</extracomment>
-        <translation type="unfinished">%1 - %2</translation>
+        <translation>%1 - %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypechooser.cpp" line="268"/>
         <source>%1 - %2 (your library)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - %2 (kütüphaneniz)</translation>
     </message>
 </context>
 <context>
@@ -5058,232 +5058,232 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="71"/>
         <source>Master</source>
-        <translation type="unfinished">Ana</translation>
+        <translation>Ana</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="72"/>
         <source>Slave</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağımlı</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="73"/>
         <source>Simple</source>
-        <translation type="unfinished">Temel</translation>
+        <translation>Basit</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="74"/>
         <source>Terminal</source>
-        <translation type="unfinished">Klemens</translation>
+        <translation>Klemens</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="80"/>
         <source>Coil</source>
-        <translation type="unfinished">Bobin</translation>
+        <translation>Bobin</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="81"/>
         <source>Protection</source>
-        <translation type="unfinished">Koruma</translation>
+        <translation>Koruma</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="82"/>
         <source>Commutator</source>
-        <translation type="unfinished">Komütatör</translation>
+        <translation>Komütatör</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="83"/>
         <source>PLC</source>
-        <translation type="unfinished">PLC</translation>
+        <translation>PLC</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="84"/>
         <source>Simple contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Basit kontak</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="85"/>
         <source>Power contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Güç kontağı</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="86"/>
         <source>Delay on</source>
-        <translation type="unfinished"></translation>
+        <translation>Çekmede gecikmeli</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="87"/>
         <source>Delay off</source>
-        <translation type="unfinished"></translation>
+        <translation>Düşmede gecikmeli</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="88"/>
         <source>Delay on and off</source>
-        <translation type="unfinished"></translation>
+        <translation>Çekmede ve düşmede gecikmeli</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="94"/>
         <source>NO</source>
-        <translation type="unfinished"></translation>
+        <translation>NA</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="95"/>
         <source>NC</source>
-        <translation type="unfinished"></translation>
+        <translation>NK</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="96"/>
         <source>Changeover</source>
-        <translation type="unfinished"></translation>
+        <translation>Değişken</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="121"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="127"/>
         <source>The name devices give in their Device type field, such as CONTR10</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihazların Cihaz tipi alanında verdiği ad; örneğin CONTR10</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="128"/>
         <source>Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ad:</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="131"/>
         <source>Description:</source>
-        <translation type="unfinished">Açıklama:</translation>
+        <translation>Açıklama:</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="134"/>
         <source>Given to the symbols of its devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihazlarının sembollerine verilir</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="138"/>
         <source>Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilgi</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="138"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Değer</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="144"/>
         <source>Add</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="145"/>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="182"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="154"/>
         <source>Parts</source>
-        <translation type="unfinished">Parçalar</translation>
+        <translation>Parçalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="157"/>
         <source>One row per way to draw a part. Rows with the same part number are the ways one part may be drawn, such as a contact as NO, NC or changeover. The first master part is the device&apos;s head.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir parçanın her çizim biçimi için bir satır. Aynı parça numarasına sahip satırlar, tek bir parçanın çizilebileceği biçimlerdir; örneğin bir kontağın NA, NK veya değişken olarak çizilmesi. İlk ana parça cihazın baş parçasıdır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="164"/>
         <source>Part</source>
-        <translation type="unfinished"></translation>
+        <translation>Parça</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="164"/>
         <source>Role</source>
-        <translation type="unfinished"></translation>
+        <translation>Rol</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="164"/>
         <source>Kind</source>
-        <translation type="unfinished">Tür</translation>
+        <translation>Tür</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="164"/>
         <source>State</source>
-        <translation type="unfinished"></translation>
+        <translation>Durum</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="165"/>
         <source>Symbol</source>
-        <translation type="unfinished">Sembol</translation>
+        <translation>Sembol</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="165"/>
         <source>Pins</source>
-        <translation type="unfinished"></translation>
+        <translation>Pinler</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="178"/>
         <source>Add a part</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir parça ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="180"/>
         <source>Add a way to draw it</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir çizim biçimi ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="181"/>
         <source>Another way to draw the selected part, such as the same contact as NC</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili parçayı çizmenin başka bir biçimi; örneğin aynı kontağın NK olarak çizilmesi</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="183"/>
         <source>Up</source>
-        <translation type="unfinished">Yukarı</translation>
+        <translation>Yukarı</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="184"/>
         <source>Down</source>
-        <translation type="unfinished">Aşağı</translation>
+        <translation>Aşağı</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="185"/>
         <source>Choose the symbol...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembolü seç...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="352"/>
         <source>Give the device type a name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipine bir ad verin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="355"/>
         <source>A device type named %1 already exists.</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 adlı bir cihaz tipi zaten var.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="357"/>
         <source>A device type needs at least one part.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz tipinde en az bir parça olmalıdır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="362"/>
         <source>Part %1 has no role.</source>
         <extracomment>%1 is a part&apos;s number in the device type</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 parçasının rolü yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="368"/>
         <source>Part %1: the symbol %2 cannot be found.</source>
         <extracomment>%1 is a part&apos;s number, %2 the symbol it names</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 parçası: %2 sembolü bulunamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypeeditor.cpp" line="371"/>
         <source>Part %1: %2 pins for a symbol with %3 terminals.</source>
         <extracomment>%1 is a part&apos;s number, %2 its pins, %3 the symbol&apos;s terminals</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 parçası: %3 klemensli bir sembol için %2 pin.</translation>
     </message>
 </context>
 <context>
@@ -5291,150 +5291,150 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="50"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ad</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="50"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="51"/>
         <source>Parts</source>
-        <translation type="unfinished">Parçalar</translation>
+        <translation>Parçalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="52"/>
         <source>Symbols</source>
-        <translation type="unfinished">Semboller</translation>
+        <translation>Semboller</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="72"/>
         <source>Device types</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="75"/>
         <source>A device type says what a kind of device is made of. The project keeps the types its devices use; your library keeps the ones you make and share. A device takes a type in its Device type field on the Parts tab.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz tipi, bir cihaz çeşidinin nelerden oluştuğunu belirtir. Proje, cihazlarının kullandığı tipleri saklar; kütüphaneniz ise sizin oluşturup paylaştıklarınızı saklar. Bir cihaz, Parçalar sekmesindeki Cihaz tipi alanından bir tip alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="86"/>
         <source>This project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu proje</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="87"/>
         <source>Your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Kütüphaneniz</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="91"/>
         <source>New...</source>
-        <translation type="unfinished">Yeni...</translation>
+        <translation>Yeni...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="92"/>
         <source>Duplicate...</source>
-        <translation type="unfinished"></translation>
+        <translation>Çoğalt...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="93"/>
         <source>Edit...</source>
-        <translation type="unfinished"></translation>
+        <translation>Düzenle...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="94"/>
         <source>Delete</source>
-        <translation type="unfinished">Sil</translation>
+        <translation>Sil</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="97"/>
         <source>Export list</source>
-        <translation type="unfinished"></translation>
+        <translation>Listeyi dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="99"/>
         <source>Save the device types of this tab as a CSV list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sekmedeki cihaz tiplerini CSV listesi olarak kaydet</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="101"/>
         <source>Full list (every part and its terminals)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tam liste (her parça ve klemensleri)...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="103"/>
         <source>Brief list (name and description)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kısa liste (ad ve açıklama)...</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="303"/>
         <source>Delete the device type %1 from your library? This cannot be undone.</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipi kütüphanenizden silinsin mi? Bu işlem geri alınamaz.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="304"/>
         <source>Delete the device type %1 from the project? Its devices keep their Device type field and are listed as of a type the project does not have.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipi projeden silinsin mi? Cihazları Cihaz tipi alanını korur ve projede bulunmayan bir tipte olarak listelenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="306"/>
         <source>Delete a device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz tipini sil</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="320"/>
         <source>The project already has a device type %1. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Projede zaten %1 cihaz tipi var. Değiştirilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="321"/>
         <source>Your library already has a device type %1. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Kütüphanenizde zaten %1 cihaz tipi var. Değiştirilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="322"/>
         <source>Copy a device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz tipini kopyala</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="348"/>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="355"/>
         <source>Export the list of device types</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipleri listesini dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="349"/>
         <source>device_types.csv</source>
-        <translation type="unfinished"></translation>
+        <translation>cihaz_tipleri.csv</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="350"/>
         <source>device_types_brief.csv</source>
-        <translation type="unfinished"></translation>
+        <translation>cihaz_tipleri_kisa.csv</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="351"/>
         <source>CSV files (*.csv)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv)</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="357"/>
         <source>Cannot write %1: %2</source>
         <extracomment>%1 is a file, %2 why it cannot be written</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 yazılamıyor: %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="367"/>
         <source>Copy to the project</source>
-        <translation type="unfinished"></translation>
+        <translation>Projeye kopyala</translation>
     </message>
     <message>
         <location filename="../sources/ui/devicetypesdialog.cpp" line="367"/>
         <source>Copy to your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Kütüphanenize kopyala</translation>
     </message>
 </context>
 <context>
@@ -5480,7 +5480,7 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/diagram.cpp" line="360"/>
         <source>a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>bir yapı kutusu</translation>
     </message>
     <message>
         <location filename="../sources/diagram.cpp" line="361"/>
@@ -5791,25 +5791,25 @@ Devam edilsin mi?</translation>
         <location filename="../sources/diagramevent/diagrameventaddpaste.cpp" line="349"/>
         <source>Original position (X+Y locked)</source>
         <comment>status bar lock state</comment>
-        <translation type="unfinished"></translation>
+        <translation>Özgün konum (X+Y kilitli)</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddpaste.cpp" line="351"/>
         <source>Original X locked (move along Y)</source>
         <comment>status bar lock state</comment>
-        <translation type="unfinished"></translation>
+        <translation>Özgün X kilitli (Y boyunca taşı)</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddpaste.cpp" line="353"/>
         <source>Original Y locked (move along X)</source>
         <comment>status bar lock state</comment>
-        <translation type="unfinished"></translation>
+        <translation>Özgün Y kilitli (X boyunca taşı)</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddpaste.cpp" line="356"/>
         <source>Click to place, Esc or right-click to cancel. [%1]: lock X, [%2]: lock Y, [%1]+[%2]: original position</source>
         <comment>status bar tip while positioning a paste</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yerleştirmek için tıklayın, iptal için Esc veya sağ tık. [%1]: X kilidi, [%2]: Y kilidi, [%1]+[%2]: özgün konum</translation>
     </message>
 </context>
 <context>
@@ -5873,22 +5873,22 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddstructurebox.cpp" line="62"/>
         <source>New structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni yapı kutusu</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddstructurebox.cpp" line="70"/>
         <source>Plant (=)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesis (=)</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddstructurebox.cpp" line="71"/>
         <source>Location (+)</source>
-        <translation type="unfinished"></translation>
+        <translation>Konum (+)</translation>
     </message>
     <message>
         <location filename="../sources/diagramevent/diagrameventaddstructurebox.cpp" line="72"/>
         <source>Prefix (-)</source>
-        <translation type="unfinished">Ön ek (-)</translation>
+        <translation>Ön ek (-)</translation>
     </message>
 </context>
 <context>
@@ -6347,12 +6347,12 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/diagramview.cpp" line="3407"/>
         <source>Assign to layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmana ata</translation>
     </message>
     <message>
         <location filename="../sources/diagramview.cpp" line="3455"/>
         <source>&lt;None&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;Yok&gt;</translation>
     </message>
     <message>
         <location filename="../sources/diagramview.cpp" line="3561"/>
@@ -6362,7 +6362,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/diagramview.cpp" line="3706"/>
         <source>Unlock layer &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; katmanının kilidini aç</translation>
     </message>
     <message>
         <location filename="../sources/diagramview.cpp" line="3908"/>
@@ -6634,7 +6634,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/dimensionpropertiesdialog.cpp" line="83"/>
         <source>Calculate automatically (to scale)</source>
-        <translation type="unfinished"></translation>
+        <translation>Otomatik hesapla (ölçekli)</translation>
     </message>
     <message>
         <location filename="../sources/ui/dimensionpropertiesdialog.cpp" line="512"/>
@@ -6706,7 +6706,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/dimensionpropertieswidget.cpp" line="119"/>
         <source>Automatic calculation (to scale)</source>
-        <translation type="unfinished"></translation>
+        <translation>Otomatik hesaplama (ölçekli)</translation>
     </message>
 </context>
 <context>
@@ -7186,7 +7186,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/dynamicelementtextmodel.cpp" line="514"/>
         <source>Layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman</translation>
     </message>
     <message>
         <location filename="../sources/ui/dynamicelementtextmodel.cpp" line="676"/>
@@ -7243,7 +7243,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/dynamicelementtextmodel.cpp" line="850"/>
         <source>Change the layer of an element text</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir öğe metninin katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/dynamicelementtextmodel.cpp" line="875"/>
@@ -7473,7 +7473,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/dynamicelementtextmodel.cpp" line="2158"/>
         <source>%1 mm</source>
-        <translation type="unfinished">%1 mm</translation>
+        <translation>%1 mm</translation>
     </message>
 </context>
 <context>
@@ -7566,166 +7566,166 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="170"/>
         <source>Article %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ürün %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="433"/>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="442"/>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="460"/>
         <source>Change the device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipini değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="435"/>
         <source>The part number of this device names the device type %1. Change it to %2 anyway?</source>
         <extracomment>%1 and %2 are device types&apos; names, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihazın parça numarası %1 cihaz tipini belirtiyor. Yine de %2 olarak değiştirilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="443"/>
         <source>Copy the existing contacts to the new device type automatically?</source>
-        <translation type="unfinished"></translation>
+        <translation>Mevcut kontaklar yeni cihaz tipine otomatik olarak kopyalansın mı?</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="494"/>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="517"/>
         <source>Set this symbol from the device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembolü cihaz tipinden ayarla</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="495"/>
         <source>Every part of this device type is already drawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihaz tipinin tüm parçaları zaten çizilmiş.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="581"/>
         <source>Device type %1 of your library: the project keeps a copy once applied.</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kütüphanenizdeki %1 cihaz tipi: uygulandığında proje bir kopyasını saklar.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="583"/>
         <source>No device type %1 in the project or your library.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projede veya kütüphanenizde %1 cihaz tipi yok.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/elementarticleswidget.cpp" line="590"/>
         <source>%1 (%n part(s))</source>
         <extracomment>%1 is the type&apos;s text, %n its number of parts</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 (%n parça)</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/elementarticleswidget.cpp" line="593"/>
         <source>%1: %2 of %n part(s) drawn</source>
         <extracomment>%1 is the type&apos;s text, %2 the parts drawn, %n all of its parts</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: %n parçadan %2 tanesi çizildi</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="599"/>
         <source>Not drawn: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizilmedi: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/elementarticleswidget.cpp" line="601"/>
         <source>%n symbol(s) beyond the type</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Tip dışı %n sembol</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="677"/>
         <source>Article</source>
-        <translation type="unfinished"></translation>
+        <translation>Ürün</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="677"/>
         <source>Quantity</source>
-        <translation type="unfinished">Miktar</translation>
+        <translation>Miktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="700"/>
         <source>Add article</source>
-        <translation type="unfinished"></translation>
+        <translation>Ürün ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="702"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="732"/>
         <source>List…</source>
-        <translation type="unfinished"></translation>
+        <translation>Liste…</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="732"/>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="735"/>
         <source>Choose from materials list…</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesinden seç…</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="851"/>
         <source>What this device is made of: its device type, from the project or your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihazın nelerden oluştuğu: projeden veya kütüphanenizden gelen cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="867"/>
         <source>Set this symbol from the device type...</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembolü cihaz tipinden ayarla...</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="869"/>
         <source>Choose which part of the device type this symbol draws: it takes that part&apos;s terminals.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembolün cihaz tipinin hangi parçasını çizdiğini seçin: sembol o parçanın klemenslerini alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="871"/>
         <source>Change the device type...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipini değiştir...</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="873"/>
         <source>Give the device another device type: its symbols take the parts of the new one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaza başka bir cihaz tipi verin: sembolleri yeni tipin parçalarını alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1043"/>
         <source>Empty article</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş ürün</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1047"/>
         <source>Main article (empty)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ana ürün (boş)</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1154"/>
         <source>Add another article slot (up to %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Başka bir ürün yuvası ekle (en fazla %1)</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1155"/>
         <source>All %1 native article slots are already shown</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yerleşik ürün yuvasının tümü zaten gösteriliyor</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1161"/>
         <source>Clear and remove the selected auxiliary article</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili yardımcı ürünü temizle ve kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1162"/>
         <source>Clear the fields of Article 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ürün 1 alanlarını temizle</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1264"/>
         <source>No materials list</source>
-        <translation type="unfinished">Malzeme listesi yok</translation>
+        <translation>Malzeme listesi yok</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1265"/>
@@ -7734,7 +7734,7 @@ Bu metni tek başına taşımak için Shift tuşunu basılı tutup sürükleyin<
 
 Create it?</source>
         <comment>message asking to create the material file</comment>
-        <translation type="unfinished">Bu konumda malzeme listesi dosyası yok:
+        <translation>Bu konumda malzeme listesi dosyası yok:
 %1
 
 Oluşturulsun mu?</translation>
@@ -7742,21 +7742,21 @@ Oluşturulsun mu?</translation>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1279"/>
         <source>Cannot create</source>
-        <translation type="unfinished">Oluşturulamıyor</translation>
+        <translation>Oluşturulamıyor</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.cpp" line="1280"/>
         <source>Cannot create the file:
 %1
 %2</source>
-        <translation type="unfinished">Dosya oluşturulamıyor:
+        <translation>Dosya oluşturulamıyor:
 %1
 %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementarticleswidget.h" line="62"/>
         <source>Parts</source>
-        <translation type="unfinished">Parçalar</translation>
+        <translation>Parçalar</translation>
     </message>
 </context>
 <context>
@@ -8081,7 +8081,7 @@ Oluşturulsun mu?</translation>
     <message>
         <location filename="../sources/ui/elementinfowidget.cpp" line="92"/>
         <source>A drawing aid (an interruption point) has no label: it is not printed, and is left out of every list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir çizim yardımcısının (kesinti noktasının) etiketi yoktur: yazdırılmaz ve hiçbir listeye alınmaz.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementinfowidget.cpp" line="706"/>
@@ -8300,7 +8300,7 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="72"/>
         <source>Default layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan katman:</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="88"/>
@@ -8372,7 +8372,7 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="263"/>
         <source>Form</source>
-        <translation type="unfinished">Form</translation>
+        <translation>Biçim</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="276"/>
@@ -8403,22 +8403,22 @@ Devam edilsin mi?</translation>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="347"/>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="367"/>
         <source>Junction</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantı noktası</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="353"/>
         <source>Which connection the wire comes in at, and which ones it goes on to. Nothing is assigned until you choose it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telin hangi bağlantıdan girdiği ve hangilerine devam ettiği. Siz seçene kadar hiçbir şey atanmaz.</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="376"/>
         <source>Connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantı</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="381"/>
         <source>Role</source>
-        <translation type="unfinished"></translation>
+        <translation>Rol</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.ui" line="393"/>
@@ -8480,7 +8480,7 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="413"/>
         <source>None (optional, e.g. 70, 80, EDV)</source>
-        <translation type="unfinished"></translation>
+        <translation>Yok (isteğe bağlı, örn. 70, 80, EDV)</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="418"/>
@@ -8674,47 +8674,47 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="924"/>
         <source>top</source>
-        <translation type="unfinished"></translation>
+        <translation>üst</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="925"/>
         <source>right</source>
-        <translation type="unfinished"></translation>
+        <translation>sağ</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="926"/>
         <source>bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>alt</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="927"/>
         <source>left</source>
-        <translation type="unfinished"></translation>
+        <translation>sol</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="947"/>
         <source>Not assigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Atanmamış</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="949"/>
         <source>Source</source>
-        <translation type="unfinished">Kaynak</translation>
+        <translation>Kaynak</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="950"/>
         <source>Target 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Hedef 1</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="951"/>
         <source>Target 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Hedef 2</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="952"/>
         <source>Target 3</source>
-        <translation type="unfinished"></translation>
+        <translation>Hedef 3</translation>
     </message>
     <message>
         <location filename="../sources/editor/ui/elementpropertieseditorwidget.cpp" line="1278"/>
@@ -9002,12 +9002,12 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/elementpropertieswidget.cpp" line="574"/>
         <source>Layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman:</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementpropertieswidget.cpp" line="577"/>
         <source>Default (none)</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan (yok)</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementpropertieswidget.cpp" line="620"/>
@@ -9364,53 +9364,53 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="48"/>
         <source>What a row changes belongs to this copy of the symbol: the definition keeps its own values, and so do the other copies of the symbol.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir satırda yapılan değişiklik sembolün yalnızca bu kopyasına aittir: tanım kendi değerlerini korur, sembolün diğer kopyaları da öyle.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="53"/>
         <source>This symbol has no terminal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembolün klemensi yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="58"/>
         <source>Show</source>
-        <translation type="unfinished">Görünüm</translation>
+        <translation>Göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="58"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ad</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="59"/>
         <source>Text properties</source>
-        <translation type="unfinished">Metin özellikleri</translation>
+        <translation>Metin özellikleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="59"/>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="152"/>
         <source>Reset</source>
-        <translation type="unfinished">Sıfırla</translation>
+        <translation>Sıfırla</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="108"/>
         <source>Terminals</source>
-        <translation type="unfinished">Klemensler</translation>
+        <translation>Klemensler</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="149"/>
         <source>Set where the name sits, how big and how turned it is, how aligned, whether it is framed and in which colour</source>
-        <translation type="unfinished"></translation>
+        <translation>Adın nerede duracağını, boyutunu, dönüşünü, hizalamasını, çerçeveli olup olmayacağını ve rengini ayarla</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="153"/>
         <source>Take back the values the definition of the symbol gives</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol tanımının verdiği değerlere geri dön</translation>
     </message>
     <message>
         <location filename="../sources/ui/elementterminalswidget.cpp" line="187"/>
         <source>The name comes from the master this terminal is linked to</source>
-        <translation type="unfinished"></translation>
+        <translation>Ad, bu klemensin bağlı olduğu ana öğeden gelir</translation>
     </message>
 </context>
 <context>
@@ -9581,7 +9581,7 @@ Devam edilsin mi?</translation>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="253"/>
         <source>Export symbol list…</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol listesini dışa aktar…</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="653"/>
@@ -9697,39 +9697,41 @@ Bu dosyayı içe aktararak şunları onaylarsınız:
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="1017"/>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="1027"/>
         <source>Export symbol list</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol listesini dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="990"/>
         <source>symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>semboller</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="992"/>
         <source>CSV files (*.csv)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv)</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="997"/>
         <source>Reading the symbols…</source>
-        <translation type="unfinished"></translation>
+        <translation>Semboller okunuyor…</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="997"/>
         <source>Cancel</source>
-        <translation type="unfinished">İptal</translation>
+        <translation>İptal</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="1018"/>
         <source>Unable to write %1:
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yazılamıyor:
+%2</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="1028"/>
         <source>Symbols: %1, macros: %2, files that could not be read: %3.
 Written to %4</source>
-        <translation type="unfinished"></translation>
+        <translation>Semboller: %1, makrolar: %2, okunamayan dosyalar: %3.
+%4 konumuna yazıldı</translation>
     </message>
     <message>
         <location filename="../sources/ElementsCollection/elementscollectionwidget.cpp" line="1053"/>
@@ -10016,42 +10018,42 @@ Written to %4</source>
     <message>
         <location filename="../sources/import/eplanproject/epdzimport.cpp" line="64"/>
         <source>No temporary folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçici klasör yok</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzimport.cpp" line="69"/>
         <source>%1 cannot be unpacked: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 açılamıyor: %2</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzimport.cpp" line="97"/>
         <source>Page %1: no drawing in the archive</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa %1: arşivde çizim yok</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzimport.cpp" line="102"/>
         <source>Page %1: the drawing cannot be read</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa %1: çizim okunamıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzimport.cpp" line="163"/>
         <source>%1 page(s), %2 function(s), %3 connection(s), %4 3D installation space(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 sayfa, %2 fonksiyon, %3 bağlantı, %4 3B montaj alanı</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzmanifest.cpp" line="61"/>
         <source>The archive holds no manifest.db: it is no EPLAN export archive</source>
-        <translation type="unfinished"></translation>
+        <translation>Arşivde manifest.db yok: bu bir EPLAN dışa aktarma arşivi değil</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzmanifest.cpp" line="71"/>
         <source>manifest.db cannot be read</source>
-        <translation type="unfinished"></translation>
+        <translation>manifest.db okunamıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/epdzmanifest.cpp" line="155"/>
         <source>The manifest lists no page</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifest hiçbir sayfa listelemiyor</translation>
     </message>
 </context>
 <context>
@@ -10059,288 +10061,288 @@ Written to %4</source>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="93"/>
         <source>Unpacking and reading the EPLAN archive</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN arşivi açılıyor ve okunuyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="95"/>
         <source>Reading the pages, symbols and connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfalar, semboller ve bağlantılar okunuyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="97"/>
         <source>Interruption points</source>
-        <translation type="unfinished"></translation>
+        <translation>Kesinti noktaları</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="99"/>
         <source>Drawing connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantılar çiziliyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="101"/>
         <source>Writing the QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projesi yazılıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="103"/>
         <source>Device list, connection list and 3D installation spaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz listesi, bağlantı listesi ve 3B montaj alanları</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="105"/>
         <source>Writing the PDF</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF yazılıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimport.cpp" line="107"/>
         <source>Done</source>
-        <translation type="unfinished">Bitti</translation>
+        <translation>Bitti</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="85"/>
         <source>Change…</source>
-        <translation type="unfinished"></translation>
+        <translation>Değiştir…</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="101"/>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="193"/>
         <source>Import an EPLAN project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir EPLAN projesi içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="105"/>
         <source>Reads an EPLAN export archive (.epdz) and writes a QElectroTech project with its pages, parts, conductors and interruption points. The import opens in QElectroTech when it is done. Without Python 3 the pages come in as pictures.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir EPLAN dışa aktarma arşivini (.epdz) okur ve sayfaları, parçaları, iletkenleri ve kesinti noktalarıyla bir QElectroTech projesi yazar. İçe aktarma tamamlandığında proje QElectroTech içinde açılır. Python 3 yoksa sayfalar resim olarak gelir.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="114"/>
         <source>EPLAN export archive (.epdz):</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN dışa aktarma arşivi (.epdz):</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="115"/>
         <source>Save as:</source>
-        <translation type="unfinished"></translation>
+        <translation>Farklı kaydet:</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="118"/>
         <source>Also write a PDF (takes a while on big projects)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayrıca bir PDF yaz (büyük projelerde zaman alır)</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="120"/>
         <source>Keep the parts made from the EPLAN symbols in the user collection</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN sembollerinden oluşturulan parçaları kullanıcı koleksiyonunda sakla</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="125"/>
         <source>Import program:</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı:</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="128"/>
         <source>Python:</source>
-        <translation type="unfinished"></translation>
+        <translation>Python:</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="130"/>
         <source>found when the import starts</source>
-        <translation type="unfinished"></translation>
+        <translation>içe aktarma başladığında bulunur</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="141"/>
         <source>The output of the import appears here.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarmanın çıktısı burada görünür.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="144"/>
         <source>Import</source>
-        <translation type="unfinished">İçe aktar</translation>
+        <translation>İçe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="194"/>
         <source>EPLAN export archives (*.epdz);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN dışa aktarma arşivleri (*.epdz);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="210"/>
         <source>Save the imported project as</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarılan projeyi farklı kaydet</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="211"/>
         <source>QElectroTech projects (*.qet)</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projeleri (*.qet)</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="220"/>
         <source>Where is the import program?</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı nerede?</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="221"/>
         <source>Import program (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı (%1)</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="230"/>
         <source>Programs (*.exe)</source>
-        <translation type="unfinished"></translation>
+        <translation>Programlar (*.exe)</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="234"/>
         <source>Which Python should run the import?</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarmayı hangi Python çalıştırsın?</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="246"/>
         <source>Choose the EPLAN export archive (.epdz).</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN dışa aktarma arşivini (.epdz) seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="248"/>
         <source>The file %1 does not exist.</source>
-        <translation type="unfinished">%1 Dosyası mevcut değil.</translation>
+        <translation>%1 dosyası mevcut değil.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="250"/>
         <source>%1 is no EPLAN export archive (.epdz).</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bir EPLAN dışa aktarma arşivi (.epdz) değil.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="252"/>
         <source>Choose where the QElectroTech project is to be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projesinin nereye kaydedileceğini seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="255"/>
         <source>Cancel</source>
-        <translation type="unfinished">İptal</translation>
+        <translation>İptal</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="255"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapat</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="273"/>
         <source>%1 does not start.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 başlamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="279"/>
         <source>%1 did not answer.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yanıt vermedi.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="329"/>
         <source>Checking %1 …</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 denetleniyor …</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="336"/>
         <source>No Python 3 was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python 3 bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="337"/>
         <source>No Python runs the import program:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir Python içe aktarma programını çalıştıramıyor:</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="350"/>
         <source>%1 is open in QElectroTech. Close it first or choose another file.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 QElectroTech içinde açık. Önce onu kapatın veya başka bir dosya seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="356"/>
         <source>%1 already exists. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 zaten var. Değiştirilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="361"/>
         <source>The folder %1 cannot be created.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 klasörü oluşturulamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="378"/>
         <source>The import program (%1) was not found.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı (%1) bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="382"/>
         <source>This QElectroTech is built without scripting, which the import program needs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu QElectroTech, içe aktarma programının gerek duyduğu betik desteği olmadan derlenmiş.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="389"/>
         <source>No Python 3 runs the import program; the reasons are in the output. Import the pages as pictures instead?</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir Python 3 içe aktarma programını çalıştıramıyor; nedenleri çıktıda yer alıyor. Bunun yerine sayfalar resim olarak içe aktarılsın mı?</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="391"/>
         <source>No usable Python found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kullanılabilir bir Python bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="401"/>
         <source>Unpacking %1 …</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 açılıyor …</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="409"/>
         <source>%1 cannot be unpacked: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 açılamıyor: %2</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="410"/>
         <source>The import failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başarısız oldu.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="429"/>
         <source>The import does not start: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başlamıyor: %1</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="434"/>
         <source>The import did not start.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başlamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="441"/>
         <source>Importing %1 … this can take several minutes.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 içe aktarılıyor … bu işlem birkaç dakika sürebilir.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="450"/>
         <source>Without the import program and a Python 3 that runs it, the pages of %1 come in as pictures; parts and conductors need them.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı ve onu çalıştıran bir Python 3 olmadan %1 sayfaları resim olarak gelir; parçalar ve iletkenler için bunlar gereklidir.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="452"/>
         <source>Importing %1 …</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 içe aktarılıyor …</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="459"/>
         <source>The import failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başarısız oldu: %1</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="520"/>
         <source>The import was stopped.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma durduruldu.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="521"/>
         <source>The import failed (exit code %1). The reason is in the output below.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başarısız oldu (çıkış kodu %1). Nedeni aşağıdaki çıktıda yer alıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/eplanproject/eplanprojectimportdialog.cpp" line="532"/>
         <source>Stop the running import?</source>
-        <translation type="unfinished"></translation>
+        <translation>Çalışan içe aktarma durdurulsun mu?</translation>
     </message>
 </context>
 <context>
@@ -10476,17 +10478,17 @@ Written to %4</source>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="178"/>
         <source>Format:</source>
-        <translation></translation>
+        <translation>Biçim:</translation>
     </message>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="181"/>
         <source>PNG (*.png)</source>
-        <translation></translation>
+        <translation>PNG (*.png)</translation>
     </message>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="182"/>
         <source>JPEG (*.jpg)</source>
-        <translation></translation>
+        <translation>JPEG (*.jpg)</translation>
     </message>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="183"/>
@@ -10496,12 +10498,12 @@ Written to %4</source>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="184"/>
         <source>SVG (*.svg)</source>
-        <translation></translation>
+        <translation>SVG (*.svg)</translation>
     </message>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="185"/>
         <source>DXF (*.dxf)</source>
-        <translation></translation>
+        <translation>DXF (*.dxf)</translation>
     </message>
     <message>
         <location filename="../sources/exportpropertieswidget.cpp" line="191"/>
@@ -10590,124 +10592,124 @@ Written to %4</source>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="109"/>
         <source>Find part</source>
-        <translation type="unfinished"></translation>
+        <translation>Parça bul</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="110"/>
         <source>Find part for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 için parça bul</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="117"/>
         <source>Type words: part number, description, manufacturer...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sözcük yazın: parça numarası, açıklama, üretici...</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="121"/>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="182"/>
         <source>Category</source>
-        <translation type="unfinished">Kategori</translation>
+        <translation>Kategori</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="121"/>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="181"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="121"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="122"/>
         <source>Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerilim</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="122"/>
         <source>Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Akım</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="122"/>
         <source>Supplier</source>
-        <translation type="unfinished">Tedarikçi</translation>
+        <translation>Tedarikçi</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="145"/>
         <source>Suits this symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembole uygun</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="151"/>
         <source>No device type lists this symbol: every part is offered</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir cihaz tipi bu sembolü listelemiyor: tüm parçalar sunuluyor</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="152"/>
         <source>Reset filters</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzgeçleri sıfırla</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="155"/>
         <source>Show all parts</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm parçaları göster</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="181"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="181"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="182"/>
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Anma değeri</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="197"/>
         <source>No parts match.</source>
-        <translation type="unfinished"></translation>
+        <translation>Eşleşen parça yok.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="208"/>
         <source>Clear filters</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzgeçleri temizle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="211"/>
         <source>Search all parts</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm parçalarda ara</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="407"/>
         <source>%1 of %2 parts</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 parçadan %1 tanesi</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="409"/>
         <source>Filters on: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Etkin süzgeçler: %1</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="432"/>
         <source>All</source>
-        <translation type="unfinished">Tümü</translation>
+        <translation>Tümü</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="457"/>
         <source>Remove this filter</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu süzgeci kaldır</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="481"/>
         <source>Already used in this project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu projede zaten kullanılıyor</translation>
     </message>
 </context>
 <context>
@@ -10850,7 +10852,23 @@ In a conductor&apos;s formula also:
 You can also assign any other titleblock variable 
 that you create. Text and number inputs are
  also available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Formülünüzde aşağıdaki değişkenleri kullanabilirsiniz:
+ -%prefix: Varsayılan öğe öneki
+ -%l: Öğe satırı
+ -%c: Öğe sütunu
+ -%F: Sayfa adı
+ -%f veya %id: Sayfa kimliği
+ -%total: Toplam sayfa sayısı
+Bir iletkenin formülünde ayrıca:
+ -%wf: İletken fonksiyonu
+ -%wv: İletken gerilimi / protokolü
+ -%wc: İletken rengi
+ -%ws: İletken kesiti
+ -%wt: İletken türü
+ -%wb: İletken kablosu
+Oluşturduğunuz başka herhangi bir antet değişkenini 
+de atayabilirsiniz. Metin ve sayı girişleri
+ de kullanılabilir.</translation>
     </message>
     <message>
         <source>You can use the following variables to your formula:
@@ -10966,52 +10984,52 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="92"/>
         <source>Not specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Belirtilmemiş</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="97"/>
         <source>2-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>2 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="102"/>
         <source>3-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>3 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="107"/>
         <source>4-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>4 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="112"/>
         <source>Multi-level terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Çok seviyeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="117"/>
         <source>Sectionable terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayırmalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="122"/>
         <source>Fuse terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigortalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="127"/>
         <source>Terminal block</source>
-        <translation type="unfinished">Klemens bloğu</translation>
+        <translation>Klemens bloğu</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="132"/>
         <source>Sensor/actuator terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensör/aktüatör klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="137"/>
         <source>Pluggable terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçmeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminaleditor.ui" line="145"/>
@@ -11145,7 +11163,7 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminalmodel.cpp" line="242"/>
         <source>Form</source>
-        <translation type="unfinished">Form</translation>
+        <translation>Biçim</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/freeterminalmodel.cpp" line="243"/>
@@ -11459,27 +11477,27 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="720"/>
         <source>When enabled, report elements (cross-references) across folios with a matching name are automatically chained together. Newly created projects will have this enabled automatically.</source>
-        <translation type="unfinished"></translation>
+        <translation>Etkinleştirildiğinde, sayfalar arasında adı eşleşen referans öğeleri (çapraz referanslar) otomatik olarak birbirine zincirlenir. Yeni oluşturulan projelerde bu seçenek otomatik olarak etkin olur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="727"/>
         <source>Chain folio report elements by</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa referansı öğelerini şuna göre zincirle</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="730"/>
         <source>What two folio report elements must share to be chained together: the label each of them carries, or the function of the wire its terminal holds. A report without a value of its own is never chained. Newly created projects will start with this choice.</source>
-        <translation type="unfinished"></translation>
+        <translation>İki sayfa referansı öğesinin zincirlenebilmesi için ortak olması gereken şey: her birinin taşıdığı etiket veya klemensine bağlı telin fonksiyonu. Kendi değeri olmayan bir referans asla zincirlenmez. Yeni oluşturulan projeler bu seçimle başlar.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="736"/>
         <source>Their label</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiketleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="743"/>
         <source>The function of their conductor</source>
-        <translation type="unfinished"></translation>
+        <translation>İletkenlerinin fonksiyonu</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="848"/>
@@ -11535,7 +11553,7 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1554"/>
         <source>Designation:</source>
         <extracomment>one of the five texts of a cable, one row each in the preferences; the same names the cable properties dialog uses</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tanım:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1574"/>
@@ -11545,7 +11563,7 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1746"/>
         <source>Font of this text written along the cable line; a cable which has its own keeps it.</source>
         <extracomment>tooltip of the font button of one text of a cable in the preferences</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kablo hattı boyunca yazılan bu metnin yazı tipi; kendi yazı tipi olan bir kablo onu korur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1584"/>
@@ -11556,31 +11574,31 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1802"/>
         <source>Set this text back to the default font of the cable texts</source>
         <extracomment>tooltip of the reset button beside a text of a cable in the preferences</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bu metni kablo metinlerinin varsayılan yazı tipine geri döndür</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1597"/>
         <source>Type:</source>
         <extracomment>one of the five texts of a cable, one row each in the preferences; the same names the cable properties dialog uses</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tip:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1640"/>
         <source>Plant (=):</source>
         <extracomment>one of the five texts of a cable, one row each in the preferences; the same names the cable properties dialog uses</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tesis (=):</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1683"/>
         <source>Location (+):</source>
         <extracomment>one of the five texts of a cable, one row each in the preferences; the same names the cable properties dialog uses</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Konum (+):</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1726"/>
         <source>Length:</source>
         <extracomment>one of the five texts of a cable, one row each in the preferences; the same names the cable properties dialog uses</extracomment>
-        <translation type="unfinished">Uzunluk :</translation>
+        <translation>Uzunluk:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1876"/>
@@ -11750,42 +11768,42 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="229"/>
         <source>Outline white and very pale wires in black</source>
-        <translation type="unfinished"></translation>
+        <translation>Beyaz ve çok açık renkli tellerin dış hattını siyah çiz</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="232"/>
         <source>Unchecked, a white wire cannot be seen on a white folio. Applies to every wire, drawing, printing and export.</source>
-        <translation type="unfinished"></translation>
+        <translation>İşaretli değilse, beyaz bir tel beyaz sayfada görünmez. Tüm tellere, çizime, yazdırmaya ve dışa aktarmaya uygulanır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="249"/>
         <source>Show the destination terminal of each cable core in terminal strip plans</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens planlarında her kablo damarının hedef klemensini göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="252"/>
         <source>Show the destination device and terminal for each connected core in the cable&apos;s destination box.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablonun hedef kutusunda, bağlı her damar için hedef cihazı ve klemensi göster.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="271"/>
         <source>Colour of new structure boxes</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni yapı kutularının rengi</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="278"/>
         <source>A structure box is drawn in this colour, its name too, so that it is told apart from wires and drawn shapes. Each box can take another colour in its properties. Black by default.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusu, tellerden ve çizilmiş şekillerden ayırt edilebilmesi için adıyla birlikte bu renkte çizilir. Her kutu, özelliklerinden başka bir renk alabilir. Varsayılan olarak siyahtır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="294"/>
         <source>As soon as a structure box is drawn, its plant, location and prefix are asked for. Cancelled, the box stays empty. Unticked by default: they are entered afterwards in its properties.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusu çizilir çizilmez tesisi, konumu ve öneki sorulur. İptal edilirse kutu boş kalır. Varsayılan olarak işaretsizdir: bunlar sonradan kutunun özelliklerinden girilir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="297"/>
         <source>Ask for the place of a structure box when it is drawn</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusu çizildiğinde yerini sor</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="321"/>
@@ -11800,17 +11818,17 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="378"/>
         <source>Zoom when following a cross reference:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir çapraz referans izlenirken yakınlaştırma:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="394"/>
         <source>A jump along a cross reference or a folio report shows its target in the middle of the view, at this zoom at least; closer views stay as they are.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir çapraz referans veya sayfa referansı üzerinden yapılan atlama, hedefini görünümün ortasında ve en az bu yakınlaştırmayla gösterir; daha yakın görünümler olduğu gibi kalır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="397"/>
         <source>Whole folio</source>
-        <translation type="unfinished">Sayfanın tamamı</translation>
+        <translation>Sayfanın tamamı</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="449"/>
@@ -11820,7 +11838,7 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="508"/>
         <source>Frame selected symbols clearly, in the highlight colour</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili sembolleri vurgu renginde belirgin biçimde çerçevele</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="518"/>
@@ -11830,42 +11848,42 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="534"/>
         <source>The pointer and the crosshair jump from grid point to grid point only while something is placed or dragged; otherwise they follow the mouse, so small items are easy to grab. What is placed still lands on the grid.</source>
-        <translation type="unfinished"></translation>
+        <translation>İmleç ve artı imleç yalnızca bir şey yerleştirilirken veya sürüklenirken ızgara noktasından ızgara noktasına atlar; diğer durumlarda fareyi izler, böylece küçük öğeler kolayca tutulur. Yerleştirilen şey yine ızgaraya oturur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="537"/>
         <source>Pointer on the grid only while placing</source>
-        <translation type="unfinished"></translation>
+        <translation>İmleç yalnızca yerleştirme sırasında ızgarada</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="574"/>
         <source>In a project with &quot;auto conductor&quot; but without automatic connections: dragging a corner, T-junction or folio report being placed puts one on every wire the drag crosses, each joined once by an ordinary wire.</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;Otomatik iletken&quot; özelliği olan ancak otomatik bağlantıları olmayan bir projede: yerleştirilmekte olan bir köşe, T bağlantısı veya sayfa referansı sürüklendiğinde, sürüklemenin kestiği her tele bir tane yerleştirilir ve her biri sıradan bir telle bir kez bağlanır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="577"/>
         <source>With &quot;auto conductor&quot;, a drag places a connection symbol on every wire it crosses</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;Otomatik iletken&quot; ile, sürükleme kestiği her tele bir bağlantı sembolü yerleştirir</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="584"/>
         <source>Dragging with Ctrl held copies the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl basılıyken sürüklemek seçimi kopyalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="591"/>
         <source>Duplicate: the copy follows the mouse until a click</source>
-        <translation type="unfinished"></translation>
+        <translation>Çoğalt: kopya, tıklanana kadar fareyi izler</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="598"/>
         <source>After placing a device&apos;s head, ask how to place the parts of its device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihazın baş parçası yerleştirildikten sonra, cihaz tipinin parçalarının nasıl yerleştirileceğini sor</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="601"/>
         <source>One by one, each following the mouse; all side by side to the right of the head; or not now, which leaves them free in the Device Navigator. Unticked by default: placing the head places nothing more.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her biri fareyi izleyerek tek tek; tümü baş parçanın sağında yan yana; ya da şimdi değil, bu durumda parçalar Cihaz gezgininde boş kalır. Varsayılan olarak işaretsizdir: baş parçanın yerleştirilmesi başka hiçbir şey yerleştirmez.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="667"/>
@@ -11980,22 +11998,22 @@ atayabilirsiz. Metin ve sayı girişleri ayrıca mevcut.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="855"/>
         <source>List folios by group and sub-group in the Projects panel</source>
-        <translation type="unfinished"></translation>
+        <translation>Projeler panelinde sayfaları gruba ve alt gruba göre listele</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="858"/>
         <source>A folio with no group of its own is listed under its plant and location. A level is shown only where it splits the folios, so a project without groups stays a flat list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kendi grubu olmayan bir sayfa, tesisi ve konumu altında listelenir. Bir düzey yalnızca sayfaları böldüğü yerde gösterilir; böylece grupsuz bir proje düz bir liste olarak kalır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="875"/>
         <source>Ask the label and the part of a symbol when it is placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sembol yerleştirildiğinde etiketini ve parçasını sor</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="878"/>
         <source>One small dialog per symbol: its label (the next free one is proposed) and its part number, which brings the device type. Unchecked, a symbol is placed without asking.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her sembol için küçük bir iletişim kutusu: etiketi (bir sonraki boş etiket önerilir) ve cihaz tipini de getiren parça numarası. İşaretli değilse, sembol sorulmadan yerleştirilir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="888"/>
@@ -12026,7 +12044,7 @@ button opening the dialog where the folder prefixes of the company collection ar
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1054"/>
         <source>Create or change the prefix of the company collection&apos;s folders (qet_labels.xml file)</source>
         <extracomment>tooltip of the button opening the prefix configuration dialog of the company collection</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonu klasörlerinin önekini oluştur veya değiştir (qet_labels.xml dosyası)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1071"/>
@@ -12090,12 +12108,12 @@ hint shown when no cable type file is configured yet</extracomment>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1293"/>
         <source>Updating the elements moves a symbol whose insertion point moved</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğelerin güncellenmesi, ekleme noktası taşınmış bir sembolü taşır</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1296"/>
         <source>Project &gt; Update elements from the collections: when a symbol&apos;s drawing was moved as a whole, its insertion point set elsewhere, each placed symbol is moved back by the same offset, so its terminals, conductors and texts stay where they are. Unticked by default: such a symbol keeps its old drawing and is listed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Proje &gt; Öğeleri koleksiyonlardan güncelle: bir sembolün çizimi bütün olarak taşınıp ekleme noktası başka bir yere ayarlandıysa, yerleştirilmiş her sembol aynı öteleme kadar geri taşınır; böylece klemensleri, iletkenleri ve metinleri yerinde kalır. Varsayılan olarak işaretsizdir: böyle bir sembol eski çizimini korur ve listelenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="1330"/>
@@ -12154,12 +12172,12 @@ hint shown when no cable type file is configured yet</extracomment>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="2427"/>
         <source>Off, the default: every dialog starts where it always did -- the pictures folder for a picture, the documents folder for a PDF, and for the others the folder it always opened in. On: it starts in the folder the last file was picked from; pictures and PDFs keep a folder of their own, and a folder that no longer exists sends the dialog back to the standard one. Saving and exporting are not affected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapalı (varsayılan): her iletişim kutusu her zamanki yerinde açılır -- resim için resimler klasörü, PDF için belgeler klasörü, diğerleri için her zaman açıldığı klasör. Açık: son dosyanın seçildiği klasörde açılır; resimler ve PDF&apos;ler kendi klasörlerini korur ve artık var olmayan bir klasör, iletişim kutusunu standart klasöre geri gönderir. Kaydetme ve dışa aktarma etkilenmez.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.ui" line="2430"/>
         <source>Remember the last folder a file was picked from</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosya seçilen son klasörü hatırla</translation>
     </message>
     <message>
         <source>Designation, type, plant, location, length :</source>
@@ -12575,14 +12593,18 @@ hint shown when no cable type file is configured yet</extracomment>
         <source>The company collection folder:
 %1
 does not exist or cannot be reached.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonu klasörü:
+%1
+mevcut değil veya erişilemiyor.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1092"/>
         <source>The company collection folder:
 %1
 does not exist and could not be created.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonu klasörü:
+%1
+mevcut değil ve oluşturulamadı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1094"/>
@@ -12596,14 +12618,16 @@ mevcut değil ve oluşturulamadı.</translation>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1114"/>
         <source>Prefix file cannot be written</source>
-        <translation type="unfinished"></translation>
+        <translation>Önek dosyası yazılamıyor</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1115"/>
         <source>The prefixes of the company collection are kept in:
 %1
 This folder cannot be written, so the prefixes cannot be changed here. Ask whoever manages the company collection, or change the file with write access.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonunun önekleri şurada tutulur:
+%1
+Bu klasöre yazılamıyor, bu nedenle önekler buradan değiştirilemez. Şirket koleksiyonunu yöneten kişiye başvurun veya dosyayı yazma erişimiyle değiştirin.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1126"/>
@@ -12615,7 +12639,9 @@ This folder cannot be written, so the prefixes cannot be changed here. Ask whoev
         <source>The company collection:
 %1
 has no subfolder, so there is no prefix to configure.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonunun:
+%1
+alt klasörü yok, bu nedenle yapılandırılacak önek yok.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/generalconfigurationpage.cpp" line="1130"/>
@@ -12764,27 +12790,27 @@ Any setting other than “No rounding” may cause rendering errors in the proje
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="126"/>
         <source>Digital inputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Dijital girişler</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="127"/>
         <source>Digital outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Dijital çıkışlar</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="128"/>
         <source>Analog inputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Analog girişler</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="129"/>
         <source>Analog outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Analog çıkışlar</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="132"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Yok</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevice.cpp" line="161"/>
@@ -13002,12 +13028,12 @@ Any setting other than “No rounding” may cause rendering errors in the proje
     <message>
         <location filename="../sources/genericdevice/genericdevicewizard.cpp" line="348"/>
         <source>PLC inputs and outputs:</source>
-        <translation type="unfinished"></translation>
+        <translation>PLC girişleri ve çıkışları:</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevicewizard.cpp" line="352"/>
         <source>Marking a side makes the device a PLC: its terminals become the PLC&apos;s inputs or outputs, in the order they are listed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir tarafın işaretlenmesi cihazı PLC yapar: klemensleri, listelendikleri sırayla PLC&apos;nin girişleri veya çıkışları olur.</translation>
     </message>
     <message>
         <location filename="../sources/genericdevice/genericdevicewizard.cpp" line="369"/>
@@ -13148,12 +13174,12 @@ Any setting other than “No rounding” may cause rendering errors in the proje
     <message>
         <location filename="../sources/genericpanel.cpp" line="462"/>
         <source>Folio group: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa grubu: %1</translation>
     </message>
     <message>
         <location filename="../sources/genericpanel.cpp" line="463"/>
         <source>Folio sub-group: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa alt grubu: %1</translation>
     </message>
     <message>
         <location filename="../sources/genericpanel.cpp" line="553"/>
@@ -13576,7 +13602,7 @@ Any setting other than “No rounding” may cause rendering errors in the proje
     <message>
         <location filename="../sources/ui/imagepropertieswidget.ui" line="172"/>
         <source>Layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman</translation>
     </message>
     <message>
         <location filename="../sources/ui/imagepropertieswidget.ui" line="182"/>
@@ -13627,12 +13653,12 @@ Any setting other than “No rounding” may cause rendering errors in the proje
     <message>
         <location filename="../sources/ui/imagepropertieswidget.cpp" line="284"/>
         <source>Change the layer of an image</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir resmin katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/imagepropertieswidget.cpp" line="328"/>
         <source>&lt;None&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;Yok&gt;</translation>
     </message>
     <message>
         <location filename="../sources/ui/imagepropertieswidget.cpp" line="362"/>
@@ -13813,7 +13839,7 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="104"/>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="127"/>
         <source>Layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman:</translation>
     </message>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="262"/>
@@ -13849,7 +13875,7 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="310"/>
         <source>Change the layer of a text</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir metnin katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="351"/>
@@ -13874,7 +13900,7 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="424"/>
         <source>Change the layer of multiple text fields</source>
-        <translation type="unfinished"></translation>
+        <translation>Birden çok metin alanının katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="440"/>
@@ -13884,7 +13910,7 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/ui/inditextpropertieswidget.cpp" line="627"/>
         <source>&lt;None&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;Yok&gt;</translation>
     </message>
 </context>
 <context>
@@ -13975,7 +14001,7 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/itemdescription.cpp" line="52"/>
         <source>Junction</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantı noktası</translation>
     </message>
     <message>
         <location filename="../sources/itemdescription.cpp" line="53"/>
@@ -14055,12 +14081,12 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/itemdescription.cpp" line="123"/>
         <source>Structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Yapı kutusu</translation>
     </message>
     <message>
         <location filename="../sources/itemdescription.cpp" line="124"/>
         <source>Structure box %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Yapı kutusu %1</translation>
     </message>
     <message>
         <location filename="../sources/itemdescription.cpp" line="127"/>
@@ -14124,85 +14150,86 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
     <message>
         <location filename="../sources/labellistexport.cpp" line="342"/>
         <source>Export labels for printing</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiketleri yazdırma için dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="345"/>
         <source>One label per line, for label printer software:</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiket yazıcısı yazılımı için her satırda bir etiket:</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="349"/>
         <source>Device tags (one per device, in folio order)</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz etiketleri (cihaz başına bir tane, sayfa sırasıyla)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="350"/>
         <source>Terminal markers (strip by strip, in strip order)</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens işaretleri (blok blok, blok sırasıyla)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="351"/>
         <source>Cable numbers (in folio order)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablo numaraları (sayfa sırasıyla)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="352"/>
         <source>Wire numbers (one per wire)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel numaraları (tel başına bir tane)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="364"/>
         <source>Full designation (=plant+location-tag)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tam tanım (=tesis+konum-etiket)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="372"/>
         <source>Save as CSV...</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV olarak kaydet...</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="397"/>
         <source>This project has none.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu projede hiç yok.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/labellistexport.cpp" line="399"/>
         <source>%n label(s), the first: %1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n etiket, ilki: %1</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="411"/>
         <source>There are no labels of this kind to export.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dışa aktarılacak bu türden etiket yok.</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="419"/>
         <source>labels</source>
-        <translation type="unfinished"></translation>
+        <translation>etiketler</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="421"/>
         <source>Save As...</source>
-        <translation type="unfinished"></translation>
+        <translation>Farklı kaydet...</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="422"/>
         <source>CSV files (*.csv)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv)</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="427"/>
         <source>Error</source>
-        <translation type="unfinished">Hata</translation>
+        <translation>Hata</translation>
     </message>
     <message>
         <location filename="../sources/labellistexport.cpp" line="427"/>
         <source>Unable to write %1:
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yazılamıyor:
+%2</translation>
     </message>
 </context>
 <context>
@@ -14214,154 +14241,154 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
         <location filename="../sources/ui/layersdialog.cpp" line="359"/>
         <location filename="../sources/ui/layersdialog.cpp" line="570"/>
         <source>Layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="126"/>
         <source>A layer holds lines, shapes, free texts and pictures. What is on a layer switched off is hidden on the screen, in print and in exports.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir katman çizgileri, şekilleri, serbest metinleri ve resimleri içerir. Kapatılmış bir katmandaki öğeler ekranda, çıktıda ve dışa aktarımlarda gizlenir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="136"/>
         <source>Filter:</source>
-        <translation type="unfinished">Filtre:</translation>
+        <translation>Filtre:</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="139"/>
         <source>Search by name or description...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ada veya açıklamaya göre ara...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="148"/>
         <source>Layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="149"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="150"/>
         <source>Color</source>
-        <translation type="unfinished">Renk</translation>
+        <translation>Renk</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="151"/>
         <source>Shown</source>
-        <translation type="unfinished"></translation>
+        <translation>Görünür</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="152"/>
         <source>Print</source>
-        <translation type="unfinished">Yazdır</translation>
+        <translation>Yazdır</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="153"/>
         <source>Locked</source>
-        <translation type="unfinished"></translation>
+        <translation>Kilitli</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="186"/>
         <source>Add new layer...</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni katman ekle...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="188"/>
         <source>Rename layer...</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanı yeniden adlandır...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="189"/>
         <location filename="../sources/ui/layersdialog.cpp" line="383"/>
         <source>Remove layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanı kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="190"/>
         <source>Add to layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmana ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="191"/>
         <location filename="../sources/ui/layersdialog.cpp" line="228"/>
         <location filename="../sources/ui/layersdialog.cpp" line="498"/>
         <source>Remove from layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmandan çıkar</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="192"/>
         <source>Import...</source>
-        <translation type="unfinished">İçe aktar...</translation>
+        <translation>İçe aktar...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="193"/>
         <source>Export...</source>
-        <translation type="unfinished">Dışa aktar...</translation>
+        <translation>Dışa aktar...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="195"/>
         <source>Load standard layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Standart katmanları yükle</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="200"/>
         <location filename="../sources/ui/layersdialog.cpp" line="807"/>
         <source>Elements on selected layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili katmandaki öğeler</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="205"/>
         <source>Folio</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="205"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tür</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="205"/>
         <source>Element / Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğe / Metin</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="224"/>
         <location filename="../sources/ui/layersdialog.cpp" line="494"/>
         <source>Select all</source>
-        <translation type="unfinished">Tümünü seç</translation>
+        <translation>Tümünü seç</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="225"/>
         <location filename="../sources/ui/layersdialog.cpp" line="492"/>
         <source>Show</source>
-        <translation type="unfinished">Görünüm</translation>
+        <translation>Göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="231"/>
         <location filename="../sources/ui/layersdialog.cpp" line="501"/>
         <source>Delete</source>
-        <translation type="unfinished">Sil</translation>
+        <translation>Sil</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="245"/>
         <source>Layer groups: the layers to show together</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman grupları: birlikte gösterilecek katmanlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="260"/>
         <source>Add...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekle...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="261"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="263"/>
         <source>Show this group</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu grubu göster</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="305"/>
@@ -14369,256 +14396,259 @@ Lütfen bunun için gelişmiş editörü kullanın.</translation>
         <location filename="../sources/ui/layersdialog.cpp" line="1517"/>
         <location filename="../sources/ui/layersdialog.cpp" line="1524"/>
         <source>Import layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanları içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="307"/>
         <source>Layer files (*.csv *.qetlayers *.xml);;CSV files (*.csv);;XML files (*.qetlayers *.xml)</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman dosyaları (*.csv *.qetlayers *.xml);;CSV dosyaları (*.csv);;XML dosyaları (*.qetlayers *.xml)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="319"/>
         <location filename="../sources/ui/layersdialog.cpp" line="1460"/>
         <location filename="../sources/ui/layersdialog.cpp" line="1479"/>
         <source>Export layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanları dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="321"/>
         <source>CSV files (*.csv);;XML files (*.qetlayers *.xml)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv);;XML dosyaları (*.qetlayers *.xml)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="333"/>
         <source>Add a layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir katman ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="334"/>
         <location filename="../sources/ui/layersdialog.cpp" line="352"/>
         <source>Name of the layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanın adı:</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="339"/>
         <location filename="../sources/ui/layersdialog.cpp" line="360"/>
         <source>There already is a layer of this name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu adda bir katman zaten var.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="351"/>
         <source>Rename the layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanı yeniden adlandır</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="384"/>
         <source>Layer &quot;%1&quot; still contains %2 element(s).
 Do you really want to remove this layer?
 (The elements will remain on the sheet without a layer.)</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; katmanı hâlâ %2 öğe içeriyor.
+Bu katmanı gerçekten kaldırmak istiyor musunuz?
+(Öğeler katmansız olarak sayfada kalır.)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="565"/>
         <source>Add a layer group</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir katman grubu ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="566"/>
         <source>Name of the group:</source>
-        <translation type="unfinished"></translation>
+        <translation>Grubun adı:</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="571"/>
         <source>There already is a group of this name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu adda bir grup zaten var.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="745"/>
         <source>Reset to individual color</source>
-        <translation type="unfinished"></translation>
+        <translation>Bireysel renge sıfırla</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="746"/>
         <source>Choose color...</source>
-        <translation type="unfinished"></translation>
+        <translation>Renk seç...</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="839"/>
         <source>Folio %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="848"/>
         <source>Frame and title block</source>
-        <translation type="unfinished"></translation>
+        <translation>Çerçeve ve antet</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="849"/>
         <source>Sheet border</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa kenarlığı</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="892"/>
         <location filename="../sources/ui/layersdialog.cpp" line="894"/>
         <source>Structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Yapı kutusu</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="900"/>
         <source>Line</source>
-        <translation type="unfinished">Özellik</translation>
+        <translation>Çizgi</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="902"/>
         <source>Rectangle</source>
-        <translation type="unfinished">Dikdörtgen</translation>
+        <translation>Dikdörtgen</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="904"/>
         <source>Ellipse</source>
-        <translation type="unfinished">Elips</translation>
+        <translation>Elips</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="905"/>
         <source>Polygon</source>
-        <translation type="unfinished">Çokgen</translation>
+        <translation>Çokgen</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="906"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Yol</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="907"/>
         <source>Shape</source>
-        <translation type="unfinished">Şekil</translation>
+        <translation>Şekil</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="916"/>
         <source>Free text</source>
-        <translation type="unfinished"></translation>
+        <translation>Serbest metin</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="921"/>
         <source>Picture</source>
-        <translation type="unfinished">Resim</translation>
+        <translation>Resim</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="930"/>
         <source>Symbol text</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol metni</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="947"/>
         <source>Wire number</source>
-        <translation type="unfinished">Tel numarası</translation>
+        <translation>Tel numarası</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="952"/>
         <location filename="../sources/ui/layersdialog.cpp" line="967"/>
         <source>Cross-reference</source>
-        <translation type="unfinished">Çapraz referans</translation>
+        <translation>Çapraz referans</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="971"/>
         <source>Symbol</source>
-        <translation type="unfinished">Sembol</translation>
+        <translation>Sembol</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="979"/>
         <source>Text</source>
-        <translation type="unfinished">Metin</translation>
+        <translation>Metin</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="984"/>
         <source>Element</source>
-        <translation type="unfinished">Öğe</translation>
+        <translation>Öğe</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="997"/>
         <source>Elements on layer &quot;%1&quot; (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; katmanındaki öğeler (%2)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1192"/>
         <source>Delete selected layer elements</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili katman öğelerini sil</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1340"/>
         <source>Choose layer color</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman rengini seç</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1461"/>
         <source>Unable to open file for writing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosya yazma için açılamıyor: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1480"/>
         <source>Layers exported successfully.</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar başarıyla dışa aktarıldı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1493"/>
         <source>Unable to open file for reading: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosya okuma için açılamıyor: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1518"/>
         <source>No valid layers found in file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosyada geçerli katman bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1525"/>
         <source>Successfully imported %1 layers.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 katman başarıyla içe aktarıldı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1579"/>
         <source>Unknown layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilinmeyen katman</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1583"/>
         <source>The symbol uses layer &quot;%1&quot;, which does not exist in this project yet.
 How would you like to proceed?</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol, bu projede henüz bulunmayan &quot;%1&quot; katmanını kullanıyor.
+Nasıl devam etmek istersiniz?</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1591"/>
         <source>Create new layer &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni &quot;%1&quot; katmanını oluştur</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1597"/>
         <source>Description:</source>
-        <translation type="unfinished">Açıklama:</translation>
+        <translation>Açıklama:</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1599"/>
         <source>Optional (e.g. Klimatechnik)</source>
-        <translation type="unfinished"></translation>
+        <translation>İsteğe bağlı (örn. İklimlendirme)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1605"/>
         <source>Assign to existing layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mevcut katmana ata:</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1633"/>
         <source>Place without a layer (default)</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmansız yerleştir (varsayılan)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1654"/>
         <source>Use this choice as default for further unknown layers in this project (do not ask again)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu seçimi bu projedeki diğer bilinmeyen katmanlar için varsayılan olarak kullan (tekrar sorma)</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="1658"/>
         <source>You can re-enable this prompt anytime in Project &gt; Properties.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu soruyu istediğiniz zaman Proje &gt; Özellikler bölümünden yeniden etkinleştirebilirsiniz.</translation>
     </message>
 </context>
 <context>
@@ -14871,7 +14901,7 @@ Bring them into one terminal strip first.</source>
     <message>
         <location filename="../sources/ui/linksingleelementwidget.cpp" line="697"/>
         <source>This device has no free contact of this kind: every part of its device type is drawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihazın bu türden boş kontağı yok: cihaz tipinin tüm parçaları çizilmiş.</translation>
     </message>
     <message>
         <location filename="../sources/ui/linksingleelementwidget.cpp" line="747"/>
@@ -14894,22 +14924,22 @@ Bring them into one terminal strip first.</source>
     <message>
         <location filename="../sources/factory/ui/listquerywidget.h" line="72"/>
         <source>The table shows the project&apos;s devices, one row each: reference, description, designation, article, number of symbols and first sheet. It follows the labels and the information of the symbols.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablo, projenin cihazlarını her biri bir satırda gösterir: referans, açıklama, tanım, ürün, sembol sayısı ve ilk sayfa. Sembollerin etiketlerini ve bilgilerini izler.</translation>
     </message>
     <message>
         <location filename="../sources/factory/ui/listquerywidget.h" line="76"/>
         <source>The table shows the project&apos;s wires, one row each: wire number, both ends as device:terminal, cable, core and sheet. It follows the wiring and the labels.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablo, projenin tellerini her biri bir satırda gösterir: tel numarası, cihaz:klemens biçiminde her iki uç, kablo, damar ve sayfa. Kablajı ve etiketleri izler.</translation>
     </message>
     <message>
         <location filename="../sources/factory/ui/listquerywidget.h" line="80"/>
         <source>The table shows the I/O of the project&apos;s PLCs, one row per entry: PLC, address, type, function, comment, the device wired to it and its sheet. It follows the PLC&apos;s I/O table.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablo, projedeki PLC&apos;lerin G/Ç&apos;lerini her girdi bir satırda olacak şekilde gösterir: PLC, adres, tip, fonksiyon, yorum, ona bağlanan cihaz ve sayfası. PLC&apos;nin G/Ç tablosunu izler.</translation>
     </message>
     <message>
         <location filename="../sources/factory/ui/listquerywidget.h" line="84"/>
         <source>The table shows the project&apos;s signals, one row each: the wire numbers and names of one potential, its type, the terminals it joins and the sheets it is on. It follows the wiring.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablo, projenin sinyallerini her biri bir satırda gösterir: bir potansiyelin tel numaraları ve adları, türü, birleştirdiği klemensler ve bulunduğu sayfalar. Kablajı izler.</translation>
     </message>
 </context>
 <context>
@@ -15031,7 +15061,7 @@ Bu ayar QElectroTech&apos;i yapılandır &gt; Genel &gt; Projeler bölümündedi
     <message>
         <location filename="../sources/ui/macrolabelsdialog.cpp" line="35"/>
         <source>Enter the labels, texts and values of this macro. Accept All takes the labels proposed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu makronun etiketlerini, metinlerini ve değerlerini girin. Tümünü kabul et, önerilen etiketleri alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/macrolabelsdialog.cpp" line="42"/>
@@ -15056,7 +15086,7 @@ Bu ayar QElectroTech&apos;i yapılandır &gt; Genel &gt; Projeler bölümündedi
     <message>
         <location filename="../sources/ui/macrolabelsdialog.cpp" line="49"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Değer</translation>
     </message>
     <message>
         <location filename="../sources/ui/macrolabelsdialog.cpp" line="50"/>
@@ -15202,12 +15232,12 @@ qet MCP sunucusuyla: onu qet_recording_read ile oku, aynı şeyi genel olarak ya
     <message>
         <location filename="../sources/ui/masterpropertieswidget.cpp" line="315"/>
         <source>That link cannot be made</source>
-        <translation type="unfinished">Bu bağlantı yapılamaz</translation>
+        <translation>Bu bağlantı yapılamaz</translation>
     </message>
     <message>
         <location filename="../sources/ui/masterpropertieswidget.cpp" line="316"/>
         <source>This device has no free contact of this kind: every part of its device type is drawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihazın bu türden boş kontağı yok: cihaz tipinin tüm parçaları çizilmiş.</translation>
     </message>
     <message>
         <location filename="../sources/ui/masterpropertieswidget.cpp" line="349"/>
@@ -15279,22 +15309,22 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="60"/>
         <source>Edit entry</source>
-        <translation type="unfinished">Girdiyi düzenle</translation>
+        <translation>Girdiyi düzenle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="61"/>
         <source>Edit the item. Fields left empty stay empty in the file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğeyi düzenleyin. Boş bırakılan alanlar dosyada boş kalır.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="104"/>
         <source>e.g. 80.5</source>
-        <translation type="unfinished">örn. 80.5</translation>
+        <translation>örn. 80.5</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="105"/>
         <source>Decimal number with a dot as separator (e.g. 80.5)</source>
-        <translation type="unfinished">Ayırıcı olarak nokta kullanılan ondalık sayı (örn. 80.5)</translation>
+        <translation>Ayırıcı olarak nokta kullanılan ondalık sayı (örn. 80.5)</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="122"/>
@@ -15309,12 +15339,12 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="178"/>
         <source>Unfinished number</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamamlanmamış sayı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="179"/>
         <source>Finish the number or empty the field.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayıyı tamamlayın veya alanı boşaltın.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialentrydialog.cpp" line="189"/>
@@ -15350,12 +15380,12 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materiallist.cpp" line="905"/>
         <source>The entry to edit no longer exists in the file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Düzenlenecek girdi artık dosyada yok.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materiallist.cpp" line="983"/>
         <source>The selected entry no longer exists in the file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili girdi artık dosyada yok.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materiallist.cpp" line="1136"/>
@@ -15390,37 +15420,37 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="79"/>
         <source>Group:</source>
-        <translation type="unfinished"></translation>
+        <translation>Grup:</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="86"/>
         <source>Group list entries by manufacturer, category, or show a flat list</source>
-        <translation type="unfinished"></translation>
+        <translation>Liste girdilerini üreticiye veya kategoriye göre grupla ya da düz bir liste göster</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="93"/>
         <source>Filter:</source>
-        <translation type="unfinished">Filtre:</translation>
+        <translation>Filtre:</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="102"/>
         <source>Disable filtering or choose a field to filter by</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzmeyi devre dışı bırak veya süzülecek bir alan seç</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="118"/>
         <source>Select the value to filter by</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzülecek değeri seç</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="142"/>
         <source>Article number</source>
-        <translation type="unfinished">Ürün numarası</translation>
+        <translation>Ürün numarası</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="147"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="155"/>
@@ -15430,56 +15460,56 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="191"/>
         <source>Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Alan</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="196"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Değer</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="210"/>
         <source>New — Add a new item to the list</source>
         <extracomment>button adding a new row to the material list file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Yeni — Listeye yeni bir öğe ekle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="223"/>
         <source>Edit — Edit the selected item in the list</source>
         <extracomment>button editing the selected row in the material list file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Düzenle — Listede seçili öğeyi düzenle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="236"/>
         <source>Duplicate — Duplicate the selected item in the list</source>
         <extracomment>button duplicating the selected row in the material list file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Çoğalt — Listede seçili öğeyi çoğalt</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="249"/>
         <source>Remove — Remove selected item(s) from the list</source>
         <extracomment>button removing the selected row(s) from the material list file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kaldır — Seçili öğeleri listeden kaldır</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="259"/>
         <source>Import... — Import entries from a CSV file into the materials list</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktar... — Bir CSV dosyasındaki girdileri malzeme listesine aktar</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="269"/>
         <source>Export... — Export all, visible, or selected entries to a CSV file</source>
-        <translation type="unfinished"></translation>
+        <translation>Dışa aktar... — Tüm, görünür veya seçili girdileri bir CSV dosyasına aktar</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="279"/>
         <source>Settings — Open QElectroTech settings to configure the materials list file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayarlar — Malzeme listesi dosyasını yapılandırmak için QElectroTech ayarlarını aç</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.ui" line="330"/>
         <source>Save</source>
-        <translation type="unfinished">Kaydet</translation>
+        <translation>Kaydet</translation>
     </message>
     <message>
         <source>Add a new item to the list</source>
@@ -15505,28 +15535,28 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="85"/>
         <source>e.g. 80.5</source>
-        <translation type="unfinished">örn. 80.5</translation>
+        <translation>örn. 80.5</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="196"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Yok</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="197"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="198"/>
         <source>Category</source>
-        <translation type="unfinished">Kategori</translation>
+        <translation>Kategori</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="201"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="279"/>
         <source>Off</source>
-        <translation type="unfinished">Kapalı</translation>
+        <translation>Kapalı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="259"/>
@@ -15546,13 +15576,13 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="298"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="304"/>
         <source>All</source>
-        <translation type="unfinished">Tümü</translation>
+        <translation>Tümü</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="325"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="385"/>
         <source>(Empty)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Boş)</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="456"/>
@@ -15567,12 +15597,12 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="514"/>
         <source>Edit on several lines</source>
-        <translation type="unfinished">Birden çok satırda düzenle</translation>
+        <translation>Birden çok satırda düzenle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="556"/>
         <source>Editing entry</source>
-        <translation type="unfinished"></translation>
+        <translation>Girdi düzenleniyor</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="753"/>
@@ -15587,22 +15617,22 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="804"/>
         <source>Unfinished number</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamamlanmamış sayı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="805"/>
         <source>Finish the number or empty the field.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayıyı tamamlayın veya alanı boşaltın.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="817"/>
         <source>Nothing filled in</source>
-        <translation type="unfinished">Hiçbir şey doldurulmadı</translation>
+        <translation>Hiçbir şey doldurulmadı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="818"/>
         <source>Fill in at least one field to create an entry.</source>
-        <translation type="unfinished">Bir girdi oluşturmak için en az bir alanı doldurun.</translation>
+        <translation>Bir girdi oluşturmak için en az bir alanı doldurun.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="830"/>
@@ -15621,43 +15651,43 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
     <message numerus="yes">
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="944"/>
         <source>Export Materials List (%n item(s) selected for export)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Malzeme listesini dışa aktar (dışa aktarma için %n öğe seçildi)</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="946"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1011"/>
         <source>CSV files (*.csv);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="960"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="967"/>
         <source>Export Materials List</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesini dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="961"/>
         <source>Unable to write the export file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dışa aktarma dosyası yazılamıyor.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="968"/>
         <source>Exported %n entry(s) to %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n girdi %1 konumuna aktarıldı.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="983"/>
         <source>Export Visible (%1)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Görünenleri dışa aktar (%1)...</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="987"/>
         <source>Export All (%1)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tümünü dışa aktar (%1)...</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1009"/>
@@ -15667,44 +15697,44 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1064"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1072"/>
         <source>Import Materials List</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesini içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1022"/>
         <source>Unable to read the import file.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma dosyası okunamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1029"/>
         <source>The selected file contains no entries.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili dosya hiç girdi içermiyor.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1040"/>
         <source>%n imported entry(s) share an existing item number with different values.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>İçe aktarılan %n girdi, farklı değerlerle mevcut bir ürün numarasını paylaşıyor.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1043"/>
         <source>Update existing</source>
-        <translation type="unfinished"></translation>
+        <translation>Mevcutları güncelle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1044"/>
         <source>Skip existing</source>
-        <translation type="unfinished"></translation>
+        <translation>Mevcutları atla</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1045"/>
         <source>Keep both</source>
-        <translation type="unfinished"></translation>
+        <translation>İkisini de koru</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1065"/>
         <source>Unable to save the imported entries.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarılan girdiler kaydedilemiyor.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1073"/>
@@ -15712,78 +15742,81 @@ Yine de bu bağımlı kontağı bağlamak istiyor musunuz?</translation>
 Added: %1
 Updated: %2
 Skipped: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma tamamlandı.
+Eklenen: %1
+Güncellenen: %2
+Atlanan: %3</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1133"/>
         <source>Copy</source>
-        <translation type="unfinished">Kopyala</translation>
+        <translation>Kopyala</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1137"/>
         <source>Select All</source>
-        <translation type="unfinished">Tümünü seç</translation>
+        <translation>Tümünü seç</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1161"/>
         <source>Duplicate material entry</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme girdisini çoğalt</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1162"/>
         <source>Unable to duplicate selected entry in the material list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesindeki seçili girdi çoğaltılamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1183"/>
         <source>Are you sure you want to remove &quot;%1&quot; from the material list?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; malzeme listesinden kaldırılsın mı?</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1184"/>
         <source>selected item</source>
-        <translation type="unfinished"></translation>
+        <translation>seçili öğe</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1186"/>
         <source>Are you sure you want to remove %1 selected items from the material list?</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili %1 öğeyi malzeme listesinden kaldırmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1192"/>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1210"/>
         <source>Remove material entry</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme girdisini kaldır</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1211"/>
         <source>Unable to remove selected entry from the material list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seçili girdi malzeme listesinden kaldırılamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1225"/>
         <source>New</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1229"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Düzenle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1233"/>
         <source>Duplicate</source>
-        <translation type="unfinished">Çoğalt</translation>
+        <translation>Çoğalt</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1237"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/materialselectiondialog.cpp" line="1242"/>
         <source>Export...</source>
-        <translation type="unfinished">Dışa aktar...</translation>
+        <translation>Dışa aktar...</translation>
     </message>
 </context>
 <context>
@@ -15799,7 +15832,7 @@ Skipped: %3</source>
     <message>
         <location filename="../sources/ui/multielementinfowidget.cpp" line="463"/>
         <source>Layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman:</translation>
     </message>
     <message>
         <location filename="../sources/ui/multielementinfowidget.cpp" line="501"/>
@@ -15841,7 +15874,7 @@ Skipped: %3</source>
     <message>
         <location filename="../sources/ui/multielementinfowidget.cpp" line="717"/>
         <source>Default (none)</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan (yok)</translation>
     </message>
     <message>
         <location filename="../sources/ui/multielementinfowidget.cpp" line="747"/>
@@ -16343,79 +16376,79 @@ Skipped: %3</source>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="45"/>
         <source>Check open wire ends</source>
-        <translation type="unfinished"></translation>
+        <translation>Açık tel uçlarını denetle</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="52"/>
         <source>Each row is a wire that leads nowhere: to a folio report linked to no other report, into a junction on one side only, or on a potential that reaches one symbol terminal or none. Click a row to select its wires.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her satır hiçbir yere varmayan bir teldir: başka hiçbir referansa bağlı olmayan bir sayfa referansına giden, bir bağlantı noktasına yalnızca tek taraftan giren veya tek bir sembol klemensine ulaşan ya da hiçbirine ulaşmayan bir potansiyel üzerindeki tel. Tellerini seçmek için bir satıra tıklayın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="60"/>
         <source>Problem</source>
-        <translation type="unfinished"></translation>
+        <translation>Sorun</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="60"/>
         <source>Folio</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="60"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozisyon</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="60"/>
         <source>Symbol</source>
-        <translation type="unfinished">Sembol</translation>
+        <translation>Sembol</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="60"/>
         <source>Wires</source>
-        <translation type="unfinished"></translation>
+        <translation>Teller</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="71"/>
         <source>Refresh</source>
-        <translation type="unfinished">Yenile</translation>
+        <translation>Yenile</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="86"/>
         <source>Folio report linked to no other report</source>
-        <translation type="unfinished"></translation>
+        <translation>Başka hiçbir referansa bağlı olmayan sayfa referansı</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="88"/>
         <source>Junction with one wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Tek telli bağlantı noktası</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="93"/>
         <source>Wires that reach no symbol terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir sembol klemensine ulaşmayan teller</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="94"/>
         <source>Wires that reach only one symbol terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca bir sembol klemensine ulaşan teller</translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="119"/>
         <source>Every wire leads somewhere.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her tel bir yere varıyor.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/openwireendsdialog.cpp" line="121"/>
         <source>%n place(s) where wires stop and go nowhere.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Tellerin bitip hiçbir yere gitmediği %n yer.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/openwireendsdialog.cpp" line="178"/>
         <source>These wires no longer exist. Refresh the results.</source>
-        <translation type="unfinished">Bu teller artık yok. Sonuçları yenileyin.</translation>
+        <translation>Bu teller artık yok. Sonuçları yenileyin.</translation>
     </message>
 </context>
 <context>
@@ -16435,142 +16468,142 @@ Skipped: %3</source>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="37"/>
         <source>Power cable</source>
-        <translation type="unfinished"></translation>
+        <translation>Güç kablosu</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="38"/>
         <source>Instrument cable</source>
-        <translation type="unfinished"></translation>
+        <translation>Enstrüman kablosu</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="39"/>
         <source>Control cable</source>
-        <translation type="unfinished"></translation>
+        <translation>Kumanda kablosu</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="40"/>
         <source>Data cable</source>
-        <translation type="unfinished"></translation>
+        <translation>Veri kablosu</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="41"/>
         <source>Contactor</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontaktör</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="42"/>
         <source>Relay</source>
-        <translation type="unfinished"></translation>
+        <translation>Röle</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="43"/>
         <source>Power supply</source>
-        <translation type="unfinished"></translation>
+        <translation>Güç kaynağı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="44"/>
         <source>Fuse</source>
-        <translation type="unfinished">Sigorta</translation>
+        <translation>Sigorta</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="45"/>
         <source>Overload</source>
-        <translation type="unfinished"></translation>
+        <translation>Aşırı yük rölesi</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="46"/>
         <source>Circuit breaker</source>
-        <translation type="unfinished"></translation>
+        <translation>Devre kesici</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="47"/>
         <source>Motor starter</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor yol verici</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="48"/>
         <source>Terminal</source>
-        <translation type="unfinished">Klemens</translation>
+        <translation>Klemens</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="49"/>
         <source>Connector</source>
-        <translation type="unfinished"></translation>
+        <translation>Konnektör</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="50"/>
         <source>PLC</source>
-        <translation type="unfinished">PLC</translation>
+        <translation>PLC</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="51"/>
         <source>Sensor</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensör</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="52"/>
         <source>Switch</source>
-        <translation type="unfinished"></translation>
+        <translation>Şalter</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="53"/>
         <source>Push button</source>
-        <translation type="unfinished"></translation>
+        <translation>Buton</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="54"/>
         <source>Pilot light</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinyal lambası</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="55"/>
         <source>Motor</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="56"/>
         <source>Transformers</source>
-        <translation type="unfinished"></translation>
+        <translation>Transformatörler</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="57"/>
         <source>Enclosure</source>
-        <translation type="unfinished"></translation>
+        <translation>Pano</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="58"/>
         <source>Drive</source>
-        <translation type="unfinished"></translation>
+        <translation>Sürücü</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="59"/>
         <source>Valve</source>
-        <translation type="unfinished"></translation>
+        <translation>Valf</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="60"/>
         <source>Busbar and link</source>
-        <translation type="unfinished"></translation>
+        <translation>Bara ve köprü</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="61"/>
         <source>Rail and trunking</source>
-        <translation type="unfinished"></translation>
+        <translation>Ray ve kablo kanalı</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="62"/>
         <source>Marking</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiketleme</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="63"/>
         <source>Accessory</source>
-        <translation type="unfinished"></translation>
+        <translation>Aksesuar</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/partcategory.cpp" line="64"/>
         <source>Other</source>
-        <translation type="unfinished">Diğer</translation>
+        <translation>Diğer</translation>
     </message>
 </context>
 <context>
@@ -16673,92 +16706,92 @@ Skipped: %3</source>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="83"/>
         <source>Parts without a device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi olmayan parçalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="105"/>
         <source>Search part, description or manufacturer...</source>
-        <translation type="unfinished"></translation>
+        <translation>Parça, açıklama veya üretici ara...</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="106"/>
         <source>Only the parts this project uses</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca bu projenin kullandığı parçalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="107"/>
         <source>Use the suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Önerileri kullan</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="108"/>
         <source>Takes the device type of the parts whose devices in this project all have the same one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu projedeki cihazlarının tümü aynı cihaz tipine sahip olan parçalar için o cihaz tipini alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="119"/>
         <source>Also give each type to the symbols of this project with that part and no device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Her tipi, bu projede o parçaya sahip olup cihaz tipi olmayan sembollere de ver</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="141"/>
         <source>The material list %1 does not exist yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 malzeme listesi henüz mevcut değil.</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="149"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="149"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="149"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="150"/>
         <source>Devices here</source>
-        <translation type="unfinished"></translation>
+        <translation>Buradaki cihazlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="150"/>
         <source>Suggested type</source>
-        <translation type="unfinished"></translation>
+        <translation>Önerilen tip</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="150"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="158"/>
         <source>%1 (others too)</source>
         <comment>a suggested device type some devices do not share</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 (başkaları da var)</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/parttypesdialog.cpp" line="183"/>
         <source>%n part(s) of the material list have no device type:</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Malzeme listesindeki %n parçanın cihaz tipi yok:</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/parttypesdialog.cpp" line="184"/>
         <source>%n shown.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n tanesi gösteriliyor.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/parttypesdialog.cpp" line="222"/>
         <source>There is no device type called: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Şu adda bir cihaz tipi yok: %1</translation>
     </message>
 </context>
 <context>
@@ -16785,77 +16818,77 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="57"/>
         <source>PDF page layout</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF sayfa düzeni</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="60"/>
         <source>Paper</source>
-        <translation type="unfinished"></translation>
+        <translation>Kâğıt</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="77"/>
         <source>Custom</source>
-        <translation type="unfinished"></translation>
+        <translation>Özel</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="91"/>
         <source>Size:</source>
-        <translation type="unfinished">Boyut:</translation>
+        <translation>Boyut:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="92"/>
         <source>Width:</source>
-        <translation type="unfinished"></translation>
+        <translation>Genişlik:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="93"/>
         <source>Height:</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükseklik:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="96"/>
         <source>Orientation</source>
-        <translation type="unfinished">Yön</translation>
+        <translation>Yön</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="97"/>
         <source>Portrait</source>
-        <translation type="unfinished">Dikey</translation>
+        <translation>Dikey</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="99"/>
         <source>Landscape</source>
-        <translation type="unfinished">Yatay</translation>
+        <translation>Yatay</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="110"/>
         <source>Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>Kenar boşlukları</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="118"/>
         <source>Left:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sol:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="120"/>
         <source>Right:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sağ:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="122"/>
         <source>Top:</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="124"/>
         <source>Bottom:</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt:</translation>
     </message>
     <message>
         <location filename="../sources/print/pdfpagesetupdialog.cpp" line="141"/>
         <source>Margins are not used while &quot;Use the whole page&quot; is ticked.</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;Tüm sayfayı kullan&quot; işaretliyken kenar boşlukları kullanılmaz.</translation>
     </message>
 </context>
 <context>
@@ -16908,42 +16941,42 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/placecopy.cpp" line="72"/>
         <source>Give the copied plant its wire counters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopyalanan tesise tel sayaçlarını ver</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="240"/>
         <source>The project is read-only.</source>
-        <translation type="unfinished"></translation>
+        <translation>Proje salt okunur.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="242"/>
         <source>A symbol with no plant has no plant to copy.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi olmayan bir sembolün kopyalanacak tesisi yoktur.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="245"/>
         <source>The new name is empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad boş.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="247"/>
         <source>The new name starts or ends with a space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad bir boşlukla başlıyor veya bitiyor.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="249"/>
         <source>The new name is the old one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad eskisiyle aynı.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="253"/>
         <source>The plant &quot;%1&quot; already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; tesisi zaten var.</translation>
     </message>
     <message>
         <location filename="../sources/placecopy.cpp" line="310"/>
         <source>Copy plant %1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tesisini %2 olarak kopyala</translation>
     </message>
 </context>
 <context>
@@ -16951,60 +16984,61 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="211"/>
         <source>Label and part</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiket ve parça</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="219"/>
         <source>Label</source>
-        <translation type="unfinished">Etiket</translation>
+        <translation>Etiket</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="235"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>Seç...</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="241"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="373"/>
         <source>No materials list</source>
-        <translation type="unfinished">Malzeme listesi yok</translation>
+        <translation>Malzeme listesi yok</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="374"/>
         <source>There is no materials list file at this location:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu konumda malzeme listesi dosyası yok:
+%1</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="396"/>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="402"/>
         <source>Device type: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="400"/>
         <source>Place: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Yer: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="404"/>
         <source>No free part of %1 for this symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembol için %1 tipinde boş parça yok</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="406"/>
         <source>Part: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Parça: %1</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="424"/>
         <source>Terminal %1 already exists. Use it again?</source>
         <extracomment>%1 is a terminal&apos;s label, such as &quot;X1:3&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 klemensi zaten var. Yeniden kullanılsın mı?</translation>
     </message>
 </context>
 <context>
@@ -17012,42 +17046,42 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/placerename.cpp" line="73"/>
         <source>Change the new folio defaults and wire counters</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni sayfa varsayılanlarını ve tel sayaçlarını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="224"/>
         <source>A symbol with no plant has nothing to rename.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi olmayan bir sembolde yeniden adlandırılacak bir şey yoktur.</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="226"/>
         <source>A symbol with no location has nothing to rename.</source>
-        <translation type="unfinished"></translation>
+        <translation>Konumu olmayan bir sembolde yeniden adlandırılacak bir şey yoktur.</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="228"/>
         <source>The new name is empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad boş.</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="230"/>
         <source>The new name starts or ends with a space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad bir boşlukla başlıyor veya bitiyor.</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="233"/>
         <source>The new name is the old one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni ad eskisiyle aynı.</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="344"/>
         <source>Rename location %1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 konumunu %2 olarak yeniden adlandır</translation>
     </message>
     <message>
         <location filename="../sources/placerename.cpp" line="345"/>
         <source>Rename plant %1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tesisini %2 olarak yeniden adlandır</translation>
     </message>
 </context>
 <context>
@@ -17055,153 +17089,153 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="54"/>
         <source>Plants and locations</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisler ve konumlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="67"/>
         <source>Double-click a row to go to its first folio</source>
-        <translation type="unfinished"></translation>
+        <translation>İlk sayfasına gitmek için bir satıra çift tıklayın</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="72"/>
         <source>Refresh</source>
-        <translation type="unfinished">Yenile</translation>
+        <translation>Yenile</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="73"/>
         <source>Rename plant...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi yeniden adlandır...</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="75"/>
         <source>Changes this plant&apos;s name everywhere in the project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu tesisin adını projenin her yerinde değiştirir</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="76"/>
         <source>Rename location...</source>
-        <translation type="unfinished"></translation>
+        <translation>Konumu yeniden adlandır...</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="78"/>
         <source>Changes this location&apos;s name in its plant, everywhere in the project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu konumun adını, tesisi içinde ve projenin her yerinde değiştirir</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="79"/>
         <source>Copy plant...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi kopyala...</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="81"/>
         <source>Copies this plant&apos;s folios with everything on them under a new plant name</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu tesisin sayfalarını, üzerlerindeki her şeyle birlikte yeni bir tesis adı altında kopyalar</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="111"/>
         <source>(none)</source>
-        <translation type="unfinished">(yok)</translation>
+        <translation>(yok)</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="128"/>
         <source>%n plant and location row(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n tesis ve konum satırı.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="165"/>
         <source>Reading the folios...</source>
-        <translation type="unfinished">Sayfalar okunuyor...</translation>
+        <translation>Sayfalar okunuyor...</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="178"/>
         <source>Reading folio %1 of %2...</source>
-        <translation type="unfinished">Sayfa okunuyor: %1 / %2...</translation>
+        <translation>Sayfa okunuyor: %1 / %2...</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="221"/>
         <source>Rename location</source>
-        <translation type="unfinished"></translation>
+        <translation>Konumu yeniden adlandır</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="221"/>
         <source>Rename plant</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi yeniden adlandır</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="222"/>
         <source>New name for the location %1 of plant %2:</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 tesisindeki %1 konumu için yeni ad:</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="223"/>
         <source>New name for the plant %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tesisi için yeni ad:</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="234"/>
         <source>&quot;%1&quot; already exists. The two will become one. Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; zaten var. İkisi tek olacak. Devam edilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="241"/>
         <source>Both plants have wire numbers counted. Which counters should &quot;%1&quot; keep?</source>
-        <translation type="unfinished"></translation>
+        <translation>Her iki tesisin de sayılmış tel numaraları var. &quot;%1&quot; hangi sayaçları korusun?</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="243"/>
         <source>The higher number of each</source>
-        <translation type="unfinished"></translation>
+        <translation>Her birinin yüksek olanı</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="244"/>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="245"/>
         <source>Those of %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tesisininkiler</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="256"/>
         <source>Not every folio could be read, so nothing was renamed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm sayfalar okunamadı, bu nedenle hiçbir şey yeniden adlandırılmadı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="257"/>
         <source>The project does not store &quot;%1&quot; anywhere that can be renamed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Proje &quot;%1&quot; adını yeniden adlandırılabilecek hiçbir yerde saklamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="288"/>
         <source>Copy plant</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisi kopyala</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="289"/>
         <source>Name of the copy of plant %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tesisinin kopyasının adı:</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="303"/>
         <source>Not every folio could be read, so nothing was copied.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm sayfalar okunamadı, bu nedenle hiçbir şey kopyalanmadı.</translation>
     </message>
     <message>
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="304"/>
         <source>No folio has &quot;%1&quot; as its plant, so there is nothing to copy.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir sayfanın tesisi &quot;%1&quot; değil, bu nedenle kopyalanacak bir şey yok.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="307"/>
         <source>%n folio(s) of plant %1 will be copied as plant %2. Labels are kept: -K1 of the copy is =%2-K1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 tesisinin %n sayfası %2 tesisi olarak kopyalanacak. Etiketler korunur: kopyadaki -K1, =%2-K1 olur.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/plantslocationsdialog.cpp" line="311"/>
         <source>%n symbol(s) on these folios belong to another plant. Their copies keep it, so they have the same designations as the originals.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Bu sayfalardaki %n sembol başka bir tesise ait. Kopyaları bu tesisi korur, dolayısıyla özgünleriyle aynı tanımlara sahip olur.</numerusform>
         </translation>
     </message>
 </context>
@@ -17288,47 +17322,47 @@ Import them? The elements will then receive the next numbers, starting from 1. O
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="51"/>
         <source>Available information</source>
-        <translation type="unfinished">Mevcut bilgiler</translation>
+        <translation>Mevcut bilgiler</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="63"/>
         <source>Add selection</source>
-        <translation type="unfinished">Seçim ekle</translation>
+        <translation>Seçim ekle</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="64"/>
         <source>Delete selection</source>
-        <translation type="unfinished">Seçimi sil</translation>
+        <translation>Seçimi sil</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="65"/>
         <source>go up the selection</source>
-        <translation type="unfinished">Seçimi yukarı taşı</translation>
+        <translation>Seçimi yukarı taşı</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="66"/>
         <source>go down the selection</source>
-        <translation type="unfinished">Seçimi aşağı taşı</translation>
+        <translation>Seçimi aşağı taşı</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="74"/>
         <source>Information to display</source>
-        <translation type="unfinished">Görüntülenecek bilgi</translation>
+        <translation>Görüntülenecek bilgi</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="83"/>
         <source>Custom SQL Query</source>
-        <translation type="unfinished">Özel SQL sorgusu</translation>
+        <translation>Özel SQL sorgusu</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="229"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozisyon</translation>
     </message>
     <message>
         <location filename="../sources/dataBase/ui/plcquerywidget.cpp" line="230"/>
         <source>Sheet position</source>
-        <translation type="unfinished">Sayfa Pozisyonu</translation>
+        <translation>Sayfa Pozisyonu</translation>
     </message>
 </context>
 <context>
@@ -17630,12 +17664,12 @@ Aşağıdaki değişkenler uyumsuz :
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="79"/>
         <source>Also give each type a conductor colour, section and type</source>
-        <translation type="unfinished"></translation>
+        <translation>Her türe ayrıca bir iletken rengi, kesiti ve türü ver</translation>
     </message>
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="82"/>
         <source>Three more columns in the table. Choosing a type on a conductor writes them to the conductor: the wire colour, the section and the kind of wire. A column left empty clears the conductor&apos;s value.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tabloya üç sütun daha ekler. Bir iletkende bir tür seçildiğinde bunlar iletkene yazılır: tel rengi, kesit ve tel türü. Boş bırakılan bir sütun, iletkendeki değeri temizler.</translation>
     </message>
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="89"/>
@@ -17660,17 +17694,17 @@ Aşağıdaki değişkenler uyumsuz :
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="90"/>
         <source>Conductor colour</source>
-        <translation type="unfinished"></translation>
+        <translation>İletken rengi</translation>
     </message>
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="90"/>
         <source>Conductor section</source>
-        <translation type="unfinished">İletken kesiti</translation>
+        <translation>İletken kesiti</translation>
     </message>
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="91"/>
         <source>Conductor type</source>
-        <translation type="unfinished">İletken türü</translation>
+        <translation>İletken türü</translation>
     </message>
     <message>
         <location filename="../sources/ui/potentialtypeswidget.cpp" line="106"/>
@@ -17749,7 +17783,7 @@ Aşağıdaki değişkenler uyumsuz :
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="90"/>
         <source>Company collection prefixes</source>
         <comment>title of the dialog configuring the prefixes of the company collection</comment>
-        <translation type="unfinished"></translation>
+        <translation>Şirket koleksiyonu önekleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="92"/>
@@ -17792,7 +17826,7 @@ Boş bir alan, klasörün üst klasörünün önekini aldığı anlamına gelir.
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="137"/>
         <source>The last column shows the prefix the user collection gives a folder: the user collection is read first, so that prefix is the one used.</source>
         <comment>hint of the company prefix dialog</comment>
-        <translation type="unfinished"></translation>
+        <translation>Son sütun, kullanıcı koleksiyonunun bir klasöre verdiği öneki gösterir: kullanıcı koleksiyonu önce okunur, dolayısıyla kullanılan önek odur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="162"/>
@@ -17835,18 +17869,18 @@ korunsun mu, silinsin mi?</numerusform>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="283"/>
         <source>Used instead (user collection)</source>
         <comment>column header: the prefix the user collection gives the folder, which wins over the company one</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bunun yerine kullanılan (kullanıcı koleksiyonu)</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="288"/>
         <source>no prefix</source>
         <comment>the user collection explicitly gives the folder no prefix</comment>
-        <translation type="unfinished"></translation>
+        <translation>önek yok</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="291"/>
         <source>The user collection gives this folder the prefix &quot;%1&quot;. The user collection is read first, so its symbols get that prefix, not the one set here.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kullanıcı koleksiyonu bu klasöre &quot;%1&quot; önekini veriyor. Kullanıcı koleksiyonu önce okunur, dolayısıyla sembolleri burada ayarlanan öneki değil, o öneki alır.</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="335"/>
@@ -17863,14 +17897,16 @@ korunsun mu, silinsin mi?</numerusform>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="343"/>
         <source>Prefix file updated</source>
-        <translation type="unfinished"></translation>
+        <translation>Önek dosyası güncellendi</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="344"/>
         <source>The file %1 has been rewritten in the form this dialog uses. Every folder keeps its prefix.
 Its previous version was kept as:
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 dosyası bu iletişim kutusunun kullandığı biçimde yeniden yazıldı. Her klasör önekini korur.
+Önceki sürümü şu adla saklandı:
+%2</translation>
     </message>
     <message>
         <location filename="../sources/ui/prefixconfigurationdialog.cpp" line="351"/>
@@ -18234,176 +18270,176 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/projectcheck.cpp" line="124"/>
         <source>Duplicate signals and components</source>
-        <translation type="unfinished">Yinelenen sinyaller ve bileşenler</translation>
+        <translation>Yinelenen sinyaller ve bileşenler</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="125"/>
         <source>Potential types</source>
-        <translation type="unfinished">Potansiyel türleri</translation>
+        <translation>Potansiyel türleri</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="126"/>
         <source>Open wire ends</source>
-        <translation type="unfinished"></translation>
+        <translation>Açık tel uçları</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="127"/>
         <source>Symbols with no wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan semboller</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="128"/>
         <source>Branches between strip terminals</source>
-        <translation type="unfinished"></translation>
+        <translation>Sıra klemensler arasındaki dallanmalar</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="129"/>
         <source>Device types</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipleri</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="130"/>
         <source>Wires per terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens başına tel sayısı</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="131"/>
         <source>Terminal names</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens adları</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="132"/>
         <source>Wires in two cables</source>
-        <translation type="unfinished"></translation>
+        <translation>İki kabloda bulunan teller</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="133"/>
         <source>Symbols with no part number</source>
-        <translation type="unfinished"></translation>
+        <translation>Parça numarası olmayan semboller</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="134"/>
         <source>Unanswered prompts</source>
-        <translation type="unfinished"></translation>
+        <translation>Yanıtlanmamış sorular</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="135"/>
         <source>Wire clearances</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel aralıkları</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="136"/>
         <source>Texts on wires</source>
-        <translation type="unfinished"></translation>
+        <translation>Tellerin üzerindeki metinler</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="158"/>
         <source>Project &gt; Find duplicate signals and components... has the options of this check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu denetimin seçenekleri Proje &gt; Yinelenen sinyalleri ve bileşenleri bul... altındadır.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="160"/>
         <source>Wires of different potential types joined on one potential. Project &gt; Check potential types... lists them too.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tek bir potansiyelde birleşen farklı potansiyel türlerindeki teller. Proje &gt; Potansiyel türlerini denetle... de bunları listeler.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="163"/>
         <source>Wires that run to an unlinked folio report, into a junction on one side only, or reach one symbol terminal. Project &gt; Check open wire ends... lists them too.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlanmamış bir sayfa referansına giden, bir bağlantı noktasına yalnızca tek taraftan giren veya tek bir sembol klemensine ulaşan teller. Proje &gt; Açık tel uçlarını denetle... de bunları listeler.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="167"/>
         <source>Symbols none of whose terminals has a wire. Folio reports are never listed; Options chooses what else is left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir klemensinde tel olmayan semboller. Sayfa referansları asla listelenmez; başka nelerin hariç tutulacağı Seçenekler ile belirlenir.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="170"/>
         <source>Junctions with three wires or more, and no chain set in their symbol, on a wire between two terminal strip terminals. A wire cannot be split between two terminals: make the branch on a terminal.</source>
-        <translation type="unfinished"></translation>
+        <translation>İki sıra klemens arasındaki bir tel üzerinde bulunan, üç veya daha fazla telli ve sembolünde zincir ayarlanmamış bağlantı noktaları. Bir tel iki klemens arasında bölünemez: dallanmayı bir klemens üzerinde yapın.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="174"/>
         <source>Devices not drawn the way their device type says. Project &gt; Check device types... can place the missing parts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipinin belirttiği biçimde çizilmemiş cihazlar. Proje &gt; Cihaz tiplerini denetle... eksik parçaları yerleştirebilir.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="177"/>
         <source>Terminals with more wires than the limit set in Project properties &gt; Wiring.</source>
-        <translation type="unfinished"></translation>
+        <translation>Proje özellikleri &gt; Kablaj bölümünde ayarlanan sınırdan fazla teli olan klemensler.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="180"/>
         <source>Symbols of the project with two terminals of one name, which a wiring list cannot tell apart.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projede aynı ada sahip iki klemensi olan semboller; kablaj listesi bunları birbirinden ayırt edemez.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="183"/>
         <source>Wires set as a core of more than one cable. A wire runs in one cable: the cable core list would show it twice.</source>
-        <translation type="unfinished"></translation>
+        <translation>Birden fazla kablonun damarı olarak ayarlanmış teller. Bir tel tek bir kabloda bulunur: kablo damar listesi onu iki kez gösterirdi.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="186"/>
         <source>Symbols the parts list holds that have no part number. Folio reports, junctions and symbols set to be left out of the bill of materials are not listed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesinde yer alan ancak parça numarası olmayan semboller. Sayfa referansları, bağlantı noktaları ve malzeme listesinden hariç tutulacak şekilde ayarlanmış semboller listelenmez.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="190"/>
         <source>Labels and texts of symbols, wires and folios that still hold a question mark or a ?name: what a macro asks for when it is placed, left unanswered.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembollerin, tellerin ve sayfaların hâlâ soru işareti veya ?ad içeren etiketleri ve metinleri: bir makronun yerleştirilirken sorduğu ve yanıtsız bırakılan değerler.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="194"/>
         <source>Parallel wires of a folio closer than 1 M where they run side by side, or closer than 2 M with a text between them (IEC 61082-1, 7.1.3.4). Off until the project is drawn to scale: switch it on in Project properties.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sayfada yan yana ilerledikleri yerde 1 M&apos;den veya aralarında metin varken 2 M&apos;den daha yakın olan paralel teller (IEC 61082-1, 7.1.3.4). Proje ölçekli çizilene kadar kapalıdır: Proje özelliklerinden açın.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="199"/>
         <source>Wire texts and free texts that cross a wire other than their own (IEC 61082-1, 7.1.3.5). Off until the project is drawn to scale: switch it on in Project properties.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kendi teli dışındaki bir teli kesen tel metinleri ve serbest metinler (IEC 61082-1, 7.1.3.5). Proje ölçekli çizilene kadar kapalıdır: Proje özelliklerinden açın.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="260"/>
         <source>Duplicate signal: %1</source>
-        <translation type="unfinished">Yinelenen sinyal: %1</translation>
+        <translation>Yinelenen sinyal: %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="261"/>
         <source>Duplicate component: %1</source>
-        <translation type="unfinished">Yinelenen bileşen: %1</translation>
+        <translation>Yinelenen bileşen: %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="264"/>
         <source>Duplicate signal: %1 in %2</source>
         <extracomment>%2 is the plant, or the plant and location, such as &quot;=P1+UV1&quot;.</extracomment>
-        <translation type="unfinished">Yinelenen sinyal: %2 içinde %1</translation>
+        <translation>Yinelenen sinyal: %2 içinde %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="265"/>
         <source>Duplicate component: %1 in %2</source>
-        <translation type="unfinished">Yinelenen bileşen: %2 içinde %1</translation>
+        <translation>Yinelenen bileşen: %2 içinde %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="268"/>
         <source>%1 — different part numbers: %2</source>
         <extracomment>%1 is the finding above, %2 the part numbers, &quot;A9, B1&quot;.</extracomment>
-        <translation type="unfinished">%1 — farklı parça numaraları: %2</translation>
+        <translation>%1 — farklı parça numaraları: %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="289"/>
         <source>Potential types are off for this project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Potansiyel türleri bu proje için kapalı.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="295"/>
         <source>One potential with wires of types %1</source>
         <extracomment>%1 is the potential types, such as &quot;L1 / N&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 türlerinde telleri olan tek bir potansiyel</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="298"/>
         <source>%n wire(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n tel</numerusform>
         </translation>
     </message>
     <message>
@@ -18417,202 +18453,202 @@ Give them another numbering first.</source>
 %1 is the symbol&apos;s label, %2 its name, such as &quot;QF1: Circuit breaker&quot;
 ----------
 %1 is the junction, %2 the finding above</extracomment>
-        <translation type="unfinished">%1: %2</translation>
+        <translation>%1: %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="416"/>
         <location filename="../sources/projectcheck.cpp" line="429"/>
         <source>a terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>bir klemens</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="419"/>
         <source>Branch between %1</source>
         <extracomment>%1 lists the strip terminals, such as &quot;X1:1, X2:4&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 arasında dallanma</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="424"/>
         <source>Junction</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantı noktası</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="431"/>
         <source>%n other terminal(s) on the same wire</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Aynı tel üzerinde %n klemens daha</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="451"/>
         <source>No device of the project has a device type.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projedeki hiçbir cihazın cihaz tipi yok.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="462"/>
         <source>%1: the project has no device type %2</source>
         <extracomment>%1 is the device, such as &quot;=P1+CP1-K12&quot;; %2 its device type</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: projede %2 cihaz tipi yok</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="472"/>
         <source>%1: %2 of %n pins drawn</source>
         <extracomment>%1 is the connector, such as &quot;=P1+CP1-X1&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: %n pinden %2 tanesi çizildi</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="476"/>
         <source>Free pin: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş pin: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="480"/>
         <source>%1: %2 of %n parts drawn</source>
         <extracomment>%1 is the device, such as &quot;=P1+CP1-K12&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1: %n parçadan %2 tanesi çizildi</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="484"/>
         <source>Not drawn: %1</source>
         <extracomment>%1 describes the part, such as &quot;simple NO 13 14&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Çizilmedi: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="488"/>
         <source>%n contact(s) more than the device type has</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Cihaz tipindekinden %n kontak fazla</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="496"/>
         <source>Pin %1 is drawn twice</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pini iki kez çizilmiş</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="499"/>
         <source>%1 has no pin %2</source>
         <extracomment>%1 is a connector, such as &quot;X1&quot;, %2 a pin name, such as &quot;7&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 üzerinde %2 pini yok</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="501"/>
         <source>%1: a terminal drawn without a pin name</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: pin adı olmadan çizilmiş bir klemens</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="503"/>
         <source>Beyond the type: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip dışı: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/projectcheck.cpp" line="510"/>
         <source>%n contact(s) linked to no master</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Hiçbir ana öğeye bağlı olmayan %n kontak</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="516"/>
         <source>%1 %2</source>
         <extracomment>%1 is the symbol&apos;s name, %2 its label</extracomment>
-        <translation type="unfinished">%1 %2</translation>
+        <translation>%1 %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="536"/>
         <source>The wiring rules are switched off in Settings &gt; Configure QElectroTech.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablaj kuralları Ayarlar &gt; QElectroTech&apos;i yapılandır bölümünde kapatılmış.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="542"/>
         <source>No limit is set for the wires of a terminal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir klemensin telleri için sınır ayarlanmamış.</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="574"/>
         <source>terminal %1</source>
         <extracomment>%1 numbers the terminals of a symbol, from 1</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>klemens %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="578"/>
         <source>%1: %2 wires, the limit is %3</source>
         <extracomment>%1 is the symbol&apos;s label and terminal, such as &quot;-K1:A1&quot;; %2 and %3 count wires</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2 tel, sınır %3</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="619"/>
         <source>%1: terminals of one name: %2</source>
         <extracomment>%1 is the symbol&apos;s name; %2 the names, such as &quot;L (2), N (2)&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1: aynı adlı klemensler: %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="667"/>
         <source>A wire is a core of two cables: %1</source>
         <extracomment>%1 is the wire&apos;s number, %2 the cables, such as &quot;W1, W2&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bir tel iki kablonun damarı: %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="668"/>
         <source>Wire %1 is a core of two cables: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 teli iki kablonun damarı: %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="670"/>
         <location filename="../sources/projectcheck.cpp" line="785"/>
         <location filename="../sources/projectcheck.cpp" line="803"/>
         <source>Wire</source>
-        <translation type="unfinished">Tel</translation>
+        <translation>Tel</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="776"/>
         <source>Unanswered: %1</source>
         <extracomment>%1 is the symbol&apos;s label, %2 the text that still asks, such as &quot;-K?&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Yanıtlanmamış: %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="777"/>
         <source>%1: unanswered %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: yanıtlanmamış %2</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="780"/>
         <source>Wire: unanswered %1</source>
         <extracomment>%1 is the wire&apos;s text that still asks, such as &quot;?wire&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tel: yanıtlanmamış %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="783"/>
         <source>Text: unanswered %1</source>
         <extracomment>%1 is the folio text that still asks</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Metin: yanıtlanmamış %1</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="812"/>
         <source>%1 more on folio %2 are not listed</source>
         <extracomment>%1 is the number of findings left out, %2 the folio (&quot;3 - Power&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%2 sayfasındaki %1 tane daha listelenmedi</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="851"/>
         <source>%1 and %2 are %3 mm apart with a text between them, less than 2 M (%4 mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ile %2, aralarında bir metin varken %3 mm aralıklı; 2 M&apos;den (%4 mm) az</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="855"/>
         <source>%1 and %2 are %3 mm apart, less than 1 M (%4 mm)</source>
         <extracomment>%1 and %2 are the wires&apos; numbers, %3 the distance in mm, such as &quot;1.5&quot;, %4 one module M in mm, such as &quot;2.5&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 ile %2 arası %3 mm; 1 M&apos;den (%4 mm) az</translation>
     </message>
     <message>
         <location filename="../sources/projectcheck.cpp" line="884"/>
         <source>Text &quot;%1&quot; crosses %2</source>
         <extracomment>%1 is the text, %2 the wire&apos;s number</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; metni %2 öğesini kesiyor</translation>
     </message>
 </context>
 <context>
@@ -18621,136 +18657,136 @@ Give them another numbering first.</source>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="52"/>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="71"/>
         <source>Device</source>
-        <translation type="unfinished">Cihaz</translation>
+        <translation>Cihaz</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="53"/>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="457"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="54"/>
         <source>Designation</source>
-        <translation type="unfinished">Tanım</translation>
+        <translation>Tanım</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="55"/>
         <source>Article</source>
-        <translation type="unfinished"></translation>
+        <translation>Ürün</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="56"/>
         <source>Symbols</source>
-        <translation type="unfinished">Semboller</translation>
+        <translation>Semboller</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="57"/>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="64"/>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="72"/>
         <source>Sheet</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="59"/>
         <source>Wire</source>
-        <translation type="unfinished">Tel</translation>
+        <translation>Tel</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="60"/>
         <source>From</source>
-        <translation type="unfinished"></translation>
+        <translation>Başlangıç</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="61"/>
         <source>To</source>
-        <translation type="unfinished"></translation>
+        <translation>Bitiş</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="62"/>
         <source>Cable</source>
-        <translation type="unfinished">Kablo</translation>
+        <translation>Kablo</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="63"/>
         <source>Core</source>
-        <translation type="unfinished"></translation>
+        <translation>Damar</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="66"/>
         <source>PLC</source>
-        <translation type="unfinished">PLC</translation>
+        <translation>PLC</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="67"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="68"/>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="76"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tür</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="69"/>
         <source>Function</source>
-        <translation type="unfinished">Fonksiyon</translation>
+        <translation>Fonksiyon</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="70"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Yorum</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="74"/>
         <source>Wire numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel numaraları</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="75"/>
         <source>Names</source>
-        <translation type="unfinished"></translation>
+        <translation>Adlar</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="77"/>
         <source>Terminals</source>
-        <translation type="unfinished">Klemensler</translation>
+        <translation>Klemensler</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="78"/>
         <source>Wires</source>
-        <translation type="unfinished"></translation>
+        <translation>Teller</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="79"/>
         <source>First sheet</source>
-        <translation type="unfinished"></translation>
+        <translation>İlk sayfa</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="80"/>
         <source>Sheets</source>
-        <translation type="unfinished">Sayfalar</translation>
+        <translation>Sayfalar</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="455"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revizyon</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="456"/>
         <source>Date</source>
-        <translation type="unfinished">Tarih</translation>
+        <translation>Tarih</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="458"/>
         <source>Author</source>
-        <translation type="unfinished">Yazar</translation>
+        <translation>Yazar</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="459"/>
         <source>Approved by</source>
-        <translation type="unfinished"></translation>
+        <translation>Onaylayan</translation>
     </message>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="463"/>
@@ -18765,7 +18801,7 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/qetgraphicsitem/ViewItem/projectdbmodel.cpp" line="469"/>
         <source>Type PLC in full</source>
-        <translation type="unfinished"></translation>
+        <translation>Tam PLC tipi</translation>
     </message>
 </context>
 <context>
@@ -19023,133 +19059,133 @@ Give them another numbering first.</source>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="379"/>
         <source>Elements without their own plant or location show those of their structure box or folio</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Kendi tesisi veya konumu olmayan öğeler, yapı kutularının veya sayfalarının tesis ve konumunu gösterir</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="382"/>
         <source>The variables %{plant} and %{location} of an element that has none of its own give the plant and location of the structure box around it, else of its folio, as %{structure_id_full} does. Uncheck to show only the element&apos;s own, as before.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Kendi tesisi ve konumu olmayan bir öğenin %{plant} ve %{location} değişkenleri, %{structure_id_full} değişkeninde olduğu gibi, çevresindeki yapı kutusunun, o da yoksa sayfasının tesisini ve konumunu verir. Önceki gibi yalnızca öğenin kendi değerlerini göstermek için işareti kaldırın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="389"/>
         <source>Drawing standard:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Çizim standardı:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="392"/>
         <source>As before</source>
         <comment>drawing standard</comment>
-        <translation type="unfinished"></translation>
+        <translation>Önceki gibi</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="393"/>
         <source>IEC</source>
         <comment>drawing standard</comment>
-        <translation type="unfinished"></translation>
+        <translation>IEC</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="395"/>
         <source>NFPA</source>
         <comment>drawing standard</comment>
-        <translation type="unfinished"></translation>
+        <translation>NFPA</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="397"/>
         <source>The standard this project is drawn to. It changes nothing by itself: features to come will follow it. As before keeps the project exactly as it always was.</source>
         <comment>drawing standard tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bu projenin çizildiği standart. Kendi başına hiçbir şeyi değiştirmez: gelecek özellikler onu izleyecektir. Önceki gibi seçeneği projeyi tam olarak her zamanki haliyle korur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="401"/>
         <source>Drawing scale:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Çizim ölçeği:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="404"/>
         <source>As before (pixels)</source>
         <comment>drawing scale</comment>
-        <translation type="unfinished"></translation>
+        <translation>Önceki gibi (piksel)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="405"/>
         <source>Millimetres (10 px grid = M)</source>
         <comment>drawing scale</comment>
-        <translation type="unfinished"></translation>
+        <translation>Milimetre (10 px ızgara = M)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="407"/>
         <source>What a pixel of the drawing means on paper. It applies to printing and PDF and DXF export to scale, paper sizes, the widths and text heights shown in mm, dimensions and the clearance checks. Drawings already made do not move. As before keeps the project exactly as it always was.</source>
         <comment>drawing scale tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Çizimdeki bir pikselin kâğıt üzerinde ne anlama geldiği. Ölçekli yazdırmaya ve PDF ile DXF dışa aktarmaya, kâğıt boyutlarına, mm olarak gösterilen kalınlıklara ve metin yüksekliklerine, ölçülere ve aralık denetimlerine uygulanır. Önceden yapılmış çizimler yer değiştirmez. Önceki gibi seçeneği projeyi tam olarak her zamanki haliyle korur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="413"/>
         <source>Module M:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Modül M:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="419"/>
         <source>%1 mm (recommended)</source>
         <comment>drawing module</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 mm (önerilen)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="420"/>
         <source>%1 mm</source>
         <comment>drawing module</comment>
-        <translation type="unfinished">%1 mm</translation>
+        <translation>%1 mm</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="422"/>
         <source>The module M of IEC 61082-1 (5.7.3.2): the length on paper of the 10 px grid step, which symbols, line widths and clearances are measured in. 2.5 mm is recommended. Only used when the drawing scale is Millimetres. The drawing itself is not resized: only what its pixels mean on paper changes.</source>
         <comment>drawing module tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>IEC 61082-1 (5.7.3.2) uyarınca M modülü: sembollerin, çizgi kalınlıklarının ve aralıkların ölçüldüğü 10 px&apos;lik ızgara adımının kâğıt üzerindeki uzunluğu. 2,5 mm önerilir. Yalnızca çizim ölçeği Milimetre olduğunda kullanılır. Çizimin kendisi yeniden boyutlandırılmaz: yalnızca piksellerinin kâğıt üzerindeki anlamı değişir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="428"/>
         <source>Element labels show:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Öğe etiketlerinde gösterilen:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="431"/>
         <source>The label only (K1)</source>
         <comment>designation display</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca etiket (K1)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="433"/>
         <source>Short reference designation, IEC 81346 (=+-), without what the folio or structure box already gives</source>
         <comment>designation display</comment>
-        <translation type="unfinished"></translation>
+        <translation>Kısa referans tanımı, IEC 81346 (=+-), sayfanın veya yapı kutusunun zaten verdiği kısım olmadan</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="437"/>
         <source>Full reference designation, IEC 81346 (=A1+B2-K1)</source>
         <comment>designation display</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tam referans tanımı, IEC 81346 (=A1+B2-K1)</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="440"/>
         <source>What the label field of each element shows. The plant and location are the element&apos;s own, else those of its structure box or folio. Only the drawing changes: the label stays as typed, and a text written with %{label} still shows the label only.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Her öğenin etiket alanında ne gösterileceği. Tesis ve konum öğenin kendisine aittir; yoksa yapı kutusunun veya sayfasınınkiler kullanılır. Yalnızca çizim değişir: etiket yazıldığı gibi kalır ve %{label} ile yazılmış bir metin yine yalnızca etiketi gösterir.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="448"/>
         <source>Follow device types when placing and linking</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yerleştirirken ve bağlarken cihaz tiplerini izle</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="451"/>
         <source>A contact is linked only to a device whose type has a free part for it, and takes that part&apos;s terminals; a master symbol placed is asked its device type. Uncheck to place and link as before.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bir kontak yalnızca tipinde kendisi için boş bir parça bulunan bir cihaza bağlanır ve o parçanın klemenslerini alır; yerleştirilen bir ana sembol için cihaz tipi sorulur. Önceki gibi yerleştirmek ve bağlamak için işareti kaldırın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="456"/>
@@ -19161,62 +19197,62 @@ Give them another numbering first.</source>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="457"/>
         <source>Automatically chains folio report elements that share a name in a forward/backward sequence.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Aynı adı paylaşan sayfa referansı öğelerini ileri/geri sırayla otomatik olarak zincirler.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="460"/>
         <source>Chain folio report elements by</source>
         <comment>group box title</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa referansı öğelerini şuna göre zincirle</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="461"/>
         <source>What two folio report elements must share to be chained together: the label each of them carries, or the function of the wire its terminal holds. A report without a value of its own is never chained. Changing this dissolves the chains of this project and makes them again from the new key.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>İki sayfa referansı öğesinin zincirlenebilmesi için ortak olması gereken şey: her birinin taşıdığı etiket veya klemensine bağlı telin fonksiyonu. Kendi değeri olmayan bir referans asla zincirlenmez. Bunun değiştirilmesi bu projenin zincirlerini çözer ve yeni anahtara göre yeniden oluşturur.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="466"/>
         <source>Their label</source>
         <comment>radio button label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Etiketleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="467"/>
         <source>The function of their conductor</source>
         <comment>radio button label</comment>
-        <translation type="unfinished"></translation>
+        <translation>İletkenlerinin fonksiyonu</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="615"/>
         <source>Unknown symbol layer:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bilinmeyen sembol katmanı:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="619"/>
         <source>Ask every time</source>
-        <translation type="unfinished"></translation>
+        <translation>Her seferinde sor</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="622"/>
         <source>Create new layer automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni katmanı otomatik oluştur</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="625"/>
         <source>Assign to existing layer:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mevcut katmana ata:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="628"/>
         <source>Place without a layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmansız yerleştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="631"/>
         <source>Controls what happens when a symbol with a default layer is placed and that layer does not exist in this project yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan katmanı olan bir sembol yerleştirildiğinde ve o katman bu projede henüz yokken ne olacağını belirler.</translation>
     </message>
     <message>
         <source>Automatically chains folio report elements with the same label in a forward/backward sequence.</source>
@@ -19318,55 +19354,55 @@ Give them another numbering first.</source>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="533"/>
         <source>Checks</source>
         <comment>group box title</comment>
-        <translation type="unfinished"></translation>
+        <translation>Denetimler</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="536"/>
         <source>The options last chosen in the Check panel and in Find duplicate signals and components apply, and may differ from one computer to another. Untick to give this project its own, saved in the project.</source>
         <comment>tooltip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Denetim panelinde ve Yinelenen sinyalleri ve bileşenleri bul bölümünde en son seçilen seçenekler geçerlidir ve bilgisayardan bilgisayara farklılık gösterebilir. Bu projeye, projede saklanan kendi seçeneklerini vermek için işareti kaldırın.</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="553"/>
         <source>Duplicates: case-sensitive comparison</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yinelenenler: büyük/küçük harfe duyarlı karşılaştırma</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="555"/>
         <source>Duplicates: one designation is one device; report different part numbers</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yinelenenler: bir tanım tek bir cihazdır; farklı parça numaralarını bildir</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="558"/>
         <source>Duplicates: a wire number is unique within its plant (=)</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yinelenenler: bir tel numarası kendi tesisi (=) içinde benzersizdir</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="560"/>
         <source>Symbols with no wire: leave out folios with no wire</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan semboller: teli olmayan sayfaları hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="562"/>
         <source>Symbols with no wire: leave out strip terminals</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan semboller: sıra klemensleri hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="564"/>
         <source>Symbols with no wire: leave out auxiliary contacts</source>
         <comment>checkbox label</comment>
-        <translation type="unfinished"></translation>
+        <translation>Teli olmayan semboller: yardımcı kontakları hariç tut</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="566"/>
         <source>Checks the Check panel runs on this project:</source>
         <comment>label when configuring</comment>
-        <translation type="unfinished"></translation>
+        <translation>Denetim panelinin bu projede çalıştırdığı denetimler:</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/projectconfigpages.cpp" line="599"/>
@@ -19507,22 +19543,22 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/print/projectprintwindow.ui" line="227"/>
         <source>To scale (M = %1 mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ölçekli (M = %1 mm)</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.ui" line="237"/>
         <source>If this option is checked, the sheet is printed at its real size: %1 px of the drawing are %2 mm on paper. Printed on paper, a sheet larger than the page is split over several pages, never shrunk; in a PDF each sheet gets a page of its own size, unless it is centred.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu seçenek işaretliyse sayfa gerçek boyutunda yazdırılır: çizimin %1 pikseli kâğıtta %2 mm eder. Kâğıda yazdırılırken, sayfadan büyük bir çizim sayfası birden çok sayfaya bölünür, asla küçültülmez; PDF&apos;de ise ortalanmadığı sürece her çizim sayfası kendi boyutunda bir sayfa alır.</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.ui" line="247"/>
         <source>Centre on the sheet</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfada ortala</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.ui" line="257"/>
         <source>If this option is checked, a sheet printed to scale is centred on the page it fits on. In a PDF, each sheet gets the smallest A-size page that holds it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu seçenek işaretliyse, ölçekli yazdırılan bir çizim sayfası sığdığı sayfada ortalanır. PDF&apos;de her çizim sayfası, onu alabilen en küçük A boyutlu sayfayı alır.</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.ui" line="267"/>
@@ -19652,27 +19688,27 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/print/projectprintwindow.cpp" line="264"/>
         <source>Sheets to print</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazdırılacak sayfalar</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.cpp" line="273"/>
         <source>Layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.cpp" line="273"/>
         <source>Show</source>
-        <translation type="unfinished">Görünüm</translation>
+        <translation>Göster</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.cpp" line="289"/>
         <source>Layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar</translation>
     </message>
     <message>
         <location filename="../sources/print/projectprintwindow.cpp" line="421"/>
         <source>Layers as shown</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar göründüğü gibi</translation>
     </message>
     <message>
         <source>Layout (not available on Windows for PDF export)</source>
@@ -19699,34 +19735,34 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="145"/>
         <source>Parts list</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="149"/>
         <source>Device</source>
-        <translation type="unfinished">Cihaz</translation>
+        <translation>Cihaz</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="150"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="151"/>
         <source>Model</source>
-        <translation type="unfinished">Model</translation>
+        <translation>Model</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="152"/>
         <location filename="../sources/reports/projectreports.cpp" line="262"/>
         <source>Part number</source>
-        <translation type="unfinished">Parça numarası</translation>
+        <translation>Parça numarası</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="153"/>
         <location filename="../sources/reports/projectreports.cpp" line="399"/>
         <source>Symbols</source>
-        <translation type="unfinished">Semboller</translation>
+        <translation>Semboller</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="154"/>
@@ -19736,242 +19772,242 @@ Give them another numbering first.</source>
         <location filename="../sources/reports/projectreports.cpp" line="251"/>
         <location filename="../sources/reports/projectreports.cpp" line="267"/>
         <source>Sheet</source>
-        <translation type="unfinished">Sayfa</translation>
+        <translation>Sayfa</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="155"/>
         <location filename="../sources/reports/projectreports.cpp" line="215"/>
         <location filename="../sources/reports/projectreports.cpp" line="268"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozisyon</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="161"/>
         <source>Wire list</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="165"/>
         <location filename="../sources/reports/projectreports.cpp" line="247"/>
         <source>Wire</source>
-        <translation type="unfinished">Tel</translation>
+        <translation>Tel</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="166"/>
         <location filename="../sources/reports/projectreports.cpp" line="248"/>
         <source>Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Kesit</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="167"/>
         <source>Colour</source>
-        <translation type="unfinished">Renk</translation>
+        <translation>Renk</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="168"/>
         <location filename="../sources/reports/projectreports.cpp" line="249"/>
         <source>From</source>
-        <translation type="unfinished"></translation>
+        <translation>Başlangıç</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="169"/>
         <location filename="../sources/reports/projectreports.cpp" line="250"/>
         <source>To</source>
-        <translation type="unfinished"></translation>
+        <translation>Bitiş</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="170"/>
         <location filename="../sources/reports/projectreports.cpp" line="229"/>
         <location filename="../sources/reports/projectreports.cpp" line="245"/>
         <source>Cable</source>
-        <translation type="unfinished">Kablo</translation>
+        <translation>Kablo</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="179"/>
         <source>Potential list</source>
-        <translation type="unfinished"></translation>
+        <translation>Potansiyel listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="199"/>
         <source>Wire numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel numaraları</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="200"/>
         <source>Names</source>
-        <translation type="unfinished"></translation>
+        <translation>Adlar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="201"/>
         <source>Pins</source>
-        <translation type="unfinished"></translation>
+        <translation>Pinler</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="202"/>
         <location filename="../sources/reports/projectreports.cpp" line="218"/>
         <source>Connected</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlı</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="203"/>
         <source>First sheet</source>
-        <translation type="unfinished"></translation>
+        <translation>İlk sayfa</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="204"/>
         <source>Sheets</source>
-        <translation type="unfinished">Sayfalar</translation>
+        <translation>Sayfalar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="210"/>
         <source>Terminal list</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="214"/>
         <source>Strip</source>
-        <translation type="unfinished"></translation>
+        <translation>Blok</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="216"/>
         <source>Terminal</source>
-        <translation type="unfinished">Klemens</translation>
+        <translation>Klemens</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="217"/>
         <source>Wires</source>
-        <translation type="unfinished"></translation>
+        <translation>Teller</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="225"/>
         <source>Cable list</source>
-        <translation type="unfinished">Kablo listesi</translation>
+        <translation>Kablo listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="230"/>
         <location filename="../sources/reports/projectreports.cpp" line="265"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tür</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="231"/>
         <source>Cores</source>
-        <translation type="unfinished">Damarlar</translation>
+        <translation>Damarlar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="232"/>
         <source>Wired</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlanmış</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="233"/>
         <source>Length</source>
-        <translation type="unfinished">Uzunluk</translation>
+        <translation>Uzunluk</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="235"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Yorum</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="241"/>
         <source>Cable core list</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablo damar listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="246"/>
         <source>Core</source>
-        <translation type="unfinished"></translation>
+        <translation>Damar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="257"/>
         <source>PLC input and output list</source>
-        <translation type="unfinished"></translation>
+        <translation>PLC giriş ve çıkış listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="261"/>
         <source>PLC</source>
-        <translation type="unfinished">PLC</translation>
+        <translation>PLC</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="263"/>
         <source>Entry</source>
-        <translation type="unfinished"></translation>
+        <translation>Girdi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="264"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="266"/>
         <source>Function</source>
-        <translation type="unfinished">Fonksiyon</translation>
+        <translation>Fonksiyon</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="287"/>
         <source>Panel space list</source>
-        <translation type="unfinished"></translation>
+        <translation>Pano alanı listesi</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="331"/>
         <source>(no place)</source>
-        <translation type="unfinished"></translation>
+        <translation>(yer yok)</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="331"/>
         <source>Place</source>
-        <translation type="unfinished"></translation>
+        <translation>Yer</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="332"/>
         <source>Parts with a size</source>
-        <translation type="unfinished"></translation>
+        <translation>Boyutu olan parçalar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="333"/>
         <source>Area [m²]</source>
-        <translation type="unfinished"></translation>
+        <translation>Alan [m²]</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="334"/>
         <source>Deepest [mm]</source>
-        <translation type="unfinished"></translation>
+        <translation>En derin [mm]</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="335"/>
         <source>Parts without a size</source>
-        <translation type="unfinished"></translation>
+        <translation>Boyutu olmayan parçalar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="398"/>
         <source>Plant</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesis</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="398"/>
         <source>Location</source>
-        <translation type="unfinished">Konum</translation>
+        <translation>Konum</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="398"/>
         <source>Designation</source>
-        <translation type="unfinished">Tanım</translation>
+        <translation>Tanım</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="399"/>
         <source>Folios</source>
-        <translation type="unfinished"></translation>
+        <translation>Sayfalar</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="399"/>
         <source>First folio</source>
-        <translation type="unfinished"></translation>
+        <translation>İlk sayfa</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="401"/>
         <source>The project has no database.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projenin veritabanı yok.</translation>
     </message>
 </context>
 <context>
@@ -19979,17 +20015,17 @@ Give them another numbering first.</source>
     <message>
         <location filename="../sources/utils/projecttemplates.cpp" line="50"/>
         <source>Cannot read %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 okunamıyor: %2</translation>
     </message>
     <message>
         <location filename="../sources/utils/projecttemplates.cpp" line="54"/>
         <source>%1 is not a QElectroTech project in the .qet format.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, .qet biçiminde bir QElectroTech projesi değil.</translation>
     </message>
     <message>
         <location filename="../sources/utils/projecttemplates.cpp" line="64"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yazılamıyor: %2</translation>
     </message>
 </context>
 <context>
@@ -20079,7 +20115,7 @@ Değişiklikleri kaydetmek ister misiniz ?</translation>
         <location filename="../sources/projectview.cpp" line="773"/>
         <source>Save over a newer project?</source>
         <comment>message box title</comment>
-        <translation type="unfinished"></translation>
+        <translation>Daha yeni bir projenin üzerine kaydedilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/projectview.cpp" line="774"/>
@@ -20089,7 +20125,11 @@ Saving it here may lose what that version added and this one does not know.
 
 To keep the newer file as it is, cancel and use File &gt; Save as.</source>
         <comment>message box content</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bu proje, bu sürümden (%2) daha yeni olan QElectroTech %1 ile kaydedilmiş.
+
+Burada kaydetmek, o sürümün eklediği ve bu sürümün tanımadığı içeriğin kaybolmasına yol açabilir.
+
+Yeni dosyayı olduğu gibi korumak için iptal edin ve Dosya &gt; Farklı kaydet seçeneğini kullanın.</translation>
     </message>
     <message>
         <location filename="../sources/projectview.cpp" line="822"/>
@@ -20346,17 +20386,17 @@ Devam etmek istiyor musunuz?</translation>
     <message>
         <location filename="../sources/qetapp.cpp" line="1038"/>
         <source>QElectroTech</source>
-        <translation type="unfinished">QElectroTech</translation>
+        <translation>QElectroTech</translation>
     </message>
     <message>
         <location filename="../sources/qetapp.cpp" line="1039"/>
         <source>My templates</source>
-        <translation type="unfinished"></translation>
+        <translation>Şablonlarım</translation>
     </message>
     <message>
         <location filename="../sources/qetapp.cpp" line="1042"/>
         <source>Shared</source>
-        <translation type="unfinished"></translation>
+        <translation>Paylaşılan</translation>
     </message>
     <message>
         <location filename="../sources/qetapp.cpp" line="2793"/>
@@ -21086,24 +21126,24 @@ Mevcut seçenekler:
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="664"/>
         <source>Lock X axis (paste mode)</source>
-        <translation type="unfinished"></translation>
+        <translation>X eksenini kilitle (yapıştırma modu)</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="665"/>
         <source>Locks the X coordinate while positioning a paste, so items move only along Y</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yapıştırılan öğeler konumlandırılırken X koordinatını kilitler; böylece öğeler yalnızca Y boyunca hareket eder</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="671"/>
         <source>Lock Y axis (paste mode)</source>
-        <translation type="unfinished"></translation>
+        <translation>Y eksenini kilitle (yapıştırma modu)</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="672"/>
         <source>Locks the Y coordinate while positioning a paste, so items move only along X</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Yapıştırılan öğeler konumlandırılırken Y koordinatını kilitler; böylece öğeler yalnızca X boyunca hareket eder</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="681"/>
@@ -21186,13 +21226,13 @@ Mevcut seçenekler:
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="841"/>
         <source>Replace the symbols...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembolleri değiştir...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="842"/>
         <source>Replaces the selected symbols by a symbol from a collection, keeping their place, label and wires</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Seçili sembolleri, yerlerini, etiketlerini ve tellerini koruyarak koleksiyondaki bir sembolle değiştirir</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="853"/>
@@ -21293,12 +21333,12 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1096"/>
         <source>Snap the middle of the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Metnin ortasını yakala</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1097"/>
         <source>Puts the middle of a moved text on the grid instead of the top left corner of its frame, e.g. a terminal number centred on a grid line.</source>
-        <translation type="unfinished"></translation>
+        <translation>Taşınan bir metnin çerçevesinin sol üst köşesi yerine ortasını ızgaraya oturtur; örn. bir ızgara çizgisine ortalanmış klemens numarası.</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1109"/>
@@ -21373,7 +21413,7 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1158"/>
         <source>Drawing aids</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizim yardımcıları</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1175"/>
@@ -21420,12 +21460,12 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
         <location filename="../sources/qetdiagrameditor.cpp" line="1198"/>
         <location filename="../sources/qetdiagrameditor.cpp" line="1203"/>
         <source>Layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1208"/>
         <source>Show or hide drawing layers, or open layer settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Çizim katmanlarını göster veya gizle ya da katman ayarlarını aç</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1216"/>
@@ -21450,89 +21490,89 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1308"/>
         <source>Device types...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipleri...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1310"/>
         <source>Make and change the device types of the project and of your library</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Projenin ve kütüphanenizin cihaz tiplerini oluşturun ve değiştirin</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1319"/>
         <source>Layers...</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanlar...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1321"/>
         <source>Shows and hides the layers of the free drawing, and their groups</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Serbest çizimin katmanlarını ve gruplarını gösterir ve gizler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1331"/>
         <source>Reports...</source>
-        <translation type="unfinished"></translation>
+        <translation>Raporlar...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1333"/>
         <source>Shows the project&apos;s lists and exports them to CSV or PDF</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Projenin listelerini gösterir ve bunları CSV veya PDF olarak dışa aktarır</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1343"/>
         <source>Plants and locations...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisler ve konumlar...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1345"/>
         <source>Lists the project&apos;s plants and locations with their symbol and folio counts</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Projenin tesislerini ve konumlarını sembol ve sayfa sayılarıyla listeler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1359"/>
         <source>Parts without a device type...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi olmayan parçalar...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1361"/>
         <source>Lists the parts of your material list which do not say their device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Malzeme listenizdeki cihaz tipi belirtilmemiş parçaları listeler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1369"/>
         <source>Check device types...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tiplerini denetle...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1371"/>
         <source>Lists the parts of each device&apos;s type which are not drawn, and the symbols beyond it</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Her cihazın tipindeki çizilmemiş parçaları ve tip dışındaki sembolleri listeler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1381"/>
         <source>Check project</source>
-        <translation type="unfinished"></translation>
+        <translation>Projeyi denetle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1383"/>
         <source>Runs every check on the project and lists the findings in the Check panel</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Projede tüm denetimleri çalıştırır ve bulguları Denetim panelinde listeler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1393"/>
         <source>Check open wire ends...</source>
-        <translation type="unfinished"></translation>
+        <translation>Açık tel uçlarını denetle...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1395"/>
         <source>Lists the wires that run to an unlinked folio report, into a junction on one side only, or reach one symbol terminal</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bağlanmamış bir sayfa referansına giden, bir bağlantı noktasına yalnızca tek taraftan giren veya tek bir sembol klemensine ulaşan telleri listeler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1405"/>
@@ -21577,27 +21617,27 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1504"/>
         <source>Add a revision table</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir revizyon tablosu ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1512"/>
         <source>Add a device list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1520"/>
         <source>Add a wiring table</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir kablaj tablosu ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1528"/>
         <source>Add a PLC list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir PLC listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1534"/>
         <source>Add a signal list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sinyal listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1542"/>
@@ -21617,7 +21657,7 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1575"/>
         <source>Export labels for printing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiketleri yazdırma için dışa aktar...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1586"/>
@@ -21818,7 +21858,7 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1788"/>
         <source>New from template...</source>
-        <translation type="unfinished"></translation>
+        <translation>Şablondan yeni...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1789"/>
@@ -21862,7 +21902,7 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
         <location filename="../sources/qetdiagrameditor.cpp" line="1807"/>
         <source>Creates a new project from a template: its folios, title block, numbering and properties</source>
         <comment>status bar tip</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bir şablondan yeni bir proje oluşturur: sayfaları, anteti, numaralandırması ve özellikleriyle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="1809"/>
@@ -22500,12 +22540,12 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2190"/>
         <source>Add a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusu ekle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2191"/>
         <source>Adds a structure box (plant, location, prefix) to the current sheet: the symbols inside it take its plant and location</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçerli sayfaya bir yapı kutusu (tesis, konum, önek) ekler: içindeki semboller kutunun tesisini ve konumunu alır</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2256"/>
@@ -22538,47 +22578,47 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2435"/>
         <source>Import sPlan schematic (.spl8)…</source>
-        <translation type="unfinished"></translation>
+        <translation>sPlan şemasını içe aktar (.spl8)…</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2437"/>
         <source>Reads an sPlan 8 schematic and draws it anew as a QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sPlan 8 şemasını okur ve onu QElectroTech projesi olarak yeniden çizer</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2456"/>
         <source>Import WSCAD project…</source>
-        <translation type="unfinished"></translation>
+        <translation>WSCAD projesini içe aktar…</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2458"/>
         <source>Reads a WSCAD project (schematic pages, symbols, wires, cross references) as an editable QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir WSCAD projesini (şema sayfaları, semboller, teller, çapraz referanslar) düzenlenebilir bir QElectroTech projesi olarak okur</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2479"/>
         <source>Import EPLAN project (.epdz)…</source>
-        <translation type="unfinished"></translation>
+        <translation>EPLAN projesini içe aktar (.epdz)…</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2481"/>
         <source>Reads an EPLAN export archive and opens it as a QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir EPLAN dışa aktarma arşivini okur ve onu QElectroTech projesi olarak açar</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2496"/>
         <source>Import FluidSIM circuit (.circ)…</source>
-        <translation type="unfinished"></translation>
+        <translation>FluidSIM devresini içe aktar (.circ)…</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2498"/>
         <source>Reads FluidSIM circuits with their parts, wires, links, values and GRAFCET and opens them as a QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>FluidSIM devrelerini parçaları, telleri, bağlantıları, değerleri ve GRAFCET&apos;iyle birlikte okur ve bunları QElectroTech projesi olarak açar</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2522"/>
         <source>Paste special</source>
-        <translation type="unfinished"></translation>
+        <translation>Özel yapıştır</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2540"/>
@@ -22588,12 +22628,12 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2557"/>
         <source>Rotate and mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>Döndür ve aynala</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2563"/>
         <source>Texts</source>
-        <translation type="unfinished">Metinler</translation>
+        <translation>Metinler</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2689"/>
@@ -22603,7 +22643,7 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2692"/>
         <source>Show or hide the Check panel</source>
-        <translation type="unfinished"></translation>
+        <translation>Denetim panelini göster veya gizle</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2882"/>
@@ -22611,32 +22651,32 @@ Serbestçe yerleştirmek için taşırken Ctrl tuşunu basılı tutun.</translat
         <location filename="../sources/qetdiagrameditor.cpp" line="2913"/>
         <location filename="../sources/qetdiagrameditor.cpp" line="2921"/>
         <source>New from template</source>
-        <translation type="unfinished"></translation>
+        <translation>Şablondan yeni</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2883"/>
         <source>There is no project template yet. A template is a project saved as a .qet file in the folder %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Henüz proje şablonu yok. Şablon, %1 klasörüne .qet dosyası olarak kaydedilmiş bir projedir</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2890"/>
         <source>%1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2)</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2893"/>
         <source>Start the new project from:</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni projeyi şundan başlat:</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2914"/>
         <source>Cannot make a copy of the template.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şablonun kopyası oluşturulamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2922"/>
         <source>Cannot open the template %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 şablonu açılamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="2971"/>
@@ -22969,7 +23009,7 @@ Kabloları daha sonra da otomatik olarak numaralandırabilirsiniz: kural istedi�
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="6114"/>
         <source>Placed elements are redrawn and keep their conductors, as long as their terminals have not moved or moved all together with the insertion point: such an element is moved back so its terminals stay where they are. This action cannot be undone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yerleştirilmiş öğeler yeniden çizilir ve klemensleri yer değiştirmediği ya da ekleme noktasıyla birlikte topluca taşındığı sürece iletkenlerini korur: böyle bir öğe, klemensleri yerinde kalacak şekilde geri taşınır. Bu işlem geri alınamaz.</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="6119"/>
@@ -22986,8 +23026,8 @@ Kabloları daha sonra da otomatik olarak numaralandırabilirsiniz: kural istedi�
     <message numerus="yes">
         <location filename="../sources/qetdiagrameditor.cpp" line="6207"/>
         <source>%n of them moved with their insertion point: their terminals and conductors stayed where they were.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Bunlardan %n tanesi ekleme noktasıyla birlikte taşındı: klemensleri ve iletkenleri yerinde kaldı.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -23010,7 +23050,7 @@ Kabloları daha sonra da otomatik olarak numaralandırabilirsiniz: kural istedi�
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="6704"/>
         <source>Layer settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman ayarları...</translation>
     </message>
     <message>
         <location filename="../sources/qetdiagrameditor.cpp" line="6753"/>
@@ -23031,13 +23071,13 @@ Kabloları daha sonra da otomatik olarak numaralandırabilirsiniz: kural istedi�
         <location filename="../sources/qetdiagrameditor.cpp" line="6813"/>
         <location filename="../sources/qetdiagrameditor.cpp" line="6819"/>
         <source>Replace the symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembolleri değiştir</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/qetdiagrameditor.cpp" line="6820"/>
         <source>%n wire(s) found no terminal on the new symbol and were removed. Undo brings them back.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n tel yeni sembolde klemens bulamadı ve kaldırıldı. Geri al bunları geri getirir.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -26679,13 +26719,13 @@ Değiştirmek ister misiniz?</translation>
     <message>
         <location filename="../sources/qetinformation.cpp" line="382"/>
         <source>Remote endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>Karşı uç</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="384"/>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="67"/>
         <source>Device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="395"/>
@@ -26720,22 +26760,22 @@ Değiştirmek ister misiniz?</translation>
     <message>
         <location filename="../sources/qetinformation.cpp" line="430"/>
         <source>Unit price</source>
-        <translation type="unfinished"></translation>
+        <translation>Birim fiyat</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="431"/>
         <source>Labour time [h]</source>
-        <translation type="unfinished"></translation>
+        <translation>İşçilik süresi [sa]</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="433"/>
         <source>Higher-level function (==)</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey fonksiyon (==)</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="434"/>
         <source>Higher-level location (++)</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey konum (++)</translation>
     </message>
     <message>
         <location filename="../sources/qetinformation.cpp" line="439"/>
@@ -27114,12 +27154,12 @@ Değiştirmek ister misiniz?</translation>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="95"/>
         <source>Add a revision table</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir revizyon tablosu ekle</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="96"/>
         <source>Revisions</source>
-        <translation type="unfinished"></translation>
+        <translation>Revizyonlar</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="115"/>
@@ -27134,42 +27174,42 @@ Değiştirmek ister misiniz?</translation>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="144"/>
         <source>Add a device list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="145"/>
         <source>Device list</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz listesi</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="148"/>
         <source>Add a wiring table</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir kablaj tablosu ekle</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="149"/>
         <source>Wiring table</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablaj tablosu</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="152"/>
         <source>Add a PLC list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir PLC listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="153"/>
         <source>PLC list</source>
-        <translation type="unfinished"></translation>
+        <translation>PLC listesi</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="156"/>
         <source>Add a signal list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sinyal listesi ekle</translation>
     </message>
     <message>
         <location filename="../sources/factory/qetgraphicstablefactory.cpp" line="157"/>
         <source>Signal list</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinyal listesi</translation>
     </message>
     <message>
         <location filename="../sources/editor/UndoCommand/pastepartscommand.cpp" line="62"/>
@@ -27286,61 +27326,61 @@ Değiştirmek ister misiniz?</translation>
         <location filename="../sources/properties/elementdata.cpp" line="1196"/>
         <source>Not specified</source>
         <comment>no terminal form chosen</comment>
-        <translation type="unfinished"></translation>
+        <translation>Belirtilmemiş</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1178"/>
         <source>2-conductor feed-through terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>2 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1180"/>
         <source>3-conductor feed-through terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>3 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1182"/>
         <source>4-conductor feed-through terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>4 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1184"/>
         <source>Multi-level terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>Çok seviyeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1186"/>
         <source>Sectionable terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ayırmalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1188"/>
         <source>Fuse terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sigortalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1190"/>
         <source>Terminal block</source>
         <comment>terminal form</comment>
-        <translation type="unfinished">Klemens bloğu</translation>
+        <translation>Klemens bloğu</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1192"/>
         <source>Sensor/actuator terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sensör/aktüatör klemensi</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1194"/>
         <source>Pluggable terminal</source>
         <comment>terminal form</comment>
-        <translation type="unfinished"></translation>
+        <translation>Geçmeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/properties/elementdata.cpp" line="1231"/>
@@ -27430,7 +27470,7 @@ Değiştirmek ister misiniz?</translation>
     <message>
         <location filename="../sources/TerminalStrip/GraphicsItem/properties/terminalstriplayoutshandler.cpp" line="48"/>
         <source>Connector layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Konnektör yerleşimi</translation>
     </message>
     <message>
         <location filename="../sources/qet_elementscaler/qet_elementscaler.cpp" line="43"/>
@@ -28812,7 +28852,7 @@ Etkinleştirmek için: QElectroTech&apos;i yapılandır &gt; Genel &gt; Projeler
     <message>
         <location filename="../sources/ui/devicenavigatorfilterdialog.cpp" line="71"/>
         <source>Devices with free parts</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş parçası olan cihazlar</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/resetsymboltextscommand.cpp" line="42"/>
@@ -28823,256 +28863,257 @@ Etkinleştirmek için: QElectroTech&apos;i yapılandır &gt; Genel &gt; Projeler
         <location filename="../sources/ui/devicetypechooser.cpp" line="287"/>
         <source>Give the device type %1</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipini ver</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="136"/>
         <source>%1: keep this drawing</source>
         <comment>a part of a device type</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1: bu çizimi koru</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="139"/>
         <source>This drawing has %n terminal(s), which do not fit this part.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Bu çizimde %n klemens var; bu parçaya uymuyor.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="144"/>
         <source>%1: use the type&apos;s drawing</source>
         <comment>a part of a device type</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1: tipin çizimini kullan</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="169"/>
         <source>This folio cannot be changed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sayfa değiştirilemez.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="177"/>
         <source>The device type gives no usable drawing for this part.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi bu parça için kullanılabilir bir çizim vermiyor.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="184"/>
         <source>The drawing of this part could not be read.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu parçanın çizimi okunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="190"/>
         <source>This drawing has other terminals than the symbol, and the symbol is wired: disconnect its wires first.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu çizimin klemensleri sembolünkilerden farklı ve sembole tel bağlı: önce tellerini ayırın.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="197"/>
         <source>A terminal of this symbol belongs to a bridge or a strip, so it cannot be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembolün bir klemensi bir köprüye veya bir klemens bloğuna ait, bu nedenle değiştirilemez.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeassign.cpp" line="241"/>
         <source>Give a symbol the terminals of its part</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sembole parçasının klemenslerini ver</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypelink.cpp" line="114"/>
         <source>This device has no free contact of this kind.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihazın bu türden boş kontağı yok.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypelink.cpp" line="140"/>
         <source>The free part&apos;s terminals do not fit this symbol.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş parçanın klemensleri bu sembole uymuyor.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypechange.cpp" line="114"/>
         <source>folio %1, %2</source>
         <extracomment>%1 is a folio&apos;s number, %2 a position on it such as &quot;C5&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>sayfa %1, %2</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypechange.cpp" line="120"/>
         <source>%1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2)</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypechange.cpp" line="130"/>
         <source>This device cannot be changed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu cihaz değiştirilemez.</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypechange.cpp" line="135"/>
         <source>Change the device type to %1</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipini %1 olarak değiştir</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="360"/>
         <source>Place the parts of %1</source>
         <extracomment>%1 is the device&apos;s label, such as &quot;-K1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 parçalarını yerleştir</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="445"/>
         <source>Parts of %1</source>
         <extracomment>%1 is the device&apos;s label, such as &quot;-K1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 parçaları</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="447"/>
         <source>%1 has parts not drawn yet: %2.
 How do you want to place them?</source>
         <extracomment>%1 is the device&apos;s label, %2 its parts, as &quot;power contacts 1 2 3 4 5 6, NO 13 14&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihazının henüz çizilmemiş parçaları var: %2.
+Bunları nasıl yerleştirmek istersiniz?</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="450"/>
         <source>One by one</source>
-        <translation type="unfinished"></translation>
+        <translation>Tek tek</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="451"/>
         <source>Each part follows the mouse until a click; Escape stops, the rest stay free</source>
-        <translation type="unfinished"></translation>
+        <translation>Her parça tıklanana kadar fareyi izler; Escape durdurur, kalanlar boş kalır</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="452"/>
         <source>All side by side</source>
-        <translation type="unfinished"></translation>
+        <translation>Tümü yan yana</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="453"/>
         <source>All parts to the right of the head, to be moved where they belong</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm parçalar baş parçanın sağına konur; sonra ait oldukları yere taşınır</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="454"/>
         <source>Not now</source>
-        <translation type="unfinished"></translation>
+        <translation>Şimdi değil</translation>
     </message>
     <message>
         <location filename="../sources/devicetype/devicetypeplacement.cpp" line="455"/>
         <source>The parts stay free in the Device Navigator</source>
-        <translation type="unfinished"></translation>
+        <translation>Parçalar Cihaz gezgininde boş kalır</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/setdevicetypecommand.cpp" line="32"/>
         <location filename="../sources/undocommand/setdevicetypecommand.cpp" line="68"/>
         <source>Add the device type %1 to the project</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipini projeye ekle</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/setdevicetypecommand.cpp" line="66"/>
         <source>Delete the device type %1</source>
         <extracomment>%1 is a device type&apos;s name, such as &quot;CONTR10&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipini sil</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/setdevicetypecommand.cpp" line="70"/>
         <source>Edit the device type %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 cihaz tipini düzenle</translation>
     </message>
     <message>
         <location filename="../sources/replacesymbols.cpp" line="162"/>
         <source>A terminal to replace is bridged or belongs to a multi-level terminal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Değiştirilecek bir klemens köprülenmiş veya çok seviyeli bir klemense ait.</translation>
     </message>
     <message>
         <location filename="../sources/replacesymbols.cpp" line="170"/>
         <source>The symbol could not be added to the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol projeye eklenemedi.</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/replacesymbols.cpp" line="174"/>
         <source>Replace %n symbol(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n sembolü değiştir</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/replacesymbols.cpp" line="190"/>
         <source>The symbol could not be loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sembol yüklenemedi.</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="454"/>
         <source>The project has no database.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projenin veritabanı yok.</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="529"/>
         <source>Cannot write the file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosya yazılamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/reports/projectreports.cpp" line="627"/>
         <source>Page %1 of %2</source>
         <comment>project report</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa %1 / %2</translation>
     </message>
     <message>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="575"/>
         <location filename="../sources/ui/placelabelpartdialog.cpp" line="676"/>
         <source>Set the label and the part</source>
-        <translation type="unfinished"></translation>
+        <translation>Etiketi ve parçayı ayarla</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="67"/>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="121"/>
         <source>Plug</source>
-        <translation type="unfinished"></translation>
+        <translation>Fiş</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="67"/>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="122"/>
         <source>Socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Priz</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="97"/>
         <location filename="../sources/TerminalStrip/connectorpinplan.cpp" line="172"/>
         <source>Spare</source>
         <comment>a pin of a connector&apos;s device type drawn nowhere</comment>
-        <translation type="unfinished">Yedek</translation>
+        <translation>Yedek</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/dissolvereportlinkscommand.cpp" line="36"/>
         <source>Take away the folio report links of a potential</source>
         <comment>undo caption</comment>
-        <translation type="unfinished"></translation>
+        <translation>Bir potansiyelin sayfa referansı bağlantılarını kaldır</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/reportlinkkeycommand.cpp" line="37"/>
         <source>Change what chains folio report elements together</source>
         <comment>undo caption</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sayfa referansı öğelerini zincirleyen ölçütü değiştir</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="63"/>
         <source>Search: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ara: %1</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="65"/>
         <source>Suits this symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sembole uygun</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="68"/>
         <source>Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerilim</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="68"/>
         <source>Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Akım</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/findpartdialog.cpp" line="73"/>
         <source>%1: %2</source>
         <extracomment>%1 is a filter (&quot;Category&quot;), %2 its value (&quot;Relay&quot;)</extracomment>
-        <translation type="unfinished">%1: %2</translation>
+        <translation>%1: %2</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="105"/>
@@ -29081,186 +29122,188 @@ How do you want to place them?</source>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="143"/>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="190"/>
         <source>Import FluidSIM circuit</source>
-        <translation type="unfinished"></translation>
+        <translation>FluidSIM devresini içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="106"/>
         <source>The import program (%1) was not found next to QElectroTech. Set QET_FLUIDSIM_IMPORT to its path.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı (%1) QElectroTech&apos;in yanında bulunamadı. QET_FLUIDSIM_IMPORT değişkenini programın yoluna ayarlayın.</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="112"/>
         <source>FluidSIM circuits (*.circ);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>FluidSIM devreleri (*.circ);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="120"/>
         <source>Save the imported project as</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarılan projeyi farklı kaydet</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="122"/>
         <source>QElectroTech projects (*.qet)</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projeleri (*.qet)</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="134"/>
         <source>%1 already exists. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 zaten var. Değiştirilsin mi?</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="140"/>
         <source>Importing %n FluidSIM circuit(s) …</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n FluidSIM devresi içe aktarılıyor …</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="142"/>
         <source>Cancel</source>
-        <translation type="unfinished">İptal</translation>
+        <translation>İptal</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="191"/>
         <source>No Python 3 could run the import program:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir Python 3 içe aktarma programını çalıştıramadı:
+%1</translation>
     </message>
     <message>
         <location filename="../sources/import/fluidsim/fluidsimimport.cpp" line="192"/>
         <source>The import did not finish:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma tamamlanmadı:
+%1</translation>
     </message>
     <message>
         <location filename="../sources/materiallist/parttypes.cpp" line="162"/>
         <source>Give the symbols of these parts their device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu parçaların sembollerine cihaz tiplerini ver</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/setterminallabelcommand.cpp" line="67"/>
         <source>Change the name or the drawing of a terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir klemensin adını veya çizimini değiştir</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="181"/>
         <source>Frame and title block</source>
-        <translation type="unfinished"></translation>
+        <translation>Çerçeve ve antet</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="182"/>
         <source>Wire numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>Tel numaraları</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="183"/>
         <source>Symbol texts</source>
-        <translation type="unfinished">Sembol metinleri</translation>
+        <translation>Sembol metinleri</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="184"/>
         <source>Cross-references</source>
-        <translation type="unfinished"></translation>
+        <translation>Çapraz referanslar</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="185"/>
         <source>Graphics</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="186"/>
         <source>Pictures</source>
-        <translation type="unfinished">Resimler</translation>
+        <translation>Resimler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="188"/>
         <source>Installation symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisat sembolleri</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="189"/>
         <source>Building</source>
-        <translation type="unfinished"></translation>
+        <translation>Bina</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1234"/>
         <source>Graphics.General</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Genel</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1239"/>
         <source>Graphics.Wide lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Kalın çizgiler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1244"/>
         <source>Graphics.Thin lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.İnce çizgiler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1249"/>
         <source>Graphics.Dimensions</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Ölçüler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1254"/>
         <source>Graphics.Texts</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Metinler</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1259"/>
         <source>Graphics.Comments</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Yorumlar</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1264"/>
         <source>Graphics.Folio border</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafikler.Sayfa kenarlığı</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1269"/>
         <source>Symbols.Structure boxes</source>
-        <translation type="unfinished"></translation>
+        <translation>Semboller.Yapı kutuları</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1274"/>
         <source>Element texts.Device tags (BMK)</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğe metinleri.Cihaz etiketleri (BMK)</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1279"/>
         <source>Conductor texts.Wire numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>İletken metinleri.Tel numaraları</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1284"/>
         <source>Element texts.Cross-references</source>
-        <translation type="unfinished"></translation>
+        <translation>Öğe metinleri.Çapraz referanslar</translation>
     </message>
     <message>
         <location filename="../sources/drawinglayers/drawinglayers.cpp" line="1305"/>
         <source>Without device tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz etiketleri olmadan</translation>
     </message>
     <message>
         <location filename="../sources/undocommand/drawinglayerscommand.cpp" line="29"/>
         <source>Change the layers</source>
-        <translation type="unfinished"></translation>
+        <translation>Katmanları değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="90"/>
         <source>Right-click to reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Sıfırlamak için sağ tıklayın</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="103"/>
         <source>Default</source>
-        <translation type="unfinished">Varsayılan</translation>
+        <translation>Varsayılan</translation>
     </message>
     <message>
         <location filename="../sources/ui/layersdialog.cpp" line="105"/>
         <source>Individual element color (default: #000000)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bireysel öğe rengi (varsayılan: #000000)</translation>
     </message>
 </context>
 <context>
@@ -30377,99 +30420,100 @@ Create your own text using the following variables:
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="48"/>
         <source>Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Raporlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="53"/>
         <source>List:</source>
-        <translation type="unfinished"></translation>
+        <translation>Liste:</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="58"/>
         <source>Place:</source>
-        <translation type="unfinished"></translation>
+        <translation>Yer:</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="75"/>
         <source>Refresh</source>
-        <translation type="unfinished">Yenile</translation>
+        <translation>Yenile</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="76"/>
         <source>Export to CSV...</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV olarak dışa aktar...</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="78"/>
         <source>Export to PDF...</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF olarak dışa aktar...</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="90"/>
         <source>Whole project</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüm proje</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="105"/>
         <source>Reading the folios...</source>
-        <translation type="unfinished">Sayfalar okunuyor...</translation>
+        <translation>Sayfalar okunuyor...</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="119"/>
         <source>Reading folio %1 of %2...</source>
-        <translation type="unfinished">Sayfa okunuyor: %1 / %2...</translation>
+        <translation>Sayfa okunuyor: %1 / %2...</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/reportsdialog.cpp" line="150"/>
         <source>%n row(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n satır.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="165"/>
         <source>Export the list</source>
-        <translation type="unfinished"></translation>
+        <translation>Listeyi dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="174"/>
         <source>CSV files (*.csv)</source>
-        <translation type="unfinished"></translation>
+        <translation>CSV dosyaları (*.csv)</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="179"/>
         <source>Export to CSV</source>
-        <translation type="unfinished">CSV olarak dışa aktar</translation>
+        <translation>CSV olarak dışa aktar</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="179"/>
         <location filename="../sources/ui/reportsdialog.cpp" line="200"/>
         <source>Cannot write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosya yazılamıyor:
+%1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/reportsdialog.cpp" line="182"/>
         <source>%n row(s) written to %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n satır %1 konumuna yazıldı.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="188"/>
         <source>PDF files (*.pdf)</source>
-        <translation type="unfinished">PDF dosyaları (*.pdf)</translation>
+        <translation>PDF dosyaları (*.pdf)</translation>
     </message>
     <message>
         <location filename="../sources/ui/reportsdialog.cpp" line="200"/>
         <source>Export to PDF</source>
-        <translation type="unfinished">PDF&apos;ye aktar</translation>
+        <translation>PDF olarak dışa aktar</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/reportsdialog.cpp" line="203"/>
         <source>%n page(s) written to %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n sayfa %1 konumuna yazıldı.</numerusform>
         </translation>
     </message>
 </context>
@@ -30478,7 +30522,7 @@ Create your own text using the following variables:
     <message>
         <location filename="../sources/factory/ui/revisionquerywidget.h" line="40"/>
         <source>The table shows the project&apos;s revision history: revision, date, description, author and approver, the latest last. Edit it in Project properties &gt; Revisions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablo, projenin revizyon geçmişini gösterir: revizyon, tarih, açıklama, yazar ve onaylayan; en yenisi en sonda. Proje özellikleri &gt; Revizyonlar bölümünden düzenleyin.</translation>
     </message>
 </context>
 <context>
@@ -30487,47 +30531,47 @@ Create your own text using the following variables:
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="43"/>
         <source>Revisions</source>
         <comment>configuration page title</comment>
-        <translation type="unfinished"></translation>
+        <translation>Revizyonlar</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="55"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revizyon</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="55"/>
         <source>Date</source>
-        <translation type="unfinished">Tarih</translation>
+        <translation>Tarih</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="55"/>
         <source>Description</source>
-        <translation type="unfinished">Açıklama</translation>
+        <translation>Açıklama</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="56"/>
         <source>Author</source>
-        <translation type="unfinished">Yazar</translation>
+        <translation>Yazar</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="56"/>
         <source>Approved by</source>
-        <translation type="unfinished"></translation>
+        <translation>Onaylayan</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="60"/>
         <source>Add a revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir revizyon ekle</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="62"/>
         <source>Remove</source>
-        <translation type="unfinished">Kaldır</translation>
+        <translation>Kaldır</translation>
     </message>
     <message>
         <location filename="../sources/ui/configpage/revisionsconfigpage.cpp" line="75"/>
         <source>The project&apos;s revision history, the latest last. A table on a folio can print it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projenin revizyon geçmişi; en yenisi en sonda. Sayfadaki bir tablo bunu yazdırabilir.</translation>
     </message>
 </context>
 <context>
@@ -31425,7 +31469,7 @@ Diğer alanlar kullanılmaz.</translation>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="46"/>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="60"/>
         <source>Layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Katman</translation>
     </message>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="200"/>
@@ -31460,7 +31504,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="310"/>
         <source>Change the layer of a shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir şeklin katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="366"/>
@@ -31471,7 +31515,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="426"/>
         <source>Change the layer of multiple shapes</source>
-        <translation type="unfinished"></translation>
+        <translation>Birden çok şeklin katmanını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="442"/>
@@ -31496,7 +31540,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.cpp" line="630"/>
         <source>&lt;None&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;Yok&gt;</translation>
     </message>
     <message>
         <location filename="../sources/ui/shapegraphicsitempropertieswidget.h" line="51"/>
@@ -31767,298 +31811,298 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="118"/>
         <source>Change…</source>
-        <translation type="unfinished"></translation>
+        <translation>Değiştir…</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="133"/>
         <source>Import a WSCAD project</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir WSCAD projesi içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="134"/>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="407"/>
         <source>Import an sPlan schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sPlan şeması içe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="140"/>
         <source>Reads a WSCAD project (the project folder with Database/WSCAD6.db and the .wsELD schematic pages, WSCAD ELECTRIX / SUITE 6 and later) and turns it into an editable QElectroTech project: every schematic page a folio with its frame and title block, every symbol an element with its terminals, the wires of the WSCAD connection list, linked cross references and coil/contact links. Device and connection lists (CSV) and &lt;name&gt;_open_questions.txt are written next to the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir WSCAD projesini (Database/WSCAD6.db dosyasını ve .wsELD şema sayfalarını içeren proje klasörü, WSCAD ELECTRIX / SUITE 6 ve sonrası) okur ve onu düzenlenebilir bir QElectroTech projesine dönüştürür: her şema sayfası çerçevesi ve antetiyle bir sayfa, her sembol klemensleriyle bir öğe olur; WSCAD bağlantı listesindeki teller, bağlı çapraz referanslar ve bobin/kontak bağlantıları da aktarılır. Cihaz ve bağlantı listeleri (CSV) ile &lt;name&gt;_open_questions.txt projenin yanına yazılır.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="151"/>
         <source>Reads an sPlan 8 schematic (.spl8) and draws it anew as a QElectroTech project: the same devices and connections on the grid, with cross references between coils and contacts. What the schematic leaves open is listed in a file &lt;name&gt;_open_questions.txt next to the project.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir sPlan 8 şemasını (.spl8) okur ve onu QElectroTech projesi olarak yeniden çizer: aynı cihazlar ve bağlantılar ızgara üzerinde, bobinler ve kontaklar arasında çapraz referanslarla. Şemanın açık bıraktığı noktalar, projenin yanındaki &lt;name&gt;_open_questions.txt dosyasında listelenir.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="165"/>
         <source>WSCAD project folder:</source>
-        <translation type="unfinished"></translation>
+        <translation>WSCAD proje klasörü:</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="166"/>
         <source>sPlan schematic (.spl8):</source>
-        <translation type="unfinished"></translation>
+        <translation>sPlan şeması (.spl8):</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="168"/>
         <source>Save as:</source>
-        <translation type="unfinished"></translation>
+        <translation>Farklı kaydet:</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="171"/>
         <source>Also write a PDF</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayrıca bir PDF yaz</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="172"/>
         <source>Also write a PDF and a comparison with the original</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayrıca bir PDF ve özgünüyle bir karşılaştırma yaz</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="177"/>
         <source>Import program:</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı:</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="181"/>
         <source>Python:</source>
-        <translation type="unfinished"></translation>
+        <translation>Python:</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="183"/>
         <source>found when the import starts</source>
-        <translation type="unfinished"></translation>
+        <translation>içe aktarma başladığında bulunur</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="195"/>
         <source>The output of the import appears here.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarmanın çıktısı burada görünür.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="198"/>
         <source>Import</source>
-        <translation type="unfinished">İçe aktar</translation>
+        <translation>İçe aktar</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="367"/>
         <source>Reading the WSCAD project</source>
-        <translation type="unfinished"></translation>
+        <translation>WSCAD projesi okunuyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="368"/>
         <source>Reading the sPlan schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>sPlan şeması okunuyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="370"/>
         <source>Reading the schematic pages and their symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Şema sayfaları ve sembolleri okunuyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="372"/>
         <source>Pairing the cross reference arrows</source>
-        <translation type="unfinished"></translation>
+        <translation>Çapraz referans okları eşleştiriliyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="374"/>
         <source>Drawing the wires of the connection list</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantı listesindeki teller çiziliyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="376"/>
         <source>Writing the device and connection lists</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz ve bağlantı listeleri yazılıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="378"/>
         <source>Recognising devices and connections, laying out the sheets</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihazlar ve bağlantılar tanınıyor, sayfalar düzenleniyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="381"/>
         <source>Writing the QElectroTech project</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projesi yazılıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="383"/>
         <source>Checking and tidying the layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Yerleşim denetleniyor ve düzenleniyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="385"/>
         <source>Writing the PDF</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF yazılıyor</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="387"/>
         <source>Done</source>
-        <translation type="unfinished">Bitti</translation>
+        <translation>Bitti</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="399"/>
         <source>Choose the WSCAD project folder (with Database/WSCAD6.db)</source>
-        <translation type="unfinished"></translation>
+        <translation>WSCAD proje klasörünü seçin (Database/WSCAD6.db içeren)</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="408"/>
         <source>sPlan 8 schematics (*.spl8);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>sPlan 8 şemaları (*.spl8);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="426"/>
         <source>Save the imported project as</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarılan projeyi farklı kaydet</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="427"/>
         <source>QElectroTech projects (*.qet)</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projeleri (*.qet)</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="439"/>
         <source>Where is the import program?</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı nerede?</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="441"/>
         <source>Import program (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı (%1)</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="451"/>
         <source>Programs (*.exe)</source>
-        <translation type="unfinished"></translation>
+        <translation>Programlar (*.exe)</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="456"/>
         <source>Which Python should run the import?</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarmayı hangi Python çalıştırsın?</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="470"/>
         <source>Choose the WSCAD project folder.</source>
-        <translation type="unfinished"></translation>
+        <translation>WSCAD proje klasörünü seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="471"/>
         <source>Choose the sPlan schematic (.spl8).</source>
-        <translation type="unfinished"></translation>
+        <translation>sPlan şemasını (.spl8) seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="473"/>
         <source>%1 is not a WSCAD project folder (Database/WSCAD6.db is missing).</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bir WSCAD proje klasörü değil (Database/WSCAD6.db eksik).</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="476"/>
         <source>The sPlan schematic %1 does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 sPlan şeması mevcut değil.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="478"/>
         <source>Choose where the QElectroTech project is to be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>QElectroTech projesinin nereye kaydedileceğini seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="481"/>
         <source>The import program (%1) was not found. Choose it with &quot;Change…&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma programı (%1) bulunamadı. &quot;Değiştir…&quot; ile seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="486"/>
         <source>Cancel</source>
-        <translation type="unfinished">İptal</translation>
+        <translation>İptal</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="486"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapat</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="526"/>
         <source>%1 does not start.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 başlamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="532"/>
         <source>%1 did not answer.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 yanıt vermedi.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="594"/>
         <source>Checking %1 …</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 denetleniyor …</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="602"/>
         <source>No Python runs the import program:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbir Python içe aktarma programını çalıştıramıyor:</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="607"/>
         <source>Install Python 3.10 or newer and the package cryptography (&quot;py -m pip install cryptography&quot;), or choose another Python.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python 3.10 veya daha yenisini ve cryptography paketini kurun (&quot;py -m pip install cryptography&quot;) ya da başka bir Python seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="610"/>
         <source>Install Python 3.10 or newer, or choose another Python.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python 3.10 veya daha yenisini kurun ya da başka bir Python seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="625"/>
         <source>%1 is open in QElectroTech. Close it first or choose another file.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 QElectroTech içinde açık. Önce onu kapatın veya başka bir dosya seçin.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="633"/>
         <source>%1 already exists. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 zaten var. Değiştirilsin mi?</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="640"/>
         <source>The folder %1 cannot be created.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 klasörü oluşturulamıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="658"/>
         <source>No usable Python found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kullanılabilir bir Python bulunamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="678"/>
         <source>The import does not start: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başlamıyor: %1</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="683"/>
         <source>The import did not start.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başlamadı.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="692"/>
         <source>Importing %1 … this can take a few minutes.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 içe aktarılıyor … bu işlem birkaç dakika sürebilir.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="746"/>
         <source>Done: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bitti: %1</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="752"/>
         <source>The import was stopped.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma durduruldu.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="753"/>
         <source>The import failed (exit code %1). The reason is in the output below.</source>
-        <translation type="unfinished"></translation>
+        <translation>İçe aktarma başarısız oldu (çıkış kodu %1). Nedeni aşağıdaki çıktıda yer alıyor.</translation>
     </message>
     <message>
         <location filename="../sources/import/splan/splanimportdialog.cpp" line="761"/>
         <source>Stop the running import?</source>
-        <translation type="unfinished"></translation>
+        <translation>Çalışan içe aktarma durdurulsun mu?</translation>
     </message>
 </context>
 <context>
@@ -32066,7 +32110,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/qetgraphicsitem/structureboxitem.cpp" line="529"/>
         <source>a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>bir yapı kutusu</translation>
     </message>
 </context>
 <context>
@@ -32074,7 +32118,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/qetgraphicsitem/structureboxitem.cpp" line="608"/>
         <source>Move the name of a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusunun adını taşı</translation>
     </message>
 </context>
 <context>
@@ -32082,60 +32126,60 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="47"/>
         <source>Higher-level function (==)</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey fonksiyon (==)</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="48"/>
         <source>Plant (=)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesis (=)</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="49"/>
         <source>Higher-level location (++)</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey konum (++)</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="50"/>
         <source>Location (+)</source>
-        <translation type="unfinished"></translation>
+        <translation>Konum (+)</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="51"/>
         <source>Prefix (-)</source>
-        <translation type="unfinished">Ön ek (-)</translation>
+        <translation>Ön ek (-)</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="54"/>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="55"/>
         <source>Left empty, the folio&apos;s</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş bırakılırsa sayfanınki</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="64"/>
         <source> pt</source>
-        <translation type="unfinished"> pt</translation>
+        <translation> pt</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="65"/>
         <source>Size of its name</source>
-        <translation type="unfinished"></translation>
+        <translation>Adının boyutu</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="68"/>
         <source>Colour</source>
-        <translation type="unfinished">Renk</translation>
+        <translation>Renk</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="87"/>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="98"/>
         <location filename="../sources/ui/structureboxpropertieswidget.cpp" line="104"/>
         <source>Modify a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusunu değiştir</translation>
     </message>
     <message>
         <location filename="../sources/ui/structureboxpropertieswidget.h" line="43"/>
         <source>Edit the properties of a structure box</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir yapı kutusunun özelliklerini düzenle</translation>
     </message>
 </context>
 <context>
@@ -34434,47 +34478,47 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="6"/>
         <source>Text properties</source>
-        <translation type="unfinished">Metin özellikleri</translation>
+        <translation>Metin özellikleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="12"/>
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazı tipi</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="32"/>
         <source>X :</source>
-        <translation type="unfinished">X :</translation>
+        <translation>X :</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="49"/>
         <source>Y :</source>
-        <translation type="unfinished">Y :</translation>
+        <translation>Y :</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="66"/>
         <source>Rotation :</source>
-        <translation type="unfinished"></translation>
+        <translation>Döndürme :</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="76"/>
         <source>°</source>
-        <translation type="unfinished">°</translation>
+        <translation>°</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="92"/>
         <source>Alignment</source>
-        <translation type="unfinished">Hizalama</translation>
+        <translation>Hizalama</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="99"/>
         <source>Color :</source>
-        <translation type="unfinished">Renk :</translation>
+        <translation>Renk :</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminallabeldialog.ui" line="116"/>
         <source>Frame the text</source>
-        <translation type="unfinished">Metni çerçevele</translation>
+        <translation>Metni çerçevele</translation>
     </message>
 </context>
 <context>
@@ -34541,84 +34585,84 @@ Diğer alanlar kullanılmaz.</translation>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="14"/>
         <location filename="../sources/ui/terminalpropertieswidget.h" line="50"/>
         <source>Terminal</source>
-        <translation type="unfinished">Klemens</translation>
+        <translation>Klemens</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="20"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tür</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="30"/>
         <source>Function</source>
-        <translation type="unfinished">Fonksiyon</translation>
+        <translation>Fonksiyon</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="40"/>
         <source>Form</source>
-        <translation type="unfinished">Form</translation>
+        <translation>Biçim</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="50"/>
         <source>Stage</source>
-        <translation type="unfinished">Seviye</translation>
+        <translation>Seviye</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="60"/>
         <source>Section (mm²)</source>
-        <translation type="unfinished">Kesit (mm²)</translation>
+        <translation>Kesit (mm²)</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="74"/>
         <source>Width (mm)</source>
-        <translation type="unfinished">Genişlik (mm)</translation>
+        <translation>Genişlik (mm)</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="88"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Üretici</translation>
+        <translation>Üretici</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="102"/>
         <source>Color</source>
-        <translation type="unfinished">Renk</translation>
+        <translation>Renk</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.ui" line="116"/>
         <source>LED</source>
-        <translation type="unfinished"></translation>
+        <translation>LED</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="132"/>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="143"/>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="398"/>
         <source>None (default)</source>
-        <translation type="unfinished">Yok (varsayılan)</translation>
+        <translation>Yok (varsayılan)</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="135"/>
         <source>%1 mm²</source>
-        <translation type="unfinished">%1 mm²</translation>
+        <translation>%1 mm²</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="138"/>
         <source>0 (PE)</source>
-        <translation type="unfinished"></translation>
+        <translation>0 (PE)</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="281"/>
         <source>Terminal properties</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens özellikleri</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="389"/>
         <source> mm²</source>
-        <translation type="unfinished"> mm²</translation>
+        <translation> mm²</translation>
     </message>
     <message>
         <location filename="../sources/ui/terminalpropertieswidget.cpp" line="390"/>
         <source> mm</source>
-        <translation type="unfinished"> mm</translation>
+        <translation> mm</translation>
     </message>
 </context>
 <context>
@@ -34626,7 +34670,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/terminalstripautoimport.cpp" line="209"/>
         <source>Group the terminals by their stages</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemensleri seviyelerine göre grupla</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/terminalstripautoimport.cpp" line="346"/>
@@ -34702,22 +34746,22 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="414"/>
         <source>Kind:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tür:</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="424"/>
         <source>Device type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi:</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="440"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>Seç...</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="447"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Yok</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="456"/>
@@ -34819,52 +34863,52 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="168"/>
         <source>Not specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Belirtilmemiş</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="173"/>
         <source>2-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>2 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="178"/>
         <source>3-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>3 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="183"/>
         <source>4-conductor feed-through terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>4 iletkenli geçiş klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="188"/>
         <source>Multi-level terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Çok seviyeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="193"/>
         <source>Sectionable terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Ayırmalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="198"/>
         <source>Fuse terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigortalı klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="203"/>
         <source>Terminal block</source>
-        <translation type="unfinished">Klemens bloğu</translation>
+        <translation>Klemens bloğu</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="208"/>
         <source>Sensor/actuator terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensör/aktüatör klemensi</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="213"/>
         <source>Pluggable terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçmeli klemens</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="231"/>
@@ -34909,7 +34953,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="289"/>
         <source>Cable sides...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablo tarafları...</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.ui" line="319"/>
@@ -34973,32 +35017,32 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="80"/>
         <source>Terminal strip</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens bloğu</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="81"/>
         <source>Plug</source>
-        <translation type="unfinished"></translation>
+        <translation>Fiş</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="82"/>
         <source>A plug: the male side of a connector</source>
-        <translation type="unfinished"></translation>
+        <translation>Fiş: bir konnektörün erkek tarafı</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="83"/>
         <source>Socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Priz</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="84"/>
         <source>A socket: the female side of a connector</source>
-        <translation type="unfinished"></translation>
+        <translation>Priz: bir konnektörün dişi tarafı</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="87"/>
         <source>The device type says the pins of this connector: the check of the device types reports a pin it does not have, a pin drawn twice and the pins not drawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cihaz tipi bu konnektörün pinlerini belirtir: cihaz tipleri denetimi, tipte bulunmayan bir pini, iki kez çizilmiş bir pini ve çizilmemiş pinleri bildirir.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="127"/>
@@ -35018,7 +35062,7 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="382"/>
         <source>Add a device type</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir cihaz tipi ekle</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="692"/>
@@ -35085,27 +35129,27 @@ Diğer alanlar kullanılmaz.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1441"/>
         <source>Cable sides</source>
-        <translation type="unfinished"></translation>
+        <translation>Kablo tarafları</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1445"/>
         <source>This strip has no cables.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu klemens bloğunun kablosu yok.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1452"/>
         <source>Below</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1453"/>
         <source>Above</source>
-        <translation type="unfinished">Üst</translation>
+        <translation>Üst</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1485"/>
         <source>Change the sides of terminal strip cables</source>
-        <translation type="unfinished"></translation>
+        <translation>Klemens bloğu kablolarının taraflarını değiştir</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditor.cpp" line="1545"/>
@@ -35208,12 +35252,12 @@ Yine de burada ayarlansın mı?</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditorwindow.ui" line="98"/>
         <source>Add the free terminals to the terminal strips named after their labels (&quot;X1:2&quot; goes to the strip &quot;X1&quot;), creating the strips when needed. Terminals already assigned to a strip are never touched; terminals whose stages continue one another are joined into one block. Asks for confirmation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş klemensleri, etiketlerine göre adlandırılmış klemens bloklarına ekler (&quot;X1:2&quot;, &quot;X1&quot; bloğuna gider) ve gerektiğinde blokları oluşturur. Zaten bir bloğa atanmış klemenslere asla dokunulmaz; seviyeleri birbirini izleyen klemensler tek bir blokta birleştirilir. Onay ister.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditorwindow.ui" line="109"/>
         <source>Assign the free terminals and also move every terminal whose label prefix or plant and location no longer match its strip. Existing strips are never re-sorted; terminals whose stages continue one another are joined into one block. Asks for confirmation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş klemensleri atar ve ayrıca etiket öneki ya da tesis ve konumu artık bloğuyla eşleşmeyen her klemensi taşır. Mevcut bloklar asla yeniden sıralanmaz; seviyeleri birbirini izleyen klemensler tek bir blokta birleştirilir. Onay ister.</translation>
     </message>
     <message>
         <source>Add the free terminals to the terminal strips named after their labels (&quot;X1:2&quot; goes to the strip &quot;X1&quot;), creating the strips when needed. Terminals already assigned to a strip are never touched. Asks for confirmation.</source>
@@ -35259,28 +35303,36 @@ Yine de burada ayarlansın mı?</translation>
         <source>
 
 Terminals whose stages continue one another are joined into one block.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Seviyeleri birbirini izleyen klemensler tek bir blokta birleştirilir.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditorwindow.cpp" line="217"/>
         <source>Free terminals will be added to the terminal strips named after their labels, and every terminal whose label prefix or plant and location no longer match its strip will be moved to the right strip.
 
 Terminals you placed by hand in a strip whose name does not match their label will be moved too. Existing strips are never re-sorted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boş klemensler, etiketlerine göre adlandırılmış klemens bloklarına eklenecek ve etiket öneki ya da tesis ve konumu artık bloğuyla eşleşmeyen her klemens doğru bloğa taşınacak.
+
+Adı etiketleriyle eşleşmeyen bir bloğa elle yerleştirdiğiniz klemensler de taşınacak. Mevcut bloklar asla yeniden sıralanmaz.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditorwindow.cpp" line="224"/>
         <source>Every free terminal will be added to the terminal strip named after its label (&quot;X1:2&quot; goes to the strip &quot;X1&quot;), creating the strips when needed.
 
 Terminals that already belong to a strip are not touched and no strip is re-sorted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Her boş klemens, etiketine göre adlandırılmış klemens bloğuna eklenecek (&quot;X1:2&quot;, &quot;X1&quot; bloğuna gider) ve gerektiğinde bloklar oluşturulacak.
+
+Zaten bir bloğa ait olan klemenslere dokunulmaz ve hiçbir blok yeniden sıralanmaz.</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripeditorwindow.cpp" line="229"/>
         <source>
 
 This action can be undone with a single Undo.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Bu işlem tek bir Geri al ile geri alınabilir.</translation>
     </message>
     <message>
         <source>Free terminals will be added to the terminal strips named after their labels, and every terminal whose label prefix or plant and location no longer match its strip will be moved to the right strip.
@@ -35629,7 +35681,7 @@ Double-click to go to the element</source>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripmodel.cpp" line="518"/>
         <source>Form</source>
-        <translation type="unfinished">Form</translation>
+        <translation>Biçim</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstripmodel.cpp" line="519"/>
@@ -35718,22 +35770,22 @@ Ctrl+Enter hücreyi geri verir, Escape metni atar.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="70"/>
         <source>Expand all</source>
-        <translation type="unfinished">Tümünü genişlet</translation>
+        <translation>Tümünü genişlet</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="71"/>
         <source>Unfold every plant, location and terminal strip of the tree</source>
-        <translation type="unfinished"></translation>
+        <translation>Ağaçtaki tüm tesisleri, konumları ve klemens bloklarını genişlet</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="73"/>
         <source>Collapse all</source>
-        <translation type="unfinished">Tümünü daralt</translation>
+        <translation>Tümünü daralt</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="74"/>
         <source>Fold every plant, location and terminal strip of the tree</source>
-        <translation type="unfinished"></translation>
+        <translation>Ağaçtaki tüm tesisleri, konumları ve klemens bloklarını daralt</translation>
     </message>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="355"/>
@@ -35748,7 +35800,7 @@ Ctrl+Enter hücreyi geri verir, Escape metni atar.</translation>
     <message>
         <location filename="../sources/TerminalStrip/ui/terminalstriptreedockwidget.cpp" line="478"/>
         <source>(no label) %1, folio %2</source>
-        <translation type="unfinished"></translation>
+        <translation>(etiket yok) %1, sayfa %2</translation>
     </message>
 </context>
 <context>
@@ -35970,7 +36022,7 @@ Ctrl+Enter hücreyi geri verir, Escape metni atar.</translation>
     <message>
         <location filename="../sources/utils/textsizebox.cpp" line="45"/>
         <source> mm</source>
-        <translation type="unfinished"> mm</translation>
+        <translation> mm</translation>
     </message>
 </context>
 <context>
@@ -36150,32 +36202,32 @@ Ctrl+Enter hücreyi geri verir, Escape metni atar.</translation>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="254"/>
         <source>Higher-level function (==):</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey fonksiyon (==):</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="261"/>
         <source>The IEC 81346 level above the plant: ==A1 in ==A1=P1+L1-K1. Left empty, there is none. Available as variable %{higher_plant} for title blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>Tesisin üstündeki IEC 81346 düzeyi: ==A1=P1+L1-K1 içindeki ==A1. Boş bırakılırsa yoktur. Antetler için %{higher_plant} değişkeni olarak kullanılabilir</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="268"/>
         <source>Higher-level location (++):</source>
-        <translation type="unfinished"></translation>
+        <translation>Üst düzey konum (++):</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="275"/>
         <source>The IEC 81346 level above the location: ++S1 in =P1++S1+L1-K1. Left empty, there is none. Available as variable %{higher_location} for title blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>Konumun üstündeki IEC 81346 düzeyi: =P1++S1+L1-K1 içindeki ++S1. Boş bırakılırsa yoktur. Antetler için %{higher_location} değişkeni olarak kullanılabilir</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="282"/>
         <source>Document kind (&amp;):</source>
-        <translation type="unfinished"></translation>
+        <translation>Belge türü (&amp;):</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="289"/>
         <source>What kind of document this folio is, as an IEC 61355 code. Left empty, none. Available as variable %{document_kind} for title blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sayfanın ne tür bir belge olduğu; IEC 61355 kodu olarak. Boş bırakılırsa yoktur. Antetler için %{document_kind} değişkeni olarak kullanılabilir</translation>
     </message>
     <message>
         <location filename="../sources/ui/titleblockpropertieswidget.ui" line="296"/>
@@ -37050,7 +37102,7 @@ Aşağıdaki değişkenler kullanılabilir:
         <location filename="../sources/ui/wiringlistdialog.cpp" line="89"/>
         <source>The wiring list could not be read: %1</source>
         <comment>wiring list read error</comment>
-        <translation type="unfinished"></translation>
+        <translation>Kablaj listesi okunamadı: %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../sources/ui/wiringlistdialog.cpp" line="92"/>
@@ -37072,8 +37124,8 @@ Aşağıdaki değişkenler kullanılabilir:
         <location filename="../sources/ui/wiringlistdialog.cpp" line="108"/>
         <source>%n junction(s) have rows that still end at a junction: no source connection set, or no way on to follow.</source>
         <comment>wiring list junction warning</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n bağlantı noktasının hâlâ bir bağlantı noktasında biten satırları var: kaynak bağlantı ayarlanmamış veya izlenecek bir devam yolu yok.</numerusform>
         </translation>
     </message>
 </context>
@@ -37108,8 +37160,8 @@ Aşağıdaki değişkenler kullanılabilir:
     <message numerus="yes">
         <location filename="../sources/wiringlistexport.cpp" line="365"/>
         <source>Note: %n junction(s) have rows that still end at a junction: no source connection set, or no way on to follow.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Not: %n bağlantı noktasının hâlâ bir bağlantı noktasında biten satırları var: kaynak bağlantı ayarlanmamış veya izlenecek bir devam yolu yok.</numerusform>
         </translation>
     </message>
     <message>
